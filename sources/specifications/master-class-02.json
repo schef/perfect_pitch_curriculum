@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "lesson_id": "master-class-02",
+  "source_audio": "David Lucas Burge - Master Class 02 - The Perfect Pitch Ear Training SuperCourse [l4CBhHD2kOM].mp3",
+  "source_sha256": "5da170ff73e0bf880d0b58f7c8e0f62b6c3480ed5a8e3460f99420340ccd2f48",
+  "review_status": "text_supported_audio_unverified",
+  "lesson_role": "Conceptual distinctions followed by a live-instrument exploratory listening assignment; not a scored pitch-naming drill.",
+  "practices": [
+    {
+      "id": "master-class-02-p01",
+      "info": {"purpose": "Explore intrinsic pitch qualities rather than merely higher/lower relationships or instrumental timbre.", "source_lesson_id": "master-class-02", "source_audio": "David Lucas Burge - Master Class 02 - The Perfect Pitch Ear Training SuperCourse [l4CBhHD2kOM].mp3", "source_windows": [{"start": 1222.78, "end": 1361.56, "description": "Listen for F-sharp/E-flat qualities and use your familiar live instrument."}, {"start": 1450.42, "end": 1495.91, "description": "Live listening assignment, concert-pitch transposition and break guidance."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Listen for F-sharp and E-flat pitch qualities on your own instrument",
+      "relationship": "introduced",
+      "audience": ["all musicians"],
+      "skill": "Explore intrinsic pitch qualities rather than merely higher/lower relationships or instrumental timbre.",
+      "source_instructions": ["Go to your own live instrument and listen to concert F-sharp and E-flat; the speaker describes F-sharp as vibrant/twangy and E-flat as softer/mellow.", "Use these adjectives as hints, not visual-color associations or a demand for a concrete sensation.", "Transposing instrumentalists use the written notes producing those concert pitches; a B-flat trumpet uses written G-sharp and F."],
+      "materials": {"instrument": "own familiar live instrument", "pitch_targets": ["concert F-sharp", "concert E-flat"], "octave": null},
+      "presentation": "Self-play and listen; the recorded examples illustrate the comparison but are not a required recognition test.",
+      "response": "Attend to each tone's subtle quality; no named or sung answer is required.",
+      "correction": null,
+      "completion": {"kind": "exploratory_assignment", "details": "Have a listen, then continue the master class. The closing reminder suggests a break and continuing fresh tomorrow; no count or accuracy threshold."},
+      "evidence": [
+        {"segment_id": 260, "start": 1261.02, "end": 1269.32, "quote": "this top tone, this F sharp, has a kind of a twangy feeling to it."},
+        {"segment_id": 261, "start": 1271.46, "end": 1279.12, "quote": "this E flat, this bottom tone, has a softer, more mellow sound to it."},
+        {"segment_id": 305, "start": 1450.42, "end": 1455.92, "quote": "What I'd like you to do is go to your own instrument right now and have a listen."},
+        {"segment_id": 307, "start": 1458.82, "end": 1464.28, "quote": "we have to use concert pitches of these tones."},
+        {"segment_id": 309, "start": 1467.64, "end": 1472.6, "quote": "the tones you're going to be listening for are G-sharp and F on your trumpet."},
+        {"segment_id": 313, "start": 1480.5, "end": 1484.18, "quote": "So we'll break now, and when you've had a listen, we'll continue with our master class."},
+        {"segment_id": 314, "start": 1484.18, "end": 1495.91, "quote": "take a break and continue fresh tomorrow."}
+      ],
+      "prerequisites": [],
+      "implementation_decisions": ["Keep this non-scored and live-instrument-oriented; a synthesized comparison would be an explicit digital adaptation, not verified source audio."],
+      "uncertainties": ["Exact registers, duration, repetitions, ordering and pass criterion are not specified.", "The text identifies intended notes; their actual recorded performance has not been checked."]
+    }
+  ],
+  "carry_forward": [],
+  "open_questions": ["Do not create a universal visual-color chart, vocal-tension test, or chromatic naming round from the conceptual demonstrations."],
+  "trainer_mapping": []
+}

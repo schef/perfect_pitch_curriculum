@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "lesson_id": "master-class-15",
+  "source_audio": "David Lucas Burge - Master Class 15 - The Perfect Pitch Ear Training SuperCourse Unlisted [sxJDC_P1TQE].mp3",
+  "source_sha256": "871edce1a80858b31abaf8462969991aa1d1717b74ba9227a1b2558c11c63610",
+  "review_status": "text_supported_audio_unverified",
+  "lesson_role": "Commentary on awareness and the whole musician; no new color-hearing drill, tone collection, or verification assignment.",
+  "practices": [
+    {
+      "id": "master-class-15-p01",
+      "info": {
+        "purpose": "Find the practical readiness guidance, separately from the lecture's medical and drug-related claims.",
+        "source_lesson_id": "master-class-15",
+        "source_audio": "David Lucas Burge - Master Class 15 - The Perfect Pitch Ear Training SuperCourse Unlisted [sxJDC_P1TQE].mp3",
+        "source_windows": [
+          {"start": 717.49, "end": 731.35, "description": "Be rested and alert rather than falling asleep during practice."},
+          {"start": 732.17, "end": 757.17, "description": "General nourishment, exercise, recreation, relaxation and meditation guidance; no prescribed regimen."}
+        ],
+        "review_status": "text_supported_audio_unverified"
+      },
+      "name": "Be rested and alert for practice",
+      "relationship": "continued",
+      "audience": [
+        "all learners"
+      ],
+      "skill": "Practice readiness",
+      "source_instructions": [
+        "Be properly rested and alert rather than half falling asleep during ear training.",
+        "The instructor also encourages nourishment, exercise, recreation, relaxation and meditation as whole-musician support, without a prescribed regimen."
+      ],
+      "materials": {},
+      "presentation": "Preparation for ordinary practice, not a note-identification trial.",
+      "response": "Approach practice alert; no response is scored.",
+      "correction": null,
+      "completion": {
+        "kind": "ongoing",
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 131,
+          "start": 717.49,
+          "end": 720.65,
+          "quote": " We have to be properly rested."
+        },
+        {
+          "segment_id": 132,
+          "start": 720.75,
+          "end": 723.29,
+          "quote": " I said earlier, if you want to practice best,"
+        },
+        {
+          "segment_id": 133,
+          "start": 723.51,
+          "end": 724.51,
+          "quote": " you have to be alert."
+        },
+        {
+          "segment_id": 134,
+          "start": 724.69,
+          "end": 726.43,
+          "quote": " You can't sit there and be half falling asleep"
+        },
+        {
+          "segment_id": 135,
+          "start": 726.43,
+          "end": 728.75,
+          "quote": " and expect that you're going to train your ear"
+        },
+        {
+          "segment_id": 136,
+          "start": 728.75,
+          "end": 731.35,
+          "quote": " because the ear just won't hear if it's sleepy."
+        },
+        {
+          "segment_id": 137,
+          "start": 732.17,
+          "end": 735.11,
+          "quote": " We have to be properly nourished."
+        },
+        {
+          "segment_id": 138,
+          "start": 735.11,
+          "end": 742.19,
+          "quote": " We have to have proper exercise, proper recreation, relaxation, meditation, anything that helps"
+        },
+        {
+          "segment_id": 139,
+          "start": 743.03,
+          "end": 751.03,
+          "quote": " in improving the awareness of the musician as a whole will improve the awareness of pitch,"
+        },
+        {
+          "segment_id": 140,
+          "start": 752.05,
+          "end": 757.17,
+          "quote": " the awareness of musical processes, and everything that has to do with music."
+        }
+      ],
+      "prerequisites": [],
+      "implementation_decisions": [
+        "Represent readiness guidance, not the lecture’s drug mechanism claims, as the usable task."
+      ],
+      "uncertainties": [
+        "No readiness test, timing prescription or pass criterion is supplied."
+      ]
+    }
+  ],
+  "carry_forward": [
+    {
+      "instruction": "Color-hearing familiarity is described as developing gradually through the exercises; this is general encouragement, not a new assigned drill sequence.",
+      "evidence": [
+        {
+          "segment_id": 69,
+          "start": 360.1,
+          "end": 366.22,
+          "quote": " find. Now, at first, you may find when you're first starting your color hearing technique"
+        },
+        {
+          "segment_id": 70,
+          "start": 366.22,
+          "end": 373.9,
+          "quote": " exercises that you can hear the initial colors, the twang and the mellow, you hear them. But"
+        },
+        {
+          "segment_id": 71,
+          "start": 373.9,
+          "end": 381.04,
+          "quote": " what we have to do is we have to get deeper and be able to sort out these colors. In the"
+        },
+        {
+          "segment_id": 72,
+          "start": 381.04,
+          "end": 389.42,
+          "quote": " beginning days, the ear just hears them superficially, and then gradually we do more and more practicing"
+        },
+        {
+          "segment_id": 73,
+          "start": 389.42,
+          "end": 396.68,
+          "quote": " of the color hearing technique exercises and what was a very abstract perception the ear starts to sort out."
+        },
+        {
+          "segment_id": 75,
+          "start": 401.12,
+          "end": 409.16,
+          "quote": " But gradually when we just do the exercises the ear starts to be more and more familiar with what these colors are."
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "The lecture makes broad claims about recreational drugs, brain/circuit damage, recovery and perfect-pitch eligibility. These are attributed instructor claims, not established medical facts or practice instructions.",
+    "No specific drug, dose, recovery interval, lifestyle schedule or scored awareness measure is established. Do not create abstinence/recovery trainer drills.",
+    "No new keyboard, guitar, team or meditation assignment is given; earlier drill sets are not automatically reissued."
+  ],
+  "trainer_mapping": []
+}

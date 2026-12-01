@@ -1,0 +1,668 @@
+{
+  "schema_version": 1,
+  "lesson_id": "master-class-22",
+  "source_audio": "David Lucas Burge - Master Class 22 - The Perfect Pitch Ear Training SuperCourse [lZs7kFm74sA].mp3",
+  "source_sha256": "70f97a4af687c73db03c1079418f70572a9097be61dc4d981242191c623566e7",
+  "review_status": "text_supported_audio_unverified",
+  "lesson_role": "Phase 2 assignments: mixed white/black keyboard triples, guitar reference cycle, final team tone and separate diminished-seventh patterns.",
+  "practices": [
+    {
+      "id": "master-class-22-p01",
+      "info": {"purpose": "Check mixed keyboard triples with two white keys and one black key, including free selection guidance.", "source_lesson_id": "master-class-22", "source_audio": "David Lucas Burge - Master Class 22 - The Perfect Pitch Ear Training SuperCourse [lZs7kFm74sA].mp3", "source_windows": [{"start": 89.44, "end": 134.84, "description": "Two white tones plus one black tone played harmonically; examples allow different hand allocations."}, {"start": 166.82, "end": 186.5, "description": "Reach out blindly for consonant or dissonant combinations; recap of both mixed-triple drills."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Two white tones with one black tone",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboard"
+      ],
+      "skill": "mixed harmonic triple identification",
+      "source_instructions": [
+        "Play 2 white tones and 1 black tones together.",
+        "Use any keyboard location; reach out blindly rather than choosing only familiar consonances."
+      ],
+      "materials": {
+        "instrument": "keyboard",
+        "white_tones": 2,
+        "black_tones": 1
+      },
+      "presentation": "All three tones harmonically; hand arrangement is not fixed.",
+      "response": null,
+      "correction": null,
+      "completion": {
+        "kind": null,
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 12,
+          "start": 89.44,
+          "end": 98.5,
+          "quote": "different. We have white doubles at the same time as a black single. That means I'm playing"
+        },
+        {
+          "segment_id": 13,
+          "start": 98.5,
+          "end": 109.8,
+          "quote": "right now two white tones and one black tone. I'm playing E, A with my left hand and my"
+        },
+        {
+          "segment_id": 14,
+          "start": 109.8,
+          "end": 115.64,
+          "quote": "right hand is playing E flat. But you can do this anywhere on the keyboard. Anything"
+        },
+        {
+          "segment_id": 15,
+          "start": 115.64,
+          "end": 116.16,
+          "quote": "Anything you want."
+        },
+        {
+          "segment_id": 16,
+          "start": 117.6,
+          "end": 126.98,
+          "quote": "Now I've got Eb, B in my left hand, and a D in my right hand."
+        },
+        {
+          "segment_id": 17,
+          "start": 127.5,
+          "end": 131.26,
+          "quote": "So you're going to have two white tones and one black tone."
+        },
+        {
+          "segment_id": 18,
+          "start": 131.5,
+          "end": 134.84,
+          "quote": "You can play them in any order you want, harmonically."
+        },
+        {
+          "segment_id": 20,
+          "start": 138.0,
+          "end": 139.7,
+          "quote": "The second drill is just the reverse."
+        },
+        {
+          "segment_id": 21,
+          "start": 139.7,
+          "end": 143.6,
+          "quote": "Two black tones and one white tone."
+        },
+        {
+          "segment_id": 26,
+          "start": 166.82,
+          "end": 173.84,
+          "quote": "So play your dissonant chords and your harmonious chords, but actually you won't really be choosing."
+        },
+        {
+          "segment_id": 27,
+          "start": 173.92,
+          "end": 177.46,
+          "quote": "You'll just be reaching out blindly and playing whatever you want."
+        },
+        {
+          "segment_id": 28,
+          "start": 178.26,
+          "end": 185.04,
+          "quote": "So first we do two whites with one black, then we do two blacks with one white, all harmonically."
+        },
+        {
+          "segment_id": 29,
+          "start": 185.2,
+          "end": 186.5,
+          "quote": "That's your assignment."
+        }
+      ],
+      "prerequisites": [],
+      "implementation_decisions": [
+        "Spoken note combinations are examples rather than fixed templates or verified played pitches."
+      ],
+      "uncertainties": [
+        "No verification quota or response/correction protocol is restated."
+      ]
+    },
+    {
+      "id": "master-class-22-p02",
+      "info": {"purpose": "Check the reversed key-color balance and free selection guidance for keyboard triples.", "source_lesson_id": "master-class-22", "source_audio": "David Lucas Burge - Master Class 22 - The Perfect Pitch Ear Training SuperCourse [lZs7kFm74sA].mp3", "source_windows": [{"start": 138.0, "end": 143.6, "description": "Reverse the first drill: two black tones with one white tone."}, {"start": 166.82, "end": 186.5, "description": "Choose blindly rather than only familiar consonances; all three tones sound harmonically."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Two black tones with one white tone",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboard"
+      ],
+      "skill": "mixed harmonic triple identification",
+      "source_instructions": [
+        "Play 1 white tones and 2 black tones together.",
+        "Use any keyboard location; reach out blindly rather than choosing only familiar consonances."
+      ],
+      "materials": {
+        "instrument": "keyboard",
+        "white_tones": 1,
+        "black_tones": 2
+      },
+      "presentation": "All three tones harmonically; hand arrangement is not fixed.",
+      "response": null,
+      "correction": null,
+      "completion": {
+        "kind": null,
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 12,
+          "start": 89.44,
+          "end": 98.5,
+          "quote": "different. We have white doubles at the same time as a black single. That means I'm playing"
+        },
+        {
+          "segment_id": 13,
+          "start": 98.5,
+          "end": 109.8,
+          "quote": "right now two white tones and one black tone. I'm playing E, A with my left hand and my"
+        },
+        {
+          "segment_id": 14,
+          "start": 109.8,
+          "end": 115.64,
+          "quote": "right hand is playing E flat. But you can do this anywhere on the keyboard. Anything"
+        },
+        {
+          "segment_id": 15,
+          "start": 115.64,
+          "end": 116.16,
+          "quote": "Anything you want."
+        },
+        {
+          "segment_id": 16,
+          "start": 117.6,
+          "end": 126.98,
+          "quote": "Now I've got Eb, B in my left hand, and a D in my right hand."
+        },
+        {
+          "segment_id": 17,
+          "start": 127.5,
+          "end": 131.26,
+          "quote": "So you're going to have two white tones and one black tone."
+        },
+        {
+          "segment_id": 18,
+          "start": 131.5,
+          "end": 134.84,
+          "quote": "You can play them in any order you want, harmonically."
+        },
+        {
+          "segment_id": 20,
+          "start": 138.0,
+          "end": 139.7,
+          "quote": "The second drill is just the reverse."
+        },
+        {
+          "segment_id": 21,
+          "start": 139.7,
+          "end": 143.6,
+          "quote": "Two black tones and one white tone."
+        },
+        {
+          "segment_id": 26,
+          "start": 166.82,
+          "end": 173.84,
+          "quote": "So play your dissonant chords and your harmonious chords, but actually you won't really be choosing."
+        },
+        {
+          "segment_id": 27,
+          "start": 173.92,
+          "end": 177.46,
+          "quote": "You'll just be reaching out blindly and playing whatever you want."
+        },
+        {
+          "segment_id": 28,
+          "start": 178.26,
+          "end": 185.04,
+          "quote": "So first we do two whites with one black, then we do two blacks with one white, all harmonically."
+        },
+        {
+          "segment_id": 29,
+          "start": 185.2,
+          "end": 186.5,
+          "quote": "That's your assignment."
+        }
+      ],
+      "prerequisites": [],
+      "implementation_decisions": [
+        "Spoken note combinations are examples rather than fixed templates or verified played pitches."
+      ],
+      "uncertainties": [
+        "No verification quota or response/correction protocol is restated."
+      ]
+    },
+    {
+      "id": "master-class-22-p03",
+      "info": {"purpose": "Check the guitar cycle through three reference strings with two intervening tones each.", "source_lesson_id": "master-class-22", "source_audio": "David Lucas Burge - Master Class 22 - The Perfect Pitch Ear Training SuperCourse [lZs7kFm74sA].mp3", "source_windows": [{"start": 188.12, "end": 214.94, "description": "A, D, and G string references, each followed by two any-tone entries, then repeat from A."}], "review_status": "text_supported_audio_unverified"},
+      "name": "A-, D-, G-string reference cycle",
+      "relationship": "modified",
+      "audience": [
+        "solo guitar"
+      ],
+      "skill": "identification between reference tones",
+      "source_instructions": [
+        "A string, any tone, any tone; D string, any tone, any tone; G string, any tone, any tone; return to A string and repeat."
+      ],
+      "materials": {
+        "instrument": "guitar",
+        "references": [
+          "A string",
+          "D string",
+          "G string"
+        ]
+      },
+      "presentation": "Reference tone followed by two any-tone entries for each reference string.",
+      "response": null,
+      "correction": null,
+      "completion": {
+        "kind": null,
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 30,
+          "start": 188.12,
+          "end": 191.44,
+          "quote": "Solo guitar, here's your formula."
+        },
+        {
+          "segment_id": 31,
+          "start": 191.44,
+          "end": 204.66,
+          "quote": "formula. A string, any tone, any tone, D string, any tone, any tone, G string, any tone, any"
+        },
+        {
+          "segment_id": 32,
+          "start": 204.66,
+          "end": 214.94,
+          "quote": "tone, then back to A string and it repeats. And now teams, we're going to add our final"
+        }
+      ],
+      "prerequisites": [],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "No verification count, harmonic alternative, or detailed response/correction is stated."
+      ]
+    },
+    {
+      "id": "master-class-22-p04",
+      "info": {"purpose": "Check the final non-guitar team tone and continued single/double/triple work.", "source_lesson_id": "master-class-22", "source_audio": "David Lucas Burge - Master Class 22 - The Perfect Pitch Ear Training SuperCourse [lZs7kFm74sA].mp3", "source_windows": [{"start": 214.94, "end": 231.7, "description": "Most teams add B-flat; practice singles, doubles, and triples. Guitar A-sharp is a separate variant."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Add final team tone B-flat",
+      "relationship": "modified",
+      "audience": [
+        "teams other than guitar"
+      ],
+      "skill": "full tone-set identification",
+      "source_instructions": [
+        "Add B-flat.",
+        "Practice single tones, double tones, and triple tones."
+      ],
+      "materials": {
+        "added_tone": "B-flat",
+        "tone_counts": [
+          1,
+          2,
+          3
+        ]
+      },
+      "presentation": null,
+      "response": null,
+      "correction": null,
+      "completion": {
+        "kind": null,
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 32,
+          "start": 204.66,
+          "end": 214.94,
+          "quote": "tone, then back to A string and it repeats. And now teams, we're going to add our final"
+        },
+        {
+          "segment_id": 33,
+          "start": 214.94,
+          "end": 224.46,
+          "quote": "tone. B-flat for most teams and the guitarists are adding the A-sharp. We'll"
+        },
+        {
+          "segment_id": 34,
+          "start": 224.46,
+          "end": 231.7,
+          "quote": "practice single tones, double tones, and triple tones. Also, we'll do our new"
+        }
+      ],
+      "prerequisites": [
+        "Existing team tone set."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "Full inventory and trial procedures are inherited rather than restated."
+      ]
+    },
+    {
+      "id": "master-class-22-p05",
+      "info": {"purpose": "Check the final guitar-team tone and continued single/double/triple work.", "source_lesson_id": "master-class-22", "source_audio": "David Lucas Burge - Master Class 22 - The Perfect Pitch Ear Training SuperCourse [lZs7kFm74sA].mp3", "source_windows": [{"start": 214.94, "end": 231.7, "description": "Guitar teams add A-sharp; practice singles, doubles, and triples. Other teams use B-flat wording."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Add final team tone A-sharp",
+      "relationship": "modified",
+      "audience": [
+        "guitar teams"
+      ],
+      "skill": "full tone-set identification",
+      "source_instructions": [
+        "Add A-sharp.",
+        "Practice single tones, double tones, and triple tones."
+      ],
+      "materials": {
+        "added_tone": "A-sharp",
+        "tone_counts": [
+          1,
+          2,
+          3
+        ]
+      },
+      "presentation": null,
+      "response": null,
+      "correction": null,
+      "completion": {
+        "kind": null,
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 32,
+          "start": 204.66,
+          "end": 214.94,
+          "quote": "tone, then back to A string and it repeats. And now teams, we're going to add our final"
+        },
+        {
+          "segment_id": 33,
+          "start": 214.94,
+          "end": 224.46,
+          "quote": "tone. B-flat for most teams and the guitarists are adding the A-sharp. We'll"
+        },
+        {
+          "segment_id": 34,
+          "start": 224.46,
+          "end": 231.7,
+          "quote": "practice single tones, double tones, and triple tones. Also, we'll do our new"
+        }
+      ],
+      "prerequisites": [
+        "Existing team tone set."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "Full inventory and trial procedures are inherited rather than restated."
+      ]
+    },
+    {
+      "id": "master-class-22-p06",
+      "info": {"purpose": "Check the new non-guitar diminished-seventh set and the instruction to review all three patterns separately.", "source_lesson_id": "master-class-22", "source_audio": "David Lucas Burge - Master Class 22 - The Perfect Pitch Ear Training SuperCourse [lZs7kFm74sA].mp3", "source_windows": [{"start": 231.7, "end": 240.3, "description": "New diminished-seventh set: C-sharp, E, G, B-flat."}, {"start": 249.7, "end": 281.16, "description": "Practice each of the three patterns separately until mastery feels established, then proceed to class 23."}], "review_status": "text_supported_audio_unverified"},
+      "name": "New diminished-seventh set and separate review",
+      "relationship": "modified",
+      "audience": [
+        "teams other than guitar"
+      ],
+      "skill": "diminished-seventh pattern identification",
+      "source_instructions": [
+        "Add the new diminished-seventh chord.",
+        "Practice each of the three diminished-seventh drills separately again, including the earlier two."
+      ],
+      "materials": {
+        "new_chord_tones": [
+          "C-sharp",
+          "E",
+          "G",
+          "B-flat"
+        ],
+        "pattern_count": 3
+      },
+      "presentation": "Three separate diminished-seventh drills, not the combined set of class 20.",
+      "response": null,
+      "correction": null,
+      "completion": {
+        "kind": "self_assessed",
+        "details": "Work until you feel you have mastered the drills, then proceed to class 23."
+      },
+      "evidence": [
+        {
+          "segment_id": 35,
+          "start": 231.7,
+          "end": 237.28,
+          "quote": "diminished seventh drill. We've got a new diminished seventh chord with C-sharp, E,"
+        },
+        {
+          "segment_id": 36,
+          "start": 237.28,
+          "end": 240.3,
+          "quote": "E, G, and B-flat."
+        },
+        {
+          "segment_id": 37,
+          "start": 241.98,
+          "end": 247.88,
+          "quote": "Guitarists, you have the A-sharp, C-sharp, E, G."
+        },
+        {
+          "segment_id": 38,
+          "start": 249.7,
+          "end": 253.36,
+          "quote": "So now we have three different diminished seventh drills."
+        },
+        {
+          "segment_id": 39,
+          "start": 253.68,
+          "end": 258.36,
+          "quote": "So I'd like you to practice each one of them separately again,"
+        },
+        {
+          "segment_id": 40,
+          "start": 258.92,
+          "end": 261.0,
+          "quote": "even though you've already done the other two,"
+        },
+        {
+          "segment_id": 41,
+          "start": 261.6,
+          "end": 263.64,
+          "quote": "and the first one you've already done twice before."
+        },
+        {
+          "segment_id": 42,
+          "start": 263.64,
+          "end": 269.96,
+          "quote": "but we're going to practice them all again separately so work on all these"
+        },
+        {
+          "segment_id": 43,
+          "start": 269.96,
+          "end": 274.04,
+          "quote": "drills team players until you feel you've mastered them and then I'll see"
+        },
+        {
+          "segment_id": 44,
+          "start": 274.04,
+          "end": 281.16,
+          "quote": "everyone again on our final lesson of phase 2 in master class 23"
+        }
+      ],
+      "prerequisites": [
+        "The earlier two diminished-seventh patterns."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "Earlier pattern spellings and exact trial format are not restated."
+      ]
+    },
+    {
+      "id": "master-class-22-p07",
+      "info": {"purpose": "Check the guitar diminished-seventh spelling and the separate review of all three patterns.", "source_lesson_id": "master-class-22", "source_audio": "David Lucas Burge - Master Class 22 - The Perfect Pitch Ear Training SuperCourse [lZs7kFm74sA].mp3", "source_windows": [{"start": 241.98, "end": 247.88, "description": "Guitar set: A-sharp, C-sharp, E, G."}, {"start": 249.7, "end": 281.16, "description": "Review all three diminished-seventh drills separately until mastery feels established."}], "review_status": "text_supported_audio_unverified"},
+      "name": "New diminished-seventh set and separate review",
+      "relationship": "modified",
+      "audience": [
+        "guitar teams"
+      ],
+      "skill": "diminished-seventh pattern identification",
+      "source_instructions": [
+        "Add the new diminished-seventh chord.",
+        "Practice each of the three diminished-seventh drills separately again, including the earlier two."
+      ],
+      "materials": {
+        "new_chord_tones": [
+          "A-sharp",
+          "C-sharp",
+          "E",
+          "G"
+        ],
+        "pattern_count": 3
+      },
+      "presentation": "Three separate diminished-seventh drills, not the combined set of class 20.",
+      "response": null,
+      "correction": null,
+      "completion": {
+        "kind": "self_assessed",
+        "details": "Work until you feel you have mastered the drills, then proceed to class 23."
+      },
+      "evidence": [
+        {
+          "segment_id": 35,
+          "start": 231.7,
+          "end": 237.28,
+          "quote": "diminished seventh drill. We've got a new diminished seventh chord with C-sharp, E,"
+        },
+        {
+          "segment_id": 36,
+          "start": 237.28,
+          "end": 240.3,
+          "quote": "E, G, and B-flat."
+        },
+        {
+          "segment_id": 37,
+          "start": 241.98,
+          "end": 247.88,
+          "quote": "Guitarists, you have the A-sharp, C-sharp, E, G."
+        },
+        {
+          "segment_id": 38,
+          "start": 249.7,
+          "end": 253.36,
+          "quote": "So now we have three different diminished seventh drills."
+        },
+        {
+          "segment_id": 39,
+          "start": 253.68,
+          "end": 258.36,
+          "quote": "So I'd like you to practice each one of them separately again,"
+        },
+        {
+          "segment_id": 40,
+          "start": 258.92,
+          "end": 261.0,
+          "quote": "even though you've already done the other two,"
+        },
+        {
+          "segment_id": 41,
+          "start": 261.6,
+          "end": 263.64,
+          "quote": "and the first one you've already done twice before."
+        },
+        {
+          "segment_id": 42,
+          "start": 263.64,
+          "end": 269.96,
+          "quote": "but we're going to practice them all again separately so work on all these"
+        },
+        {
+          "segment_id": 43,
+          "start": 269.96,
+          "end": 274.04,
+          "quote": "drills team players until you feel you've mastered them and then I'll see"
+        },
+        {
+          "segment_id": 44,
+          "start": 274.04,
+          "end": 281.16,
+          "quote": "everyone again on our final lesson of phase 2 in master class 23"
+        }
+      ],
+      "prerequisites": [
+        "The earlier two diminished-seventh patterns."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "Earlier pattern spellings and exact trial format are not restated."
+      ]
+    }
+  ],
+  "carry_forward": [
+    {
+      "instruction": "The E-flat/B/D example illustrates that hand allocation need not match key color: E-flat and B are described in the left hand, D in the right. It remains two white keys and one black key.",
+      "evidence": [
+        {
+          "segment_id": 16,
+          "start": 117.6,
+          "end": 126.98,
+          "quote": "Now I've got Eb, B in my left hand, and a D in my right hand."
+        },
+        {
+          "segment_id": 17,
+          "start": 127.5,
+          "end": 131.26,
+          "quote": "So you're going to have two white tones and one black tone."
+        },
+        {
+          "segment_id": 18,
+          "start": 131.5,
+          "end": 134.84,
+          "quote": "You can play them in any order you want, harmonically."
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    {
+      "question": "The opening text at 00:05–00:19 is anomalous and unrelated to the lesson; it supplies no curriculum instruction.",
+      "evidence": [
+        {
+          "segment_id": 1,
+          "start": 5.04,
+          "end": 7.94,
+          "quote": "Prior to the board game, you made a classic internet delay."
+        },
+        {
+          "segment_id": 2,
+          "start": 8.3,
+          "end": 9.04,
+          "quote": "Save you, Alvin."
+        },
+        {
+          "segment_id": 3,
+          "start": 9.1,
+          "end": 10.08,
+          "quote": "What is it?"
+        },
+        {
+          "segment_id": 4,
+          "start": 10.12,
+          "end": 10.44,
+          "quote": "Unbelievable."
+        },
+        {
+          "segment_id": 5,
+          "start": 11.1,
+          "end": 11.82,
+          "quote": "Sunny days?"
+        },
+        {
+          "segment_id": 6,
+          "start": 12.86,
+          "end": 18.84,
+          "quote": "Dot com."
+        }
+      ]
+    }
+  ],
+  "trainer_mapping": []
+}

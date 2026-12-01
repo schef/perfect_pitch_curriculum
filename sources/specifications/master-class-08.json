@@ -1,0 +1,1936 @@
+{
+  "schema_version": 1,
+  "lesson_id": "master-class-08",
+  "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+  "source_sha256": "8a0eb0387bb226c3706efc95d9908ad3ccb5013d708c98253e8aa3c4a4f91db9",
+  "review_status": "text_supported_audio_unverified",
+  "lesson_role": "Phase 1: keyboard thirds identification; capoed guitar-string identification; four-tone meditation and team collections.",
+  "practices": [
+    {
+      "id": "master-class-08-p01",
+      "name": "Ascending melodic white thirds",
+      "relationship": "introduced",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify both pitches without singing",
+      "source_instructions": [
+        "Reach out without looking and play two white tones with one intervening white key.",
+        "Identify tones by listening, not by singing.",
+        "Work slowly and let attention settle into the tones."
+      ],
+      "materials": {
+        "pitch_collection": "C-major white keys only",
+        "interval": "diatonic third",
+        "register": null,
+        "optional_help": null
+      },
+      "presentation": "melodic; lower then higher",
+      "response": "Name both notes lower then higher; do not sing.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 35,
+          "start": 202.46,
+          "end": 210.46,
+          "quote": "In a previous session, we unlocked the sounds of our major and minor thirds, and we sang"
+        },
+        {
+          "segment_id": 38,
+          "start": 218.95,
+          "end": 226.03,
+          "quote": "Remember, we're just using the white tones only because we're sticking with a C major scale pattern at this point."
+        },
+        {
+          "segment_id": 39,
+          "start": 226.45,
+          "end": 235.49,
+          "quote": "We have one tone, we skip a white tone, and then it's the next tone up. All these tones."
+        },
+        {
+          "segment_id": 46,
+          "start": 259.77,
+          "end": 264.91,
+          "quote": "You just reach out and play any of your two white tones."
+        },
+        {
+          "segment_id": 47,
+          "start": 265.15,
+          "end": 269.6,
+          "quote": "You play them melodically and you identify them."
+        },
+        {
+          "segment_id": 49,
+          "start": 272.92,
+          "end": 274.62,
+          "quote": "Now we're not looking at the keyboard."
+        },
+        {
+          "segment_id": 50,
+          "start": 274.74,
+          "end": 277.96,
+          "quote": "We're just reaching out blindly and playing an example."
+        },
+        {
+          "segment_id": 51,
+          "start": 281.8,
+          "end": 289.22,
+          "quote": "B, D. We're going to start by doing ascending melodic thirds, just like we're doing here."
+        },
+        {
+          "segment_id": 52,
+          "start": 290.58,
+          "end": 294.52,
+          "quote": "You start with the lower tone, and then you play the higher tone."
+        },
+        {
+          "segment_id": 53,
+          "start": 294.86,
+          "end": 300.94,
+          "quote": "And we'll do one verification round with our ascending melodic thirds."
+        },
+        {
+          "segment_id": 71,
+          "start": 425.58,
+          "end": 433.4,
+          "quote": "now remember go slowly don't listen too fast we're not doing speed recognition"
+        },
+        {
+          "segment_id": 74,
+          "start": 445.24,
+          "end": 451.5,
+          "quote": "in to the tones as you listen. Even if you find them very easy, let your ears"
+        },
+        {
+          "segment_id": 75,
+          "start": 451.5,
+          "end": 458.06,
+          "quote": "sink into the tones, into the music. This is your assignment for solo keyboards."
+        }
+      ],
+      "prerequisites": [
+        "Earlier major/minor-third unlocking and bottom-up singing, explicitly recalled in this lesson segments 35–36."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "No octave range is assigned."
+      ],
+      "info": {
+        "purpose": "Identify both pitches without singing. Reach out without looking and play two white tones with one intervening white key.",
+        "source_lesson_id": "master-class-08",
+        "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+        "source_windows": [
+          {
+            "start": 202.46,
+            "end": 210.46,
+            "description": "Ascending melodic white thirds — assignment context and practice guidance (source segments 35)."
+          },
+          {
+            "start": 218.95,
+            "end": 235.49,
+            "description": "Ascending melodic white thirds — instructions and/or worked examples (source segments 38–39)."
+          },
+          {
+            "start": 259.77,
+            "end": 269.6,
+            "description": "Ascending melodic white thirds — instructions and/or worked examples (source segments 46–47)."
+          },
+          {
+            "start": 272.92,
+            "end": 300.94,
+            "description": "Ascending melodic white thirds — instructions and/or worked examples, completion or progression guidance (source segments 49–53)."
+          },
+          {
+            "start": 425.58,
+            "end": 433.4,
+            "description": "Ascending melodic white thirds — instructions and/or worked examples (source segments 71)."
+          },
+          {
+            "start": 445.24,
+            "end": 458.06,
+            "description": "Ascending melodic white thirds — instructions and/or worked examples (source segments 74–75)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-08-p02",
+      "name": "Descending melodic white thirds",
+      "relationship": "introduced",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify both pitches without singing",
+      "source_instructions": [
+        "Reach out without looking and play two white tones with one intervening white key.",
+        "Identify tones by listening, not by singing.",
+        "Work slowly and let attention settle into the tones."
+      ],
+      "materials": {
+        "pitch_collection": "C-major white keys only",
+        "interval": "diatonic third",
+        "register": null,
+        "optional_help": null
+      },
+      "presentation": "melodic; higher then lower",
+      "response": "Name both notes higher then lower; do not sing.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 55,
+          "start": 306.5,
+          "end": 313.78,
+          "quote": "F. And when we pass one verification round with ascending melodic thirds, then we'll"
+        },
+        {
+          "segment_id": 56,
+          "start": 313.78,
+          "end": 324.75,
+          "quote": "do descending melodic thirds, F. When we do the descending ones, of course, we say the"
+        },
+        {
+          "segment_id": 57,
+          "start": 324.75,
+          "end": 332.99,
+          "quote": "tones in the order they were played, A, F. Then we pass one verification round with descending,"
+        },
+        {
+          "segment_id": 71,
+          "start": 425.58,
+          "end": 433.4,
+          "quote": "now remember go slowly don't listen too fast we're not doing speed recognition"
+        },
+        {
+          "segment_id": 74,
+          "start": 445.24,
+          "end": 451.5,
+          "quote": "in to the tones as you listen. Even if you find them very easy, let your ears"
+        },
+        {
+          "segment_id": 75,
+          "start": 451.5,
+          "end": 458.06,
+          "quote": "sink into the tones, into the music. This is your assignment for solo keyboards."
+        }
+      ],
+      "prerequisites": [
+        "Earlier major/minor-third unlocking and bottom-up singing, explicitly recalled in this lesson segments 35–36.",
+        "Pass ascending melodic thirds first (segments 55–57)."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "No octave range is assigned."
+      ],
+      "info": {
+        "purpose": "Identify both pitches without singing. Reach out without looking and play two white tones with one intervening white key.",
+        "source_lesson_id": "master-class-08",
+        "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+        "source_windows": [
+          {
+            "start": 306.5,
+            "end": 332.99,
+            "description": "Descending melodic white thirds — instructions and/or worked examples, completion or progression guidance (source segments 55–57)."
+          },
+          {
+            "start": 425.58,
+            "end": 433.4,
+            "description": "Descending melodic white thirds — instructions and/or worked examples (source segments 71)."
+          },
+          {
+            "start": 445.24,
+            "end": 458.06,
+            "description": "Descending melodic white thirds — instructions and/or worked examples (source segments 74–75)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-08-p03",
+      "name": "Harmonic white thirds",
+      "relationship": "introduced",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify both pitches without singing",
+      "source_instructions": [
+        "Reach out without looking and play two white tones with one intervening white key.",
+        "Identify tones by listening, not by singing.",
+        "Work slowly and let attention settle into the tones."
+      ],
+      "materials": {
+        "pitch_collection": "C-major white keys only",
+        "interval": "diatonic third",
+        "register": null,
+        "optional_help": "Loose harmonic thirds: rock tones back and forth before progressing to strict simultaneous thirds."
+      },
+      "presentation": "harmonic; bottom to top",
+      "response": "Name both notes bottom to top; do not sing.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 58,
+          "start": 332.99,
+          "end": 345.25,
+          "quote": "sending and we move on to harmonic thirds. Just reach out blindly. C, E. Just like this."
+        },
+        {
+          "segment_id": 59,
+          "start": 345.99,
+          "end": 350.99,
+          "quote": "Unlock the tones with your ear and identify the tones you're hearing from bottom to top"
+        },
+        {
+          "segment_id": 60,
+          "start": 350.99,
+          "end": 357.49,
+          "quote": "with our harmonic thirds. Now remember, we're not singing the tones at this point. Before"
+        },
+        {
+          "segment_id": 61,
+          "start": 357.49,
+          "end": 364.09,
+          "quote": "we sang the tones. Now we're only listening and identifying the tones. So singing is absolutely"
+        },
+        {
+          "segment_id": 62,
+          "start": 364.09,
+          "end": 369.19,
+          "quote": "out with this particular drill at this time. We don't want to judge our tones"
+        },
+        {
+          "segment_id": 64,
+          "start": 374.19,
+          "end": 381.79,
+          "quote": "thirds, you can start out by doing loose harmonic thirds. That means you play the"
+        },
+        {
+          "segment_id": 65,
+          "start": 381.79,
+          "end": 388.07,
+          "quote": "harmonic third and if you need some help you can rock the tones back and forth"
+        },
+        {
+          "segment_id": 66,
+          "start": 388.07,
+          "end": 399.16,
+          "quote": "like this, so you can hear them better. We can do the drill loosely like this. You can sort of baby"
+        },
+        {
+          "segment_id": 67,
+          "start": 399.16,
+          "end": 404.98,
+          "quote": "your ear a little bit if you need some help. This is called loose harmonic thirds. Then later when"
+        },
+        {
+          "segment_id": 68,
+          "start": 404.98,
+          "end": 410.76,
+          "quote": "you feel more comfortable, you can stop doing loose thirds and do strict harmonic thirds."
+        },
+        {
+          "segment_id": 69,
+          "start": 410.76,
+          "end": 421.66,
+          "quote": "reach out D F without rocking back and forth and when you can pass a"
+        },
+        {
+          "segment_id": 70,
+          "start": 421.66,
+          "end": 425.58,
+          "quote": "verification round with strict harmonic thirds then you've completed this drill"
+        },
+        {
+          "segment_id": 71,
+          "start": 425.58,
+          "end": 433.4,
+          "quote": "now remember go slowly don't listen too fast we're not doing speed recognition"
+        },
+        {
+          "segment_id": 74,
+          "start": 445.24,
+          "end": 451.5,
+          "quote": "in to the tones as you listen. Even if you find them very easy, let your ears"
+        },
+        {
+          "segment_id": 75,
+          "start": 451.5,
+          "end": 458.06,
+          "quote": "sink into the tones, into the music. This is your assignment for solo keyboards."
+        }
+      ],
+      "prerequisites": [
+        "Earlier major/minor-third unlocking and bottom-up singing, explicitly recalled in this lesson segments 35–36.",
+        "Pass descending melodic thirds first (segments 57–58)."
+      ],
+      "implementation_decisions": [
+        "Loose harmonic playing is assistance, not a separately passed drill; completion requires strict harmonic thirds."
+      ],
+      "uncertainties": [
+        "No octave range is assigned."
+      ],
+      "info": {
+        "purpose": "Identify both pitches without singing. Reach out without looking and play two white tones with one intervening white key.",
+        "source_lesson_id": "master-class-08",
+        "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+        "source_windows": [
+          {
+            "start": 332.99,
+            "end": 369.19,
+            "description": "Harmonic white thirds — instructions and/or worked examples (source segments 58–62)."
+          },
+          {
+            "start": 374.19,
+            "end": 433.4,
+            "description": "Harmonic white thirds — instructions and/or worked examples, completion or progression guidance (source segments 64–71)."
+          },
+          {
+            "start": 445.24,
+            "end": 458.06,
+            "description": "Harmonic white thirds — instructions and/or worked examples (source segments 74–75)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-08-p04",
+      "name": "Capoed open-string naming — E string becomes F",
+      "relationship": "modified",
+      "audience": [
+        "solo guitarists"
+      ],
+      "skill": "Recognize strings at shifted pitches",
+      "source_instructions": [
+        "Capo so that the E string sounds the target pitch; determine the new pitch of every string.",
+        "Repeat earlier string drills: random single strings first, then two strings at once.",
+        "Use the new pitch names, not the original string names."
+      ],
+      "materials": {
+        "instrument": "guitar with capo",
+        "E_string_sounds": "F",
+        "all_string_pitches": null
+      },
+      "presentation": "Random open capoed strings, single then simultaneous pair; optional helper tests familiarity.",
+      "response": "Name the sounding pitch(es).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "subjective_familiarity",
+        "details": "No particular verification round; work until the strings feel known and comfortable. This no-round instruction is explicit for F and continued by the same-drills instruction for A."
+      },
+      "evidence": [
+        {
+          "segment_id": 77,
+          "start": 464.32,
+          "end": 471.9,
+          "quote": "quantification drills. Now for solo guitarists, what I'd like you to do is capo your guitar"
+        },
+        {
+          "segment_id": 78,
+          "start": 472.48,
+          "end": 482.2,
+          "quote": "up to F, like this, so that your E string now plays F. I'm playing here on synthesizer"
+        },
+        {
+          "segment_id": 80,
+          "start": 487.4,
+          "end": 494.1,
+          "quote": "now plays an F. First, figure out what your tones are now for each of your strings."
+        },
+        {
+          "segment_id": 81,
+          "start": 494.32,
+          "end": 500.94,
+          "quote": "Now that you've got the capo on, then repeat the same drills you were doing with your open guitar strings."
+        },
+        {
+          "segment_id": 82,
+          "start": 501.18,
+          "end": 505.08,
+          "quote": "Just play a string at random and see if you know which one it is."
+        },
+        {
+          "segment_id": 83,
+          "start": 505.2,
+          "end": 506.98,
+          "quote": "But this time, call it the new pitch."
+        },
+        {
+          "segment_id": 84,
+          "start": 507.34,
+          "end": 510.74,
+          "quote": "Your E string is now going to be your F string, so you have to call it F."
+        },
+        {
+          "segment_id": 85,
+          "start": 511.68,
+          "end": 517.86,
+          "quote": "So go ahead and redo your guitar strings by ear with this new set of pitches."
+        },
+        {
+          "segment_id": 86,
+          "start": 518.22,
+          "end": 522.82,
+          "quote": "First, we'll do single strings, then two strings at once, just the same way we did it before."
+        },
+        {
+          "segment_id": 87,
+          "start": 522.82,
+          "end": 526.9,
+          "quote": "and you can even get someone else to help you at the end to test you"
+        },
+        {
+          "segment_id": 88,
+          "start": 526.9,
+          "end": 528.68,
+          "quote": "to make sure you really know those strings."
+        },
+        {
+          "segment_id": 89,
+          "start": 529.44,
+          "end": 533.22,
+          "quote": "You don't have to pass any particular verification round."
+        },
+        {
+          "segment_id": 90,
+          "start": 533.4,
+          "end": 536.08,
+          "quote": "Just work with the strings until you feel you know them."
+        }
+      ],
+      "prerequisites": [
+        "Earlier open-string drills; standard tuning is presumed by the discussion."
+      ],
+      "implementation_decisions": [
+        "Do not infer an exact fret position or fill in the entire shifted tuning from guitar theory; lesson 9 explicitly supplies those names."
+      ],
+      "uncertainties": [
+        "Lesson 8 asks the learner to determine string pitches; it does not enumerate the whole tuning."
+      ],
+      "info": {
+        "purpose": "Recognize strings at shifted pitches. Capo so that the E string sounds the target pitch; determine the new pitch of every string.",
+        "source_lesson_id": "master-class-08",
+        "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+        "source_windows": [
+          {
+            "start": 464.32,
+            "end": 482.2,
+            "description": "Capoed open-string naming — E string becomes F — instructions and/or worked examples (source segments 77–78)."
+          },
+          {
+            "start": 487.4,
+            "end": 536.08,
+            "description": "Capoed open-string naming — E string becomes F — instructions and/or worked examples, completion or progression guidance (source segments 80–90)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-08-p05",
+      "name": "Capoed open-string naming — E string becomes A",
+      "relationship": "modified",
+      "audience": [
+        "solo guitarists"
+      ],
+      "skill": "Recognize strings at shifted pitches",
+      "source_instructions": [
+        "Capo so that the E string sounds the target pitch; determine the new pitch of every string.",
+        "Repeat earlier string drills: random single strings first, then two strings at once.",
+        "Use the new pitch names, not the original string names."
+      ],
+      "materials": {
+        "instrument": "guitar with capo",
+        "E_string_sounds": "A",
+        "all_string_pitches": null
+      },
+      "presentation": "Random open capoed strings, single then simultaneous pair; optional helper tests familiarity.",
+      "response": "Name the sounding pitch(es).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "subjective_familiarity",
+        "details": "No particular verification round; work until the strings feel known and comfortable. This no-round instruction is explicit for F and continued by the same-drills instruction for A."
+      },
+      "evidence": [
+        {
+          "segment_id": 91,
+          "start": 537.02,
+          "end": 540.9,
+          "quote": "Then when you feel comfortable, capo up to A."
+        },
+        {
+          "segment_id": 92,
+          "start": 542.94,
+          "end": 545.18,
+          "quote": "So your E string now becomes A,"
+        },
+        {
+          "segment_id": 93,
+          "start": 545.5,
+          "end": 547.8,
+          "quote": "and all your others are moved up accordingly."
+        },
+        {
+          "segment_id": 94,
+          "start": 548.6,
+          "end": 552.28,
+          "quote": "Work on your open guitar strings with this A tuning"
+        },
+        {
+          "segment_id": 95,
+          "start": 552.28,
+          "end": 562.2,
+          "quote": "and do all the same drills again with the A tuning. And remember to sing your A every time just before you start your ear training session."
+        }
+      ],
+      "prerequisites": [
+        "Earlier open-string drills; standard tuning is presumed by the discussion.",
+        "Feel comfortable with F capo position before moving to A (segment 91)."
+      ],
+      "implementation_decisions": [
+        "Do not infer an exact fret position or fill in the entire shifted tuning from guitar theory; lesson 9 explicitly supplies those names."
+      ],
+      "uncertainties": [
+        "Lesson 8 asks the learner to determine string pitches; it does not enumerate the whole tuning."
+      ],
+      "info": {
+        "purpose": "Recognize strings at shifted pitches. Capo so that the E string sounds the target pitch; determine the new pitch of every string.",
+        "source_lesson_id": "master-class-08",
+        "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+        "source_windows": [
+          {
+            "start": 537.02,
+            "end": 562.2,
+            "description": "Capoed open-string naming — E string becomes A — instructions and/or worked examples, completion or progression guidance (source segments 91–95)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-08-p06",
+      "name": "Session-opening reference recall — A",
+      "relationship": "continued",
+      "audience": [
+        "guitarists"
+      ],
+      "skill": "Recall a pitch before reference playback",
+      "source_instructions": [
+        "Before every ear-training session, think up the reference pitch, sing it, and check yourself.",
+        "Do not expect immediate accuracy; keep recalling."
+      ],
+      "materials": {
+        "reference_pitch": "A",
+        "register": null
+      },
+      "presentation": "Before session starts, recall without a played cue.",
+      "response": "Imagine and sing, then check.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": null,
+        "details": "Recurring opening practice, not a passed round."
+      },
+      "evidence": [
+        {
+          "segment_id": 95,
+          "start": 552.28,
+          "end": 562.2,
+          "quote": "and do all the same drills again with the A tuning. And remember to sing your A every time just before you start your ear training session."
+        },
+        {
+          "segment_id": 96,
+          "start": 562.4,
+          "end": 570.12,
+          "quote": "I won't be reminding us of this every time, but every time before we start an ear training session, we should be singing our A."
+        },
+        {
+          "segment_id": 97,
+          "start": 570.32,
+          "end": 580.4,
+          "quote": "The other groups will be singing their Cs. This A is the note that we want to get established in our ears at first as a guitarist."
+        },
+        {
+          "segment_id": 98,
+          "start": 580.4,
+          "end": 585.38,
+          "quote": "So each time we start a session, we want to think up that A and check yourself."
+        },
+        {
+          "segment_id": 99,
+          "start": 586.6,
+          "end": 592.38,
+          "quote": "Not that we're going to be terribly accurate with our A for a while. We're not expecting to be accurate at this point."
+        },
+        {
+          "segment_id": 100,
+          "start": 592.54,
+          "end": 599.3,
+          "quote": "The main thing is we want to keep on recalling the tone. We keep recalling, recalling."
+        },
+        {
+          "segment_id": 101,
+          "start": 599.3,
+          "end": 603.2,
+          "quote": "Even when we're not right, this gets the sound in our ear."
+        },
+        {
+          "segment_id": 111,
+          "start": 665.7,
+          "end": 670.7,
+          "quote": "So right now, our primary focus is getting this A into our ears."
+        }
+      ],
+      "prerequisites": [
+        "Earlier opening C/A recall practice (master-class-07 segments 143–153)."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "The explicit think/check explanation addresses guitarists; the C variant is a reminder that other groups sing C."
+      ],
+      "info": {
+        "purpose": "Recall a pitch before reference playback. Before every ear-training session, think up the reference pitch, sing it, and check yourself.",
+        "source_lesson_id": "master-class-08",
+        "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+        "source_windows": [
+          {
+            "start": 552.28,
+            "end": 603.2,
+            "description": "Session-opening reference recall — A — instructions and/or worked examples, correction or recall guidance (source segments 95–101)."
+          },
+          {
+            "start": 665.7,
+            "end": 670.7,
+            "description": "Session-opening reference recall — A — assignment context and practice guidance (source segments 111)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-08-p07",
+      "name": "Session-opening reference recall — C",
+      "relationship": "continued",
+      "audience": [
+        "other groups"
+      ],
+      "skill": "Recall a pitch before reference playback",
+      "source_instructions": [
+        "Before every ear-training session, think up the reference pitch, sing it, and check yourself.",
+        "Do not expect immediate accuracy; keep recalling."
+      ],
+      "materials": {
+        "reference_pitch": "C",
+        "register": null
+      },
+      "presentation": "Before session starts, recall without a played cue.",
+      "response": "Imagine and sing, then check.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": null,
+        "details": "Recurring opening practice, not a passed round."
+      },
+      "evidence": [
+        {
+          "segment_id": 96,
+          "start": 562.4,
+          "end": 570.12,
+          "quote": "I won't be reminding us of this every time, but every time before we start an ear training session, we should be singing our A."
+        },
+        {
+          "segment_id": 97,
+          "start": 570.32,
+          "end": 580.4,
+          "quote": "The other groups will be singing their Cs. This A is the note that we want to get established in our ears at first as a guitarist."
+        }
+      ],
+      "prerequisites": [
+        "Earlier opening C/A recall practice (master-class-07 segments 143–153)."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "The explicit think/check explanation addresses guitarists; the C variant is a reminder that other groups sing C."
+      ],
+      "info": {
+        "purpose": "Recall a pitch before reference playback. Before every ear-training session, think up the reference pitch, sing it, and check yourself.",
+        "source_lesson_id": "master-class-08",
+        "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+        "source_windows": [
+          {
+            "start": 562.4,
+            "end": 580.4,
+            "description": "Session-opening reference recall — C — instructions and/or worked examples, correction or recall guidance (source segments 96–97)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-08-p08",
+      "name": "Ear-training meditation — non-guitar meditation participants",
+      "relationship": "modified",
+      "audience": [
+        "non-guitar meditation participants"
+      ],
+      "skill": "Aural recall and conscious singing",
+      "source_instructions": [
+        "Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+        "Attend to the tone rather than merely obtaining a correct answer; relative pitch is permitted."
+      ],
+      "materials": {
+        "tones": [
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "instrument": "own instrument for checking",
+        "optional_randomization": "Cards in a hat or bowl (master-class-08 segments 123–126)"
+      },
+      "presentation": "Self-selected or randomly drawn named tone, imagined before sounding.",
+      "response": "Sing the imagined tone, then check.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 115,
+          "start": 684.76,
+          "end": 695.86,
+          "quote": "everybody now. We can continue with C D E and F or A B C sharp and D for our guitarists, except this"
+        },
+        {
+          "segment_id": 116,
+          "start": 695.86,
+          "end": 716.96,
+          "quote": "This time we have to pass a verification round. We have to do 20 in a row correctly. And here's how we'll do it. Choose any of your four tones at random. Let's say E. First we have to think up that tone. Think of what an E sounds like in your mind. Then sing the tone."
+        },
+        {
+          "segment_id": 117,
+          "start": 717.5,
+          "end": 723.08,
+          "quote": "Maybe you'll get the first one wrong, but once you know the first tone, you kind of get oriented."
+        },
+        {
+          "segment_id": 118,
+          "start": 723.6,
+          "end": 727.82,
+          "quote": "So then your next tone will be a lot easier. So don't worry if you get the first tone wrong."
+        },
+        {
+          "segment_id": 120,
+          "start": 734.14,
+          "end": 741.26,
+          "quote": "So your first tone may be wrong, but then you get oriented. So you pick another tone, let's say a C this time."
+        },
+        {
+          "segment_id": 121,
+          "start": 741.26,
+          "end": 748.6,
+          "quote": "you think what the tone is in your mind you sing the tone and then you check the"
+        },
+        {
+          "segment_id": 123,
+          "start": 756.66,
+          "end": 762.96,
+          "quote": "the C now if you like you can write the names of your tones on four different"
+        },
+        {
+          "segment_id": 124,
+          "start": 762.96,
+          "end": 768.44,
+          "quote": "cards and you can put them all in a hat or another bowl one of our famous bowls"
+        },
+        {
+          "segment_id": 125,
+          "start": 768.44,
+          "end": 774.42,
+          "quote": "holes here. Then you can draw out a card and sing whatever the tone is. The card will say"
+        },
+        {
+          "segment_id": 126,
+          "start": 774.42,
+          "end": 780.18,
+          "quote": "D, so you have to sing D next. You have to pass one verification round, 20 in a row,"
+        },
+        {
+          "segment_id": 127,
+          "start": 780.3,
+          "end": 786.96,
+          "quote": "to complete this drill. And remember, it's perfectly fine to use relative pitch. You"
+        },
+        {
+          "segment_id": 128,
+          "start": 786.96,
+          "end": 793.38,
+          "quote": "can count up or down the tones to find the notes. It's no problem. Just sing the tone"
+        },
+        {
+          "segment_id": 129,
+          "start": 793.38,
+          "end": 798.56,
+          "quote": "consciously. This is the thing I want to emphasize with you all. We sing the tone"
+        },
+        {
+          "segment_id": 130,
+          "start": 798.56,
+          "end": 805.94,
+          "quote": "with awareness. Even when you know the tone by relative pitch, be with the tone."
+        },
+        {
+          "segment_id": 131,
+          "start": 806.26,
+          "end": 812.06,
+          "quote": "Sing it with your full attention. Then the ear training is happening. So that's"
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 meditation; master-class-08 segments 115–131 establishes one round of 20 and the imagine–sing–check procedure."
+      ],
+      "implementation_decisions": [
+        "Expanded tone collection only from the explicitly added tone and earlier collection; no register or pitch tolerance assigned."
+      ],
+      "uncertainties": [
+        "No numeric singing tolerance or octave requirement is specified."
+      ],
+      "info": {
+        "purpose": "Aural recall and conscious singing. Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+        "source_lesson_id": "master-class-08",
+        "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+        "source_windows": [
+          {
+            "start": 684.76,
+            "end": 727.82,
+            "description": "Ear-training meditation — non-guitar meditation participants — instructions and/or worked examples, correction or recall guidance, completion or progression guidance (source segments 115–118)."
+          },
+          {
+            "start": 734.14,
+            "end": 748.6,
+            "description": "Ear-training meditation — non-guitar meditation participants — instructions and/or worked examples, correction or recall guidance (source segments 120–121)."
+          },
+          {
+            "start": 756.66,
+            "end": 812.06,
+            "description": "Ear-training meditation — non-guitar meditation participants — instructions and/or worked examples, correction or recall guidance, completion or progression guidance (source segments 123–131)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-08-p09",
+      "name": "Ear-training meditation — guitar meditation participants",
+      "relationship": "modified",
+      "audience": [
+        "guitar meditation participants"
+      ],
+      "skill": "Aural recall and conscious singing",
+      "source_instructions": [
+        "Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+        "Attend to the tone rather than merely obtaining a correct answer; relative pitch is permitted."
+      ],
+      "materials": {
+        "tones": [
+          "A",
+          "B",
+          "C#",
+          "D"
+        ],
+        "instrument": "own instrument for checking",
+        "optional_randomization": "Cards in a hat or bowl (master-class-08 segments 123–126)"
+      },
+      "presentation": "Self-selected or randomly drawn named tone, imagined before sounding.",
+      "response": "Sing the imagined tone, then check.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 115,
+          "start": 684.76,
+          "end": 695.86,
+          "quote": "everybody now. We can continue with C D E and F or A B C sharp and D for our guitarists, except this"
+        },
+        {
+          "segment_id": 116,
+          "start": 695.86,
+          "end": 716.96,
+          "quote": "This time we have to pass a verification round. We have to do 20 in a row correctly. And here's how we'll do it. Choose any of your four tones at random. Let's say E. First we have to think up that tone. Think of what an E sounds like in your mind. Then sing the tone."
+        },
+        {
+          "segment_id": 117,
+          "start": 717.5,
+          "end": 723.08,
+          "quote": "Maybe you'll get the first one wrong, but once you know the first tone, you kind of get oriented."
+        },
+        {
+          "segment_id": 118,
+          "start": 723.6,
+          "end": 727.82,
+          "quote": "So then your next tone will be a lot easier. So don't worry if you get the first tone wrong."
+        },
+        {
+          "segment_id": 120,
+          "start": 734.14,
+          "end": 741.26,
+          "quote": "So your first tone may be wrong, but then you get oriented. So you pick another tone, let's say a C this time."
+        },
+        {
+          "segment_id": 121,
+          "start": 741.26,
+          "end": 748.6,
+          "quote": "you think what the tone is in your mind you sing the tone and then you check the"
+        },
+        {
+          "segment_id": 123,
+          "start": 756.66,
+          "end": 762.96,
+          "quote": "the C now if you like you can write the names of your tones on four different"
+        },
+        {
+          "segment_id": 124,
+          "start": 762.96,
+          "end": 768.44,
+          "quote": "cards and you can put them all in a hat or another bowl one of our famous bowls"
+        },
+        {
+          "segment_id": 125,
+          "start": 768.44,
+          "end": 774.42,
+          "quote": "holes here. Then you can draw out a card and sing whatever the tone is. The card will say"
+        },
+        {
+          "segment_id": 126,
+          "start": 774.42,
+          "end": 780.18,
+          "quote": "D, so you have to sing D next. You have to pass one verification round, 20 in a row,"
+        },
+        {
+          "segment_id": 127,
+          "start": 780.3,
+          "end": 786.96,
+          "quote": "to complete this drill. And remember, it's perfectly fine to use relative pitch. You"
+        },
+        {
+          "segment_id": 128,
+          "start": 786.96,
+          "end": 793.38,
+          "quote": "can count up or down the tones to find the notes. It's no problem. Just sing the tone"
+        },
+        {
+          "segment_id": 129,
+          "start": 793.38,
+          "end": 798.56,
+          "quote": "consciously. This is the thing I want to emphasize with you all. We sing the tone"
+        },
+        {
+          "segment_id": 130,
+          "start": 798.56,
+          "end": 805.94,
+          "quote": "with awareness. Even when you know the tone by relative pitch, be with the tone."
+        },
+        {
+          "segment_id": 131,
+          "start": 806.26,
+          "end": 812.06,
+          "quote": "Sing it with your full attention. Then the ear training is happening. So that's"
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 meditation; master-class-08 segments 115–131 establishes one round of 20 and the imagine–sing–check procedure."
+      ],
+      "implementation_decisions": [
+        "Expanded tone collection only from the explicitly added tone and earlier collection; no register or pitch tolerance assigned."
+      ],
+      "uncertainties": [
+        "No numeric singing tolerance or octave requirement is specified."
+      ],
+      "info": {
+        "purpose": "Aural recall and conscious singing. Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+        "source_lesson_id": "master-class-08",
+        "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+        "source_windows": [
+          {
+            "start": 684.76,
+            "end": 727.82,
+            "description": "Ear-training meditation — guitar meditation participants — instructions and/or worked examples, correction or recall guidance, completion or progression guidance (source segments 115–118)."
+          },
+          {
+            "start": 734.14,
+            "end": 748.6,
+            "description": "Ear-training meditation — guitar meditation participants — instructions and/or worked examples, correction or recall guidance (source segments 120–121)."
+          },
+          {
+            "start": 756.66,
+            "end": 812.06,
+            "description": "Ear-training meditation — guitar meditation participants — instructions and/or worked examples, correction or recall guidance, completion or progression guidance (source segments 123–131)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-08-p10",
+      "name": "Melodic singles — team players — C-based collection",
+      "relationship": "modified",
+      "audience": [
+        "team players — C-based collection"
+      ],
+      "skill": "Pitch identification within the current collection",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "materials": {
+        "tones": [
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "tones_per_example": 1,
+        "spacing": null
+      },
+      "presentation": "Partner plays tones one after another.",
+      "response": "Name tones in the order played (continued team convention).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 18,
+          "start": 132.09,
+          "end": 140.83,
+          "quote": "The tester, the individual who is playing the tones, should be the one to count 20 in"
+        },
+        {
+          "segment_id": 19,
+          "start": 140.83,
+          "end": 143.93,
+          "quote": "a row to see if you get 20 in a row right."
+        },
+        {
+          "segment_id": 21,
+          "start": 149.31,
+          "end": 153.53,
+          "quote": "But the tester should do the counting, not the person doing the listening, because the"
+        },
+        {
+          "segment_id": 24,
+          "start": 157.15,
+          "end": 161.13,
+          "quote": "The person that's doing the testing should count"
+        },
+        {
+          "segment_id": 25,
+          "start": 161.13,
+          "end": 166.27,
+          "quote": "and also make sure that the person who's listening is accurate."
+        },
+        {
+          "segment_id": 133,
+          "start": 817.62,
+          "end": 837.7,
+          "quote": "We'll also be using the same tones, C, D, E, F, or A, B, C-sharp, and D. And we'll simply continue with our melodic singles and doubles and our harmonic doubles, one verification round each, just the way we were doing before, just adding this new tone to our collection."
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 segments 154–188: team singles/doubles, order, correction, and no clues during verification.",
+        "master-class-08 segments 18–32: tester counts and checks accuracy."
+      ],
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence."
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ],
+      "info": {
+        "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+        "source_lesson_id": "master-class-08",
+        "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+        "source_windows": [
+          {
+            "start": 132.09,
+            "end": 143.93,
+            "description": "Melodic singles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 18–19)."
+          },
+          {
+            "start": 149.31,
+            "end": 153.53,
+            "description": "Melodic singles — team players — C-based collection — instructions and/or worked examples (source segments 21)."
+          },
+          {
+            "start": 157.15,
+            "end": 166.27,
+            "description": "Melodic singles — team players — C-based collection — instructions and/or worked examples (source segments 24–25)."
+          },
+          {
+            "start": 817.62,
+            "end": 837.7,
+            "description": "Melodic singles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 133)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-08-p11",
+      "name": "Melodic doubles — team players — C-based collection",
+      "relationship": "modified",
+      "audience": [
+        "team players — C-based collection"
+      ],
+      "skill": "Pitch identification within the current collection",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "materials": {
+        "tones": [
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "tones_per_example": 2,
+        "spacing": "Close or wide; harmonic triples may be together or separated."
+      },
+      "presentation": "Partner plays tones one after another.",
+      "response": "Name tones in the order played (continued team convention).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 18,
+          "start": 132.09,
+          "end": 140.83,
+          "quote": "The tester, the individual who is playing the tones, should be the one to count 20 in"
+        },
+        {
+          "segment_id": 19,
+          "start": 140.83,
+          "end": 143.93,
+          "quote": "a row to see if you get 20 in a row right."
+        },
+        {
+          "segment_id": 21,
+          "start": 149.31,
+          "end": 153.53,
+          "quote": "But the tester should do the counting, not the person doing the listening, because the"
+        },
+        {
+          "segment_id": 24,
+          "start": 157.15,
+          "end": 161.13,
+          "quote": "The person that's doing the testing should count"
+        },
+        {
+          "segment_id": 25,
+          "start": 161.13,
+          "end": 166.27,
+          "quote": "and also make sure that the person who's listening is accurate."
+        },
+        {
+          "segment_id": 133,
+          "start": 817.62,
+          "end": 837.7,
+          "quote": "We'll also be using the same tones, C, D, E, F, or A, B, C-sharp, and D. And we'll simply continue with our melodic singles and doubles and our harmonic doubles, one verification round each, just the way we were doing before, just adding this new tone to our collection."
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 segments 154–188: team singles/doubles, order, correction, and no clues during verification.",
+        "master-class-08 segments 18–32: tester counts and checks accuracy."
+      ],
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence."
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ],
+      "info": {
+        "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+        "source_lesson_id": "master-class-08",
+        "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+        "source_windows": [
+          {
+            "start": 132.09,
+            "end": 143.93,
+            "description": "Melodic doubles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 18–19)."
+          },
+          {
+            "start": 149.31,
+            "end": 153.53,
+            "description": "Melodic doubles — team players — C-based collection — instructions and/or worked examples (source segments 21)."
+          },
+          {
+            "start": 157.15,
+            "end": 166.27,
+            "description": "Melodic doubles — team players — C-based collection — instructions and/or worked examples (source segments 24–25)."
+          },
+          {
+            "start": 817.62,
+            "end": 837.7,
+            "description": "Melodic doubles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 133)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-08-p12",
+      "name": "Harmonic doubles — team players — C-based collection",
+      "relationship": "modified",
+      "audience": [
+        "team players — C-based collection"
+      ],
+      "skill": "Pitch identification within the current collection",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "materials": {
+        "tones": [
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "tones_per_example": 2,
+        "spacing": "Close or wide; harmonic triples may be together or separated."
+      },
+      "presentation": "Partner plays tones together.",
+      "response": "Name tones from bottom to top (continued team convention: master-class-07 segment 161).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 18,
+          "start": 132.09,
+          "end": 140.83,
+          "quote": "The tester, the individual who is playing the tones, should be the one to count 20 in"
+        },
+        {
+          "segment_id": 19,
+          "start": 140.83,
+          "end": 143.93,
+          "quote": "a row to see if you get 20 in a row right."
+        },
+        {
+          "segment_id": 21,
+          "start": 149.31,
+          "end": 153.53,
+          "quote": "But the tester should do the counting, not the person doing the listening, because the"
+        },
+        {
+          "segment_id": 24,
+          "start": 157.15,
+          "end": 161.13,
+          "quote": "The person that's doing the testing should count"
+        },
+        {
+          "segment_id": 25,
+          "start": 161.13,
+          "end": 166.27,
+          "quote": "and also make sure that the person who's listening is accurate."
+        },
+        {
+          "segment_id": 133,
+          "start": 817.62,
+          "end": 837.7,
+          "quote": "We'll also be using the same tones, C, D, E, F, or A, B, C-sharp, and D. And we'll simply continue with our melodic singles and doubles and our harmonic doubles, one verification round each, just the way we were doing before, just adding this new tone to our collection."
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 segments 154–188: team singles/doubles, order, correction, and no clues during verification.",
+        "master-class-08 segments 18–32: tester counts and checks accuracy."
+      ],
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence."
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ],
+      "info": {
+        "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+        "source_lesson_id": "master-class-08",
+        "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+        "source_windows": [
+          {
+            "start": 132.09,
+            "end": 143.93,
+            "description": "Harmonic doubles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 18–19)."
+          },
+          {
+            "start": 149.31,
+            "end": 153.53,
+            "description": "Harmonic doubles — team players — C-based collection — instructions and/or worked examples (source segments 21)."
+          },
+          {
+            "start": 157.15,
+            "end": 166.27,
+            "description": "Harmonic doubles — team players — C-based collection — instructions and/or worked examples (source segments 24–25)."
+          },
+          {
+            "start": 817.62,
+            "end": 837.7,
+            "description": "Harmonic doubles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 133)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-08-p13",
+      "name": "Melodic singles — team guitarists — A-based collection",
+      "relationship": "modified",
+      "audience": [
+        "team guitarists — A-based collection"
+      ],
+      "skill": "Pitch identification within the current collection",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "materials": {
+        "tones": [
+          "A",
+          "B",
+          "C#",
+          "D"
+        ],
+        "tones_per_example": 1,
+        "spacing": null
+      },
+      "presentation": "Partner plays tones one after another.",
+      "response": "Name tones in the order played (continued team convention).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 18,
+          "start": 132.09,
+          "end": 140.83,
+          "quote": "The tester, the individual who is playing the tones, should be the one to count 20 in"
+        },
+        {
+          "segment_id": 19,
+          "start": 140.83,
+          "end": 143.93,
+          "quote": "a row to see if you get 20 in a row right."
+        },
+        {
+          "segment_id": 21,
+          "start": 149.31,
+          "end": 153.53,
+          "quote": "But the tester should do the counting, not the person doing the listening, because the"
+        },
+        {
+          "segment_id": 24,
+          "start": 157.15,
+          "end": 161.13,
+          "quote": "The person that's doing the testing should count"
+        },
+        {
+          "segment_id": 25,
+          "start": 161.13,
+          "end": 166.27,
+          "quote": "and also make sure that the person who's listening is accurate."
+        },
+        {
+          "segment_id": 133,
+          "start": 817.62,
+          "end": 837.7,
+          "quote": "We'll also be using the same tones, C, D, E, F, or A, B, C-sharp, and D. And we'll simply continue with our melodic singles and doubles and our harmonic doubles, one verification round each, just the way we were doing before, just adding this new tone to our collection."
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 segments 154–188: team singles/doubles, order, correction, and no clues during verification.",
+        "master-class-08 segments 18–32: tester counts and checks accuracy."
+      ],
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence."
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ],
+      "info": {
+        "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+        "source_lesson_id": "master-class-08",
+        "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+        "source_windows": [
+          {
+            "start": 132.09,
+            "end": 143.93,
+            "description": "Melodic singles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 18–19)."
+          },
+          {
+            "start": 149.31,
+            "end": 153.53,
+            "description": "Melodic singles — team guitarists — A-based collection — instructions and/or worked examples (source segments 21)."
+          },
+          {
+            "start": 157.15,
+            "end": 166.27,
+            "description": "Melodic singles — team guitarists — A-based collection — instructions and/or worked examples (source segments 24–25)."
+          },
+          {
+            "start": 817.62,
+            "end": 837.7,
+            "description": "Melodic singles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 133)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-08-p14",
+      "name": "Melodic doubles — team guitarists — A-based collection",
+      "relationship": "modified",
+      "audience": [
+        "team guitarists — A-based collection"
+      ],
+      "skill": "Pitch identification within the current collection",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "materials": {
+        "tones": [
+          "A",
+          "B",
+          "C#",
+          "D"
+        ],
+        "tones_per_example": 2,
+        "spacing": "Close or wide; harmonic triples may be together or separated."
+      },
+      "presentation": "Partner plays tones one after another.",
+      "response": "Name tones in the order played (continued team convention).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 18,
+          "start": 132.09,
+          "end": 140.83,
+          "quote": "The tester, the individual who is playing the tones, should be the one to count 20 in"
+        },
+        {
+          "segment_id": 19,
+          "start": 140.83,
+          "end": 143.93,
+          "quote": "a row to see if you get 20 in a row right."
+        },
+        {
+          "segment_id": 21,
+          "start": 149.31,
+          "end": 153.53,
+          "quote": "But the tester should do the counting, not the person doing the listening, because the"
+        },
+        {
+          "segment_id": 24,
+          "start": 157.15,
+          "end": 161.13,
+          "quote": "The person that's doing the testing should count"
+        },
+        {
+          "segment_id": 25,
+          "start": 161.13,
+          "end": 166.27,
+          "quote": "and also make sure that the person who's listening is accurate."
+        },
+        {
+          "segment_id": 133,
+          "start": 817.62,
+          "end": 837.7,
+          "quote": "We'll also be using the same tones, C, D, E, F, or A, B, C-sharp, and D. And we'll simply continue with our melodic singles and doubles and our harmonic doubles, one verification round each, just the way we were doing before, just adding this new tone to our collection."
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 segments 154–188: team singles/doubles, order, correction, and no clues during verification.",
+        "master-class-08 segments 18–32: tester counts and checks accuracy."
+      ],
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence."
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ],
+      "info": {
+        "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+        "source_lesson_id": "master-class-08",
+        "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+        "source_windows": [
+          {
+            "start": 132.09,
+            "end": 143.93,
+            "description": "Melodic doubles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 18–19)."
+          },
+          {
+            "start": 149.31,
+            "end": 153.53,
+            "description": "Melodic doubles — team guitarists — A-based collection — instructions and/or worked examples (source segments 21)."
+          },
+          {
+            "start": 157.15,
+            "end": 166.27,
+            "description": "Melodic doubles — team guitarists — A-based collection — instructions and/or worked examples (source segments 24–25)."
+          },
+          {
+            "start": 817.62,
+            "end": 837.7,
+            "description": "Melodic doubles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 133)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-08-p15",
+      "name": "Harmonic doubles — team guitarists — A-based collection",
+      "relationship": "modified",
+      "audience": [
+        "team guitarists — A-based collection"
+      ],
+      "skill": "Pitch identification within the current collection",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "materials": {
+        "tones": [
+          "A",
+          "B",
+          "C#",
+          "D"
+        ],
+        "tones_per_example": 2,
+        "spacing": "Close or wide; harmonic triples may be together or separated."
+      },
+      "presentation": "Partner plays tones together.",
+      "response": "Name tones from bottom to top (continued team convention: master-class-07 segment 161).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 18,
+          "start": 132.09,
+          "end": 140.83,
+          "quote": "The tester, the individual who is playing the tones, should be the one to count 20 in"
+        },
+        {
+          "segment_id": 19,
+          "start": 140.83,
+          "end": 143.93,
+          "quote": "a row to see if you get 20 in a row right."
+        },
+        {
+          "segment_id": 21,
+          "start": 149.31,
+          "end": 153.53,
+          "quote": "But the tester should do the counting, not the person doing the listening, because the"
+        },
+        {
+          "segment_id": 24,
+          "start": 157.15,
+          "end": 161.13,
+          "quote": "The person that's doing the testing should count"
+        },
+        {
+          "segment_id": 25,
+          "start": 161.13,
+          "end": 166.27,
+          "quote": "and also make sure that the person who's listening is accurate."
+        },
+        {
+          "segment_id": 133,
+          "start": 817.62,
+          "end": 837.7,
+          "quote": "We'll also be using the same tones, C, D, E, F, or A, B, C-sharp, and D. And we'll simply continue with our melodic singles and doubles and our harmonic doubles, one verification round each, just the way we were doing before, just adding this new tone to our collection."
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 segments 154–188: team singles/doubles, order, correction, and no clues during verification.",
+        "master-class-08 segments 18–32: tester counts and checks accuracy."
+      ],
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence."
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ],
+      "info": {
+        "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+        "source_lesson_id": "master-class-08",
+        "source_audio": "David Lucas Burge - Master Class 08 - The Perfect Pitch Ear Training SuperCourse [qBSU79M_Hmk].mp3",
+        "source_windows": [
+          {
+            "start": 132.09,
+            "end": 143.93,
+            "description": "Harmonic doubles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 18–19)."
+          },
+          {
+            "start": 149.31,
+            "end": 153.53,
+            "description": "Harmonic doubles — team guitarists — A-based collection — instructions and/or worked examples (source segments 21)."
+          },
+          {
+            "start": 157.15,
+            "end": 166.27,
+            "description": "Harmonic doubles — team guitarists — A-based collection — instructions and/or worked examples (source segments 24–25)."
+          },
+          {
+            "start": 817.62,
+            "end": 837.7,
+            "description": "Harmonic doubles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 133)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    }
+  ],
+  "carry_forward": [
+    {
+      "description": "Keep listening for pitch color even when incidental instrument noises, open-string timbre, finger cues, or relative pitch reveal the answer. Do not treat the noise anecdotes or relative-pitch-course examples as newly assigned drills.",
+      "evidence": [
+        {
+          "segment_id": 4,
+          "start": 36.77,
+          "end": 67.35,
+          "quote": "There are little noises in my instrument that occur with certain tones."
+        },
+        {
+          "segment_id": 5,
+          "start": 67.63,
+          "end": 72.25,
+          "quote": "I can't get them out myself, and they always tell me what certain tones are playing."
+        },
+        {
+          "segment_id": 9,
+          "start": 87.33,
+          "end": 95.27,
+          "quote": "identify any tone on any instrument if you notice that your g string has that open sound and we can"
+        },
+        {
+          "segment_id": 10,
+          "start": 95.27,
+          "end": 100.05,
+          "quote": "always tell it's the g string we don't worry about it if you play a c on the flute and there's no"
+        },
+        {
+          "segment_id": 13,
+          "start": 108.45,
+          "end": 114.23,
+          "quote": "just simply identify what the pitch is. At the same time, we're listening for the color."
+        },
+        {
+          "segment_id": 14,
+          "start": 114.79,
+          "end": 117.91,
+          "quote": "That's the important thing. We always listen for the color, whether or not we know what"
+        },
+        {
+          "segment_id": 15,
+          "start": 117.91,
+          "end": 123.57,
+          "quote": "the tone is. The important thing is not if you know what the tone is by some other means."
+        },
+        {
+          "segment_id": 16,
+          "start": 123.75,
+          "end": 128.87,
+          "quote": "The important thing is that whenever we hear a tone, we listen for the color and then we"
+        },
+        {
+          "segment_id": 138,
+          "start": 867.46,
+          "end": 873.5,
+          "quote": "Right now you're using mainly relative pitch, of course, and I know that and I absolutely"
+        },
+        {
+          "segment_id": 139,
+          "start": 873.5,
+          "end": 880.44,
+          "quote": "approve of you using relative pitch, but something else is also beginning to unfold inside you"
+        }
+      ],
+      "uncertainty": null
+    },
+    {
+      "description": "Tester, not listener, counts 20 consecutive correct and checks every response; do every applicable assignment even if it seems easy.",
+      "evidence": [
+        {
+          "segment_id": 18,
+          "start": 132.09,
+          "end": 140.83,
+          "quote": "The tester, the individual who is playing the tones, should be the one to count 20 in"
+        },
+        {
+          "segment_id": 19,
+          "start": 140.83,
+          "end": 143.93,
+          "quote": "a row to see if you get 20 in a row right."
+        },
+        {
+          "segment_id": 21,
+          "start": 149.31,
+          "end": 153.53,
+          "quote": "But the tester should do the counting, not the person doing the listening, because the"
+        },
+        {
+          "segment_id": 24,
+          "start": 157.15,
+          "end": 161.13,
+          "quote": "The person that's doing the testing should count"
+        },
+        {
+          "segment_id": 25,
+          "start": 161.13,
+          "end": 166.27,
+          "quote": "and also make sure that the person who's listening is accurate."
+        },
+        {
+          "segment_id": 27,
+          "start": 169.85,
+          "end": 173.31,
+          "quote": "and you play an E and he says an A"
+        },
+        {
+          "segment_id": 28,
+          "start": 173.31,
+          "end": 175.45,
+          "quote": "and you don't even notice that he said it wrong."
+        },
+        {
+          "segment_id": 29,
+          "start": 175.65,
+          "end": 176.73,
+          "quote": "So we have to pay attention."
+        },
+        {
+          "segment_id": 134,
+          "start": 838.5,
+          "end": 853.54,
+          "quote": "So that completes all our assignments for each group on this session. Remember, some of you may find that some of these drills are too easy, and you may be tempted to skip a drill, but do each and every drill that you can do."
+        }
+      ],
+      "uncertainty": null
+    }
+  ],
+  "open_questions": [
+    "The closing team phrase says adding this new tone although the same four tones are already assigned to meditation here. Treat F / D as the expansion from lesson 7, not an extra unnamed fifth tone.",
+    "Audio is unavailable; synthesized/guitar demonstrations and note labels are supported only by transcript text."
+  ],
+  "trainer_mapping": []
+}

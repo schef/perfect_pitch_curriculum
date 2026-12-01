@@ -1,0 +1,1160 @@
+{
+  "schema_version": 1,
+  "lesson_id": "children-2",
+  "source_audio": "David Lucas Burge - Perfect Pitch For Children 2 - The Perfect Pitch Ear Training SuperCourse [VrDEb-ICh4o].mp3",
+  "source_sha256": "4d77e1f169a73b34e63ea3ecedbd8961395b23ccc068dc2c5198e4f4533ea8c1",
+  "review_status": "text_supported_audio_unverified",
+  "lesson_role": "Parent/teacher guided child progression: diatonic identification, corrective comparisons, chromatic additions, chord work, and broader register; separate singing task.",
+  "practices": [
+    {
+      "id": "children-2-p01",
+      "info": {"purpose": "Check the initial three-tone listening/identification task and teacher-assessed familiarity criterion.", "source_lesson_id": "children-2", "source_audio": "David Lucas Burge - Perfect Pitch For Children 2 - The Perfect Pitch Ear Training SuperCourse [VrDEb-ICh4o].mp3", "source_windows": [{"start": 28.27, "end": 70.05, "description": "Introduce C/D/E, mention color lightly, then identify random tones with eyes closed or turned away."}, {"start": 79.17, "end": 101.65, "description": "Use exact pitch names, not do-re-mi, while allowing relationships to help."}, {"start": 115.27, "end": 148.61, "description": "Practice until the child seems familiar; relative-pitch recognition is acceptable at first."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Learn and identify C, D, E",
+      "relationship": "introduced",
+      "audience": [
+        "children with a parent or teacher"
+      ],
+      "skill": "tone naming with initial relational support",
+      "source_instructions": [
+        "Play C, D, E for a while and ask what each sounds like.",
+        "Mention color lightly without requiring verbal descriptions.",
+        "Have the child turn around or close the eyes; play the three tones randomly and ask for their pitch names.",
+        "Do not substitute do-re-mi labels."
+      ],
+      "materials": {
+        "initial_tones": [
+          "C",
+          "D",
+          "E"
+        ],
+        "instrument": null
+      },
+      "presentation": "Familiarize openly, then present random single tones without visual key cues.",
+      "response": "Name C, D, or E; not an intellectual description of color.",
+      "correction": null,
+      "completion": {
+        "kind": "teacher_assessed",
+        "details": "Practice a few days or so until the adult feels the child has learned to name these tones; relative-pitch identification is acceptable at this point."
+      },
+      "evidence": [
+        {
+          "segment_id": 5,
+          "start": 28.27,
+          "end": 31.21,
+          "quote": "Take three tones, C, D, and E."
+        },
+        {
+          "segment_id": 6,
+          "start": 32.91,
+          "end": 39.09,
+          "quote": "Play these tones for a while and have the child listen to them."
+        },
+        {
+          "segment_id": 7,
+          "start": 39.23,
+          "end": 41.81,
+          "quote": "Have him listen for the color of the tones."
+        },
+        {
+          "segment_id": 8,
+          "start": 41.91,
+          "end": 45.23,
+          "quote": "Now, it's not necessary to make a big production of talking about color."
+        },
+        {
+          "segment_id": 9,
+          "start": 45.35,
+          "end": 48.17,
+          "quote": "All we do is keep mentioning the idea to him."
+        },
+        {
+          "segment_id": 10,
+          "start": 48.87,
+          "end": 55.41,
+          "quote": "Ask him what a C sounds like, what a D sounds like, and so on."
+        },
+        {
+          "segment_id": 11,
+          "start": 55.55,
+          "end": 58.59,
+          "quote": "And maybe he won't even know what to answer, but that's fine."
+        },
+        {
+          "segment_id": 12,
+          "start": 58.71,
+          "end": 59.83,
+          "quote": "In time, he'll catch on."
+        },
+        {
+          "segment_id": 13,
+          "start": 60.45,
+          "end": 64.67,
+          "quote": "Now, we have him turn around or close his eyes and identify the three tones,"
+        },
+        {
+          "segment_id": 14,
+          "start": 66.07,
+          "end": 69.09,
+          "quote": "C, E, D, as we play them."
+        },
+        {
+          "segment_id": 15,
+          "start": 69.23,
+          "end": 70.05,
+          "quote": "at random for them."
+        },
+        {
+          "segment_id": 16,
+          "start": 70.17,
+          "end": 72.95,
+          "quote": "It's very simple because there's only three tones"
+        },
+        {
+          "segment_id": 17,
+          "start": 72.95,
+          "end": 77.09,
+          "quote": "and it's easy to locate them by their relative position,"
+        },
+        {
+          "segment_id": 18,
+          "start": 77.33,
+          "end": 78.85,
+          "quote": "Do, Re, Mi."
+        },
+        {
+          "segment_id": 19,
+          "start": 79.17,
+          "end": 81.39,
+          "quote": "Now we don't say Do, Re, Mi to the child,"
+        },
+        {
+          "segment_id": 20,
+          "start": 81.49,
+          "end": 83.77,
+          "quote": "but it's easy to identify them"
+        },
+        {
+          "segment_id": 21,
+          "start": 83.77,
+          "end": 84.77,
+          "quote": "because of their relationship."
+        },
+        {
+          "segment_id": 22,
+          "start": 85.85,
+          "end": 86.79,
+          "quote": "One, two, three."
+        },
+        {
+          "segment_id": 23,
+          "start": 87.37,
+          "end": 89.01,
+          "quote": "But this is exactly what we want."
+        },
+        {
+          "segment_id": 24,
+          "start": 89.25,
+          "end": 92.57,
+          "quote": "Right off the bat, we're doing two very important things."
+        },
+        {
+          "segment_id": 25,
+          "start": 92.81,
+          "end": 95.91,
+          "quote": "We're having the child name the tones by exact pitch,"
+        },
+        {
+          "segment_id": 26,
+          "start": 96.09,
+          "end": 98.15,
+          "quote": "C, D, or E,"
+        },
+        {
+          "segment_id": 27,
+          "start": 98.15,
+          "end": 101.65,
+          "quote": "and we're establishing that these tones"
+        },
+        {
+          "segment_id": 32,
+          "start": 115.27,
+          "end": 118.75,
+          "quote": "Now, at first, almost every child will name these three tones"
+        },
+        {
+          "segment_id": 33,
+          "start": 118.75,
+          "end": 120.71,
+          "quote": "on the basis of just relative pitch."
+        },
+        {
+          "segment_id": 34,
+          "start": 120.89,
+          "end": 121.39,
+          "quote": "Who wouldn't?"
+        },
+        {
+          "segment_id": 35,
+          "start": 122.63,
+          "end": 124.35,
+          "quote": "C, D, E, 1, 2, 3."
+        },
+        {
+          "segment_id": 36,
+          "start": 124.35,
+          "end": 130.05,
+          "quote": "but he or she will later start to know the tones absolutely regardless of the"
+        },
+        {
+          "segment_id": 37,
+          "start": 130.05,
+          "end": 134.51,
+          "quote": "relationships so we practice this little drill for just a few days or so until we"
+        },
+        {
+          "segment_id": 38,
+          "start": 134.51,
+          "end": 139.69,
+          "quote": "feel that the child has really learned to name these tones it doesn't matter at"
+        },
+        {
+          "segment_id": 39,
+          "start": 139.69,
+          "end": 143.69,
+          "quote": "this point how the child knows the tones whether it's by relative pitch or true"
+        },
+        {
+          "segment_id": 40,
+          "start": 143.69,
+          "end": 148.61,
+          "quote": "absolute pitch because we're really cultivating both these skills in one"
+        }
+      ],
+      "prerequisites": [],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "No exact count, accuracy percentage, or octave is specified."
+      ]
+    },
+    {
+      "id": "children-2-p02",
+      "info": {"purpose": "Check one-at-a-time diatonic additions, compare-and-retry correction, and limited home-base singing.", "source_lesson_id": "children-2", "source_audio": "David Lucas Burge - Perfect Pitch For Children 2 - The Perfect Pitch Ear Training SuperCourse [VrDEb-ICh4o].mp3", "source_windows": [{"start": 148.61, "end": 189.05, "description": "Add F after familiarity; if F is called E, play E then replay F for another guess."}, {"start": 194.69, "end": 217.67, "description": "Compare the wrong and intended tone rather than merely announcing an error."}, {"start": 292.75, "end": 316.39, "description": "Add G, A, B, then upper C one at a time."}, {"start": 317.87, "end": 367.67, "description": "Sing home base C when lost, but listen rather than sing every identification target."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Add diatonic tones one at a time",
+      "relationship": "modified",
+      "audience": [
+        "children with a parent or teacher"
+      ],
+      "skill": "diatonic pitch identification",
+      "source_instructions": [
+        "After C, D, E are familiar, add F and ask which of the four tones is played.",
+        "Continue adding G, then A, B, then upper C.",
+        "On confusion, ask the child to sing home base C, but do not encourage singing every target to identify it."
+      ],
+      "materials": {
+        "added_tones_in_order": [
+          "F",
+          "G",
+          "A",
+          "B",
+          "upper C"
+        ],
+        "home_base": "C"
+      },
+      "presentation": "One randomly selected tone from the current diatonic set.",
+      "response": "Name the played pitch by listening.",
+      "correction": "If F is called E, play E and label its sound, then replay F for a second guess; compare wrong and right tones. Use home base C when lost.",
+      "completion": {
+        "kind": "teacher_assessed",
+        "details": "Add one tone at a time as familiarity grows; no numeric pass rule."
+      },
+      "evidence": [
+        {
+          "segment_id": 41,
+          "start": 148.61,
+          "end": 155.21,
+          "quote": "swoop so when the child becomes familiar with these three tones we simply add the"
+        },
+        {
+          "segment_id": 42,
+          "start": 155.21,
+          "end": 166.23,
+          "quote": "F we work with this new note F by adding it to the other three tones we just play"
+        },
+        {
+          "segment_id": 43,
+          "start": 166.23,
+          "end": 170.69,
+          "quote": "one of the four tones and ask the child which one he thinks it is now remember"
+        },
+        {
+          "segment_id": 44,
+          "start": 170.69,
+          "end": 175.97,
+          "quote": "that whenever the child makes an error we always correct that error if you play"
+        },
+        {
+          "segment_id": 45,
+          "start": 175.97,
+          "end": 183.55,
+          "quote": "Play an F and he says it's an E, then play him the E and say, this is what E sounds like."
+        },
+        {
+          "segment_id": 46,
+          "start": 183.73,
+          "end": 184.41,
+          "quote": "Now what is this?"
+        },
+        {
+          "segment_id": 47,
+          "start": 185.23,
+          "end": 189.05,
+          "quote": "And then replay the F so he can make a second guess."
+        },
+        {
+          "segment_id": 48,
+          "start": 189.23,
+          "end": 191.35,
+          "quote": "This is vital for the practice."
+        },
+        {
+          "segment_id": 49,
+          "start": 191.57,
+          "end": 194.33,
+          "quote": "This is the same thing that we do with the adults."
+        },
+        {
+          "segment_id": 50,
+          "start": 194.69,
+          "end": 198.79,
+          "quote": "Making mistakes is par for the course, but the important thing is that whenever we do"
+        },
+        {
+          "segment_id": 51,
+          "start": 198.79,
+          "end": 204.81,
+          "quote": "make mistakes, we not only inform the person that the error was made, we actually show"
+        },
+        {
+          "segment_id": 52,
+          "start": 204.81,
+          "end": 209.93,
+          "quote": "why it was a mistake by comparing the right tone with the wrong tone."
+        },
+        {
+          "segment_id": 53,
+          "start": 210.17,
+          "end": 215.67,
+          "quote": "This is the wrong tone, E. It's really an F. Let's listen to the two, hear the difference,"
+        },
+        {
+          "segment_id": 54,
+          "start": 215.87,
+          "end": 217.67,
+          "quote": "and understand what was wrong."
+        },
+        {
+          "segment_id": 55,
+          "start": 217.77,
+          "end": 222.95,
+          "quote": "This is the way that we gradually and quickly culture the ear so it does discern pitches"
+        },
+        {
+          "segment_id": 56,
+          "start": 222.95,
+          "end": 223.51,
+          "quote": "accurately."
+        },
+        {
+          "segment_id": 69,
+          "start": 292.75,
+          "end": 295.39,
+          "quote": "So, we continue in this way, adding one tone at a time."
+        },
+        {
+          "segment_id": 70,
+          "start": 295.47,
+          "end": 302.13,
+          "quote": "The next tone we add is a G, and then we add A and B, and then we can add a C up there"
+        },
+        {
+          "segment_id": 71,
+          "start": 302.13,
+          "end": 302.45,
+          "quote": "again."
+        },
+        {
+          "segment_id": 72,
+          "start": 302.65,
+          "end": 307.23,
+          "quote": "So, we have a complete scale, which becomes very easy for any child to identify."
+        },
+        {
+          "segment_id": 73,
+          "start": 307.23,
+          "end": 312.33,
+          "quote": "Every degree of the scale has its own feeling"
+        },
+        {
+          "segment_id": 74,
+          "start": 312.33,
+          "end": 316.39,
+          "quote": "because of its relationship with the root, the C."
+        },
+        {
+          "segment_id": 75,
+          "start": 317.87,
+          "end": 322.07,
+          "quote": "Whenever the child finds that he's confused or he's lost his place,"
+        },
+        {
+          "segment_id": 76,
+          "start": 322.29,
+          "end": 326.17,
+          "quote": "ask him to sing home base, the C, the root."
+        },
+        {
+          "segment_id": 77,
+          "start": 326.79,
+          "end": 328.39,
+          "quote": "Call it home base, they like that."
+        },
+        {
+          "segment_id": 78,
+          "start": 328.59,
+          "end": 333.13,
+          "quote": "And this will increasingly give him stability to recognize the other pitches"
+        },
+        {
+          "segment_id": 79,
+          "start": 333.13,
+          "end": 342.95,
+          "quote": "because the home base is the home feeling of all the tones we're using now it's fine to have the"
+        },
+        {
+          "segment_id": 80,
+          "start": 342.95,
+          "end": 348.99,
+          "quote": "child sing home base every now and then but it's not necessary to encourage him to sing tones in"
+        },
+        {
+          "segment_id": 81,
+          "start": 348.99,
+          "end": 355.83,
+          "quote": "order to identify them see we don't want to encourage vocal tension pitch as much as possible"
+        },
+        {
+          "segment_id": 82,
+          "start": 355.83,
+          "end": 362.47,
+          "quote": "it's best to listen only so that way vocal tension pitch is minimized and the color hearing and the"
+        },
+        {
+          "segment_id": 83,
+          "start": 362.47,
+          "end": 367.67,
+          "quote": "the relative pitch are maximized but as a separate drill it is good to ask the"
+        }
+      ],
+      "prerequisites": [
+        "Familiarity with C, D, E."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": []
+    },
+    {
+      "id": "children-2-p03",
+      "info": {"purpose": "Check the separate singing-and-confirming task and inspect the unresolved can-mix wording in context.", "source_lesson_id": "children-2", "source_audio": "David Lucas Burge - Perfect Pitch For Children 2 - The Perfect Pitch Ear Training SuperCourse [VrDEb-ICh4o].mp3", "source_windows": [{"start": 342.95, "end": 375.63, "description": "Avoid singing to identify targets; separately request a sung F and play F to confirm or correct."}, {"start": 375.63, "end": 390.39, "description": "Keep both drills' integrity: supplied text reads can mix, while prohibiting singing a target during identification; intended modal remains unresolved."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Separate singing-and-checking task",
+      "relationship": "introduced",
+      "audience": [
+        "children with a parent or teacher"
+      ],
+      "skill": "pitch production and recall",
+      "source_instructions": [
+        "Ask the child to sing F, then play F to confirm or correct.",
+        "Keep listening identification distinct from using the voice to find the answer."
+      ],
+      "materials": {
+        "example_target": "F"
+      },
+      "presentation": "Adult requests a tone before sounding its reference.",
+      "response": "Sing the requested tone.",
+      "correction": "Adult plays the target to confirm or correct the sung pitch.",
+      "completion": {
+        "kind": null,
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 80,
+          "start": 342.95,
+          "end": 348.99,
+          "quote": "child sing home base every now and then but it's not necessary to encourage him to sing tones in"
+        },
+        {
+          "segment_id": 81,
+          "start": 348.99,
+          "end": 355.83,
+          "quote": "order to identify them see we don't want to encourage vocal tension pitch as much as possible"
+        },
+        {
+          "segment_id": 82,
+          "start": 355.83,
+          "end": 362.47,
+          "quote": "it's best to listen only so that way vocal tension pitch is minimized and the color hearing and the"
+        },
+        {
+          "segment_id": 83,
+          "start": 362.47,
+          "end": 367.67,
+          "quote": "the relative pitch are maximized but as a separate drill it is good to ask the"
+        },
+        {
+          "segment_id": 84,
+          "start": 367.67,
+          "end": 375.63,
+          "quote": "child to sing F and then play the F to confirm or correct what the child sang"
+        },
+        {
+          "segment_id": 85,
+          "start": 375.63,
+          "end": 380.59,
+          "quote": "the important thing is to keep the integrity of both drills we can mix the"
+        },
+        {
+          "segment_id": 86,
+          "start": 380.59,
+          "end": 385.11,
+          "quote": "two drills one is a singing drill and one's an identification drill but when"
+        },
+        {
+          "segment_id": 87,
+          "start": 385.11,
+          "end": 388.47,
+          "quote": "he's supposed to be listening and identifying then he should not sing the"
+        },
+        {
+          "segment_id": 88,
+          "start": 388.47,
+          "end": 390.39,
+          "quote": "tone in order to identify it."
+        }
+      ],
+      "prerequisites": [],
+      "implementation_decisions": [
+        "Represent singing and identification separately without silently changing can to cannot."
+      ],
+      "uncertainties": [
+        "Segment 86 says we can mix the two drills, while adjacent guidance stresses their integrity and not singing during identification. The can-versus-cannot issue remains unresolved; both supplied ASR rechecks read can.",
+        "No repetitions or completion threshold are specified."
+      ]
+    },
+    {
+      "id": "children-2-p04",
+      "info": {"purpose": "Learn the patient two-tone chord task and the later qualitative stabilization statement.", "source_lesson_id": "children-2", "source_audio": "David Lucas Burge - Perfect Pitch For Children 2 - The Perfect Pitch Ear Training SuperCourse [VrDEb-ICh4o].mp3", "source_windows": [{"start": 422.83, "end": 482.55, "description": "Start with two tones at once; allow enough time to separate and identify their individual colors."}, {"start": 712.36, "end": 735.14, "description": "Summary links single-tone recognition to two-/three-tone analysis and consistent recognition; no numeric threshold is defined."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Start two-tone harmonic analysis",
+      "relationship": "introduced",
+      "audience": [
+        "children with a parent or teacher"
+      ],
+      "skill": "separate chord components and identify their pitches",
+      "source_instructions": [
+        "Once single-tone recognition is comfortable, start with two tones at once.",
+        "Allow all the time the child needs to separate and identify the chord tones.",
+        "Later work may include three-tone chords."
+      ],
+      "materials": {
+        "initial_chord_size": 2,
+        "later_chord_size": 3
+      },
+      "presentation": "Simultaneous two-tone chords, later two or three tones.",
+      "response": "Separate the components and name the individual pitches.",
+      "correction": null,
+      "completion": {
+        "kind": "teacher_assessed",
+        "details": "The speaker describes consistent recognition of two or three simultaneous tones as established absolute pitch; no numeric definition of consistent is supplied."
+      },
+      "evidence": [
+        {
+          "segment_id": 95,
+          "start": 422.83,
+          "end": 428.53,
+          "quote": "relative pitch then we can start to play more than one tone at a time start off"
+        },
+        {
+          "segment_id": 96,
+          "start": 428.53,
+          "end": 434.37,
+          "quote": "with just two tones be sure to give the child as much time as he or she needs in"
+        },
+        {
+          "segment_id": 97,
+          "start": 434.37,
+          "end": 440.57,
+          "quote": "order to unlock the chord decode the chord one never needs to feel rushed"
+        },
+        {
+          "segment_id": 98,
+          "start": 440.57,
+          "end": 443.93,
+          "quote": "because the ear has to take its own time to decipher the notes and with the"
+        },
+        {
+          "segment_id": 99,
+          "start": 443.93,
+          "end": 448.67,
+          "quote": "children, we have all the patience. Now that's our chord analysis. This drill is"
+        },
+        {
+          "segment_id": 100,
+          "start": 448.67,
+          "end": 452.33,
+          "quote": "the thing that really stabilizes the perception of pitch color for the child"
+        },
+        {
+          "segment_id": 101,
+          "start": 452.33,
+          "end": 456.65,
+          "quote": "because it's much more tricky to be able to hear the colors when they're played"
+        },
+        {
+          "segment_id": 102,
+          "start": 456.65,
+          "end": 463.95,
+          "quote": "together as it is when you play them one at a time. Because you not only have to"
+        },
+        {
+          "segment_id": 103,
+          "start": 463.95,
+          "end": 468.87,
+          "quote": "dive into the color sound, but you also have to get into the chord itself and"
+        },
+        {
+          "segment_id": 104,
+          "start": 468.87,
+          "end": 471.35,
+          "quote": "and separate out the individual tones"
+        },
+        {
+          "segment_id": 105,
+          "start": 472.39,
+          "end": 476.21,
+          "quote": "before you can even get into the individual pitch colors."
+        },
+        {
+          "segment_id": 106,
+          "start": 476.47,
+          "end": 479.05,
+          "quote": "There's two tones, you have to separate them out"
+        },
+        {
+          "segment_id": 107,
+          "start": 479.05,
+          "end": 481.53,
+          "quote": "and then get into the individual colors."
+        },
+        {
+          "segment_id": 108,
+          "start": 481.61,
+          "end": 482.55,
+          "quote": "It's a marvelous drill."
+        },
+        {
+          "segment_id": 157,
+          "start": 712.36,
+          "end": 718.68,
+          "quote": "When the child can recognize the tones one at a time, whether it's by relative pitch or perfect pitch,"
+        },
+        {
+          "segment_id": 158,
+          "start": 718.68,
+          "end": 723.1,
+          "quote": "it doesn't make any difference then we stabilize the experience of color by"
+        },
+        {
+          "segment_id": 159,
+          "start": 723.1,
+          "end": 729.74,
+          "quote": "playing two tones at once and when the child can consistently recognize two or"
+        },
+        {
+          "segment_id": 160,
+          "start": 729.74,
+          "end": 734.34,
+          "quote": "three tones at a time in a chord then we can say that absolute pitch has become"
+        },
+        {
+          "segment_id": 161,
+          "start": 734.34,
+          "end": 735.14,
+          "quote": "established"
+        }
+      ],
+      "prerequisites": [
+        "Single-tone recognition; the summary permits relative- or absolute-pitch recognition."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "The precise point at which chord work interleaves with chromatic additions is not fixed.",
+        "No new correction method is restated for chords."
+      ]
+    },
+    {
+      "id": "children-2-p05",
+      "info": {"purpose": "Check the chromatic addition order and the warning against imposing descriptions for every tone.", "source_lesson_id": "children-2", "source_audio": "David Lucas Burge - Perfect Pitch For Children 2 - The Perfect Pitch Ear Training SuperCourse [VrDEb-ICh4o].mp3", "source_windows": [{"start": 483.73, "end": 498.69, "description": "After C major, add F-sharp, B-flat, E-flat, C-sharp, then A-flat."}, {"start": 521.04, "end": 542.57, "description": "More chromatic tones gradually weaken reliance on the C-major framework."}, {"start": 585.11, "end": 619.31, "description": "A few descriptive hints are allowed, but do not prescribe a label or the parent's hearing for every tone."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Add chromatic tones to the learned C-major set",
+      "relationship": "modified",
+      "audience": [
+        "children with a parent or teacher"
+      ],
+      "skill": "expanded pitch identification",
+      "source_instructions": [
+        "Once the complete C-major scale is learned, add F-sharp, then B-flat, E-flat, C-sharp, A-flat.",
+        "Continue introducing tones gradually rather than forcing pitch-color descriptions."
+      ],
+      "materials": {
+        "added_tones_in_order": [
+          "F-sharp",
+          "B-flat",
+          "E-flat",
+          "C-sharp",
+          "A-flat"
+        ]
+      },
+      "presentation": "Extend the existing tone-identification work with successive non-scale tones.",
+      "response": "Name the tones; personal perceptual familiarity need not be expressed in words.",
+      "correction": null,
+      "completion": {
+        "kind": null,
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 109,
+          "start": 483.73,
+          "end": 487.05,
+          "quote": "So when the child has learned the complete C major scale,"
+        },
+        {
+          "segment_id": 110,
+          "start": 487.11,
+          "end": 490.11,
+          "quote": "then we start to add the additional tones, F sharp."
+        },
+        {
+          "segment_id": 111,
+          "start": 490.71,
+          "end": 492.31,
+          "quote": "And then when we do the F sharp,"
+        },
+        {
+          "segment_id": 112,
+          "start": 492.41,
+          "end": 497.13,
+          "quote": "we continue with B flat and E flat, C sharp and A flat."
+        },
+        {
+          "segment_id": 113,
+          "start": 497.13,
+          "end": 498.69,
+          "quote": "That's a good order to do them in."
+        },
+        {
+          "segment_id": 114,
+          "start": 498.75,
+          "end": 502.47,
+          "quote": "When the F sharp is added, it'll stick out,"
+        },
+        {
+          "segment_id": 115,
+          "start": 503.79,
+          "end": 507.79,
+          "quote": "not only because of its characteristic twang quality,"
+        },
+        {
+          "segment_id": 116,
+          "start": 508.01,
+          "end": 511.69,
+          "quote": "but also because of its relationship to the C major scale,"
+        },
+        {
+          "segment_id": 117,
+          "start": 514.64,
+          "end": 517.04,
+          "quote": "which the rest of the tones make up."
+        },
+        {
+          "segment_id": 118,
+          "start": 518.1,
+          "end": 520.1,
+          "quote": "So it sticks out in two respects."
+        },
+        {
+          "segment_id": 119,
+          "start": 521.04,
+          "end": 524.9,
+          "quote": "The ear needs to grasp onto something in order to identify the tones."
+        },
+        {
+          "segment_id": 120,
+          "start": 525.04,
+          "end": 530.55,
+          "quote": "And the more tones we add, all the black tones,"
+        },
+        {
+          "segment_id": 121,
+          "start": 530.55,
+          "end": 533.57,
+          "quote": "then relative pitch becomes not as easy as before."
+        },
+        {
+          "segment_id": 122,
+          "start": 534.29,
+          "end": 537.19,
+          "quote": "The weaker the feeling of C major becomes,"
+        },
+        {
+          "segment_id": 123,
+          "start": 537.33,
+          "end": 540.87,
+          "quote": "allowing a gradual but definite transition"
+        },
+        {
+          "segment_id": 124,
+          "start": 540.87,
+          "end": 542.57,
+          "quote": "to hearing the pitch color."
+        },
+        {
+          "segment_id": 135,
+          "start": 585.11,
+          "end": 590.13,
+          "quote": "It's all right to suggest certain characteristics for a few of the tones, just as we did in"
+        },
+        {
+          "segment_id": 136,
+          "start": 590.13,
+          "end": 590.57,
+          "quote": "the seminar."
+        },
+        {
+          "segment_id": 137,
+          "start": 590.77,
+          "end": 596.11,
+          "quote": "You can show the child that E flat and A flat are mellow and F sharp is nasal sounding,"
+        },
+        {
+          "segment_id": 138,
+          "start": 596.37,
+          "end": 602.79,
+          "quote": "but it's not desirable to try to label each tone and introduce it to the child that way."
+        },
+        {
+          "segment_id": 139,
+          "start": 602.89,
+          "end": 607.81,
+          "quote": "Let him or her do it, even if they don't label it in words."
+        },
+        {
+          "segment_id": 140,
+          "start": 608.09,
+          "end": 612.85,
+          "quote": "It's not advisable for a parent to describe each tone the way the parent hears it."
+        },
+        {
+          "segment_id": 141,
+          "start": 612.85,
+          "end": 619.31,
+          "quote": "that's why we don't even describe all 12 tones at the seminar we want the child"
+        }
+      ],
+      "prerequisites": [
+        "Learned complete C-major scale."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "No per-tone quota or exact introduction schedule is specified.",
+        "Descriptions such as nasal or mellow are source suggestions, not objective properties or pitch verification."
+      ]
+    },
+    {
+      "id": "children-2-p06",
+      "info": {"purpose": "Check how to connect listening with repertoire and retain the transposing-instrument caveat.", "source_lesson_id": "children-2", "source_audio": "David Lucas Burge - Perfect Pitch For Children 2 - The Perfect Pitch Ear Training SuperCourse [VrDEb-ICh4o].mp3", "source_windows": [{"start": 543.65, "end": 562.39, "description": "In a G-major piece, locate F-sharps and listen to their quality."}, {"start": 562.39, "end": 585.11, "description": "Spoken B-flat-instrument caveat; not an independently verified transposition table."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Relate the exercise to repertoire",
+      "relationship": "introduced",
+      "audience": [
+        "children with a parent or teacher"
+      ],
+      "skill": "apply tone listening to music being learned",
+      "source_instructions": [
+        "Relate ear-training to the child’s piece.",
+        "For a piece in G major, point out or locate F-sharps and listen to their quality.",
+        "Consider transposing instruments rather than assuming the same written note corresponds to the same sounding color."
+      ],
+      "materials": {
+        "example_piece_key": "G major",
+        "example_focus": "F-sharp"
+      },
+      "presentation": "Locate and hear target notes in the actual piece.",
+      "response": "Locate or listen to the notes with the adult.",
+      "correction": null,
+      "completion": {
+        "kind": null,
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 125,
+          "start": 543.65,
+          "end": 546.57,
+          "quote": "It's good to relate their ear training exercises"
+        },
+        {
+          "segment_id": 126,
+          "start": 546.57,
+          "end": 548.77,
+          "quote": "to the pieces that they're working on."
+        },
+        {
+          "segment_id": 127,
+          "start": 549.29,
+          "end": 551.67,
+          "quote": "If the child is working on a piece in G major,"
+        },
+        {
+          "segment_id": 128,
+          "start": 552.49,
+          "end": 554.89,
+          "quote": "point out or have the child locate"
+        },
+        {
+          "segment_id": 129,
+          "start": 554.89,
+          "end": 556.69,
+          "quote": "all the F sharps in the piece"
+        },
+        {
+          "segment_id": 130,
+          "start": 556.69,
+          "end": 562.39,
+          "quote": "and listen to their sound quality so that way we're putting the exercise"
+        },
+        {
+          "segment_id": 131,
+          "start": 562.39,
+          "end": 569.21,
+          "quote": "immediately into practical context a very good thing to do of course F sharp"
+        },
+        {
+          "segment_id": 132,
+          "start": 569.21,
+          "end": 575.65,
+          "quote": "on a B flat instrument that F sharp is not going to be the twangy one it's the"
+        },
+        {
+          "segment_id": 133,
+          "start": 575.65,
+          "end": 579.63,
+          "quote": "G sharp that's going to be the twangy one on that instrument so we just have"
+        },
+        {
+          "segment_id": 134,
+          "start": 579.63,
+          "end": 585.11,
+          "quote": "to realize that it is a consideration but this brings up another point it's"
+        }
+      ],
+      "prerequisites": [],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "The spoken B-flat-instrument F-sharp/G-sharp example is not normalized into an app transposition table.",
+        "No specific repertoire, response count, or success threshold is supplied."
+      ]
+    },
+    {
+      "id": "children-2-p07",
+      "info": {"purpose": "Check gradual register broadening and the instructor's first-tone observation without treating one response as scientific proof.", "source_lesson_id": "children-2", "source_audio": "David Lucas Burge - Perfect Pitch For Children 2 - The Perfect Pitch Ear Training SuperCourse [VrDEb-ICh4o].mp3", "source_windows": [{"start": 619.31, "end": 646.82, "description": "As twelve-tone naming becomes nearly unfailing, broaden to two, three, and four octaves."}, {"start": 646.82, "end": 669.44, "description": "The instructor proposes observing the first tone before a comparison tone has sounded."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Broaden register and observe the first-tone response",
+      "relationship": "modified",
+      "audience": [
+        "children with a parent or teacher"
+      ],
+      "skill": "pitch identification beyond a familiar register",
+      "source_instructions": [
+        "Broaden gradually to two, then three, then four octaves as twelve-tone identification becomes nearly unfailing.",
+        "Observe whether the very first tone is correctly named before any other tone has been heard."
+      ],
+      "materials": {
+        "suggested_octave_expansion": [
+          2,
+          3,
+          4
+        ]
+      },
+      "presentation": "Tone identification over a gradually wider range; first-tone observation without a preceding comparison tone.",
+      "response": "Name each tone, including the first.",
+      "correction": null,
+      "completion": {
+        "kind": "teacher_assessed",
+        "details": "Nearly unfailing naming of twelve tones is described; no count or percentage is defined."
+      },
+      "evidence": [
+        {
+          "segment_id": 142,
+          "start": 619.31,
+          "end": 628.22,
+          "quote": "to be able to almost unfailingly name any of the 12 tones we should gradually"
+        },
+        {
+          "segment_id": 143,
+          "start": 628.22,
+          "end": 633.8,
+          "quote": "broaden his listening range we can go into two octaves and then go up to three"
+        },
+        {
+          "segment_id": 144,
+          "start": 633.8,
+          "end": 639.08,
+          "quote": "octaves and add four octaves see really when the child can name any of the 12"
+        },
+        {
+          "segment_id": 145,
+          "start": 639.08,
+          "end": 646.82,
+          "quote": "tones he has indeed arrived at the color discrimination although it may not be"
+        },
+        {
+          "segment_id": 146,
+          "start": 646.82,
+          "end": 654.14,
+          "quote": "fully stable yet the test that you can use to prove whether the child is really"
+        },
+        {
+          "segment_id": 147,
+          "start": 654.14,
+          "end": 658.9,
+          "quote": "knowing the tones by color is when you play the first tone if he gets the first"
+        },
+        {
+          "segment_id": 148,
+          "start": 658.9,
+          "end": 665.28,
+          "quote": "tone right then you can really be assured that it is by color because he"
+        },
+        {
+          "segment_id": 149,
+          "start": 665.28,
+          "end": 669.44,
+          "quote": "He hasn't yet heard any other tone to relate it to, and that is perfect pitch."
+        }
+      ],
+      "prerequisites": [
+        "Familiarity with all twelve pitch classes."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "The source treats a correct first tone as evidence of color hearing; this specification does not treat one response as scientific proof.",
+        "No octave starting points or register limits are given."
+      ]
+    }
+  ],
+  "carry_forward": [
+    {
+      "instruction": "Start with music lessons or shortly afterward. Relative-pitch support is intentional at first; no need to claim the child is already using absolute pitch.",
+      "evidence": [
+        {
+          "segment_id": 1,
+          "start": 4.88,
+          "end": 10.43,
+          "quote": "And when should this listening start?"
+        },
+        {
+          "segment_id": 2,
+          "start": 10.91,
+          "end": 15.29,
+          "quote": "The answer is, and it shouldn't startle you, it's just common sense."
+        },
+        {
+          "segment_id": 3,
+          "start": 15.41,
+          "end": 20.37,
+          "quote": "Listening should start as early as possible in a child's musical development."
+        },
+        {
+          "segment_id": 4,
+          "start": 20.83,
+          "end": 26.63,
+          "quote": "It should start at the same time with the start of music lessons or shortly thereafter."
+        },
+        {
+          "segment_id": 63,
+          "start": 257.17,
+          "end": 263.23,
+          "quote": "At this point you can see that we're really establishing a relative pitch type feeling with the tones."
+        },
+        {
+          "segment_id": 64,
+          "start": 263.35,
+          "end": 270.05,
+          "quote": "We haven't really penetrated yet to the actual experience of pitch color, but this is just what we want at this time."
+        },
+        {
+          "segment_id": 65,
+          "start": 270.35,
+          "end": 277.05,
+          "quote": "Remember, one cannot become adept at diving if one is not even comfortable on the surface."
+        },
+        {
+          "segment_id": 66,
+          "start": 277.49,
+          "end": 279.01,
+          "quote": "The same is true for ear training."
+        },
+        {
+          "segment_id": 67,
+          "start": 279.25,
+          "end": 285.17,
+          "quote": "The experience of perfect pitch is a very refined, delicate, deep perception."
+        },
+        {
+          "segment_id": 68,
+          "start": 285.17,
+          "end": 292.63,
+          "quote": "If a child's ear is completely fresh, we have to comfortably condition it or break it in."
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    {
+      "question": "Can or cannot mix singing and identification? Preserve the supplied can reading and adjacent separation guidance; both ASR rechecks read can, and the intended modal is unresolved.",
+      "evidence": [
+        {
+          "segment_id": 85,
+          "start": 375.63,
+          "end": 380.59,
+          "quote": "the important thing is to keep the integrity of both drills we can mix the"
+        },
+        {
+          "segment_id": 86,
+          "start": 380.59,
+          "end": 385.11,
+          "quote": "two drills one is a singing drill and one's an identification drill but when"
+        },
+        {
+          "segment_id": 87,
+          "start": 385.11,
+          "end": 388.47,
+          "quote": "he's supposed to be listening and identifying then he should not sing the"
+        },
+        {
+          "segment_id": 88,
+          "start": 388.47,
+          "end": 390.39,
+          "quote": "tone in order to identify it."
+        }
+      ]
+    }
+  ],
+  "trainer_mapping": []
+}

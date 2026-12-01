@@ -1,0 +1,856 @@
+{
+  "schema_version": 1,
+  "lesson_id": "master-class-17",
+  "source_audio": "David Lucas Burge - Master Class 17 - The Perfect Pitch Ear Training SuperCourse [0OY4qfGBhZE].mp3",
+  "source_sha256": "98a8880dcb5df26bba5f726e7e079f59e6535bc25e0ca24c28a178d75d02419e",
+  "review_status": "text_supported_audio_unverified",
+  "lesson_role": "Progress keyboard mixed-color sequences and harmonic fours; shift guitar references to A/G; add meditation/team tones and revisit pre-session recall.",
+  "practices": [
+    {
+      "id": "master-class-17-p01",
+      "info": {"purpose": "Check the rationale and immediate-response instruction for continued speed recognition.", "source_lesson_id": "master-class-17", "source_audio": "David Lucas Burge - Master Class 17 - The Perfect Pitch Ear Training SuperCourse [0OY4qfGBhZE].mp3", "source_windows": [{"start": 125.39, "end": 159.89, "description": "Constant-speed partner presentation and immediate snap judgments without extended deliberation."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Speed recognition without deliberation",
+      "relationship": "continued",
+      "audience": [
+        "team players"
+      ],
+      "skill": "Fast familiar-pitch naming",
+      "source_instructions": [
+        "Partner plays at a constant speed; make a snap judgment rather than spending time analyzing color.",
+        "This continues the speed-recognition technique, not a replacement for all slow practice."
+      ],
+      "materials": {
+        "players": 2
+      },
+      "presentation": "Constant-speed tones; no rate specified.",
+      "response": "Name the tone immediately if known.",
+      "correction": null,
+      "completion": {
+        "kind": "ongoing",
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 14,
+          "start": 125.39,
+          "end": 131.77,
+          "quote": " like an E flat. But this speed recognition of tones doesn't allow you the time to get"
+        },
+        {
+          "segment_id": 15,
+          "start": 131.77,
+          "end": 139.97,
+          "quote": " get in there. When you do this and your partner is playing at a constant speed and you have"
+        },
+        {
+          "segment_id": 16,
+          "start": 139.97,
+          "end": 145.23,
+          "quote": " to identify all the tones, then you don't have any time to sit and think about it. You"
+        },
+        {
+          "segment_id": 17,
+          "start": 145.23,
+          "end": 149.51,
+          "quote": " either know it or you don't. And this is a very good thing to do. You don't let the ear"
+        },
+        {
+          "segment_id": 18,
+          "start": 150.03,
+          "end": 153.77,
+          "quote": " take time to think about it. You just have to make a snap judgment. This is a very, very"
+        },
+        {
+          "segment_id": 19,
+          "start": 153.77,
+          "end": 159.89,
+          "quote": " important thing to do in order to become super proficient at this skill."
+        }
+      ],
+      "prerequisites": [
+        "Class 16 speed-recognition technique."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "The local explanation does not repeat the class 16 skip rule or specify a tempo or score."
+      ]
+    },
+    {
+      "id": "master-class-17-p02",
+      "info": {"purpose": "Check harmonic black-double presentation, completion, and non-forcing guidance.", "source_lesson_id": "master-class-17", "source_audio": "David Lucas Burge - Master Class 17 - The Perfect Pitch Ear Training SuperCourse [0OY4qfGBhZE].mp3", "source_windows": [{"start": 171.48, "end": 191.94, "description": "C-major reference followed by harmonic black doubles; one verification round of 20."}, {"start": 207.68, "end": 224.64, "description": "Do not block the C-home-base feeling; allow it while working the two black tones."}], "review_status": "text_supported_audio_unverified"},
+      "name": "C major followed by harmonic black doubles",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify two simultaneous black pitches",
+      "source_instructions": [
+        "Play C major followed by two black tones harmonically.",
+        "Pass one verification round of 20.",
+        "Allow any C-home-base feeling to remain; do not try to block it out."
+      ],
+      "materials": {
+        "instrument": "keyboard",
+        "reference_chord": "C major",
+        "targets": "two simultaneous black tones"
+      },
+      "presentation": "C-major chord, harmonic black double; repeat.",
+      "response": "Identify both target pitches.",
+      "correction": null,
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "items_per_round": 20
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 22,
+          "start": 171.48,
+          "end": 174.02,
+          "quote": " We're going to take a C major chord this time."
+        },
+        {
+          "segment_id": 23,
+          "start": 175.58,
+          "end": 177.98,
+          "quote": " Then two black tones."
+        },
+        {
+          "segment_id": 24,
+          "start": 179.34,
+          "end": 181.56,
+          "quote": " E flat, A flat."
+        },
+        {
+          "segment_id": 25,
+          "start": 182.16,
+          "end": 185.66,
+          "quote": " And we play these two black tones harmonically."
+        },
+        {
+          "segment_id": 26,
+          "start": 186.28,
+          "end": 190.24,
+          "quote": " We just need to pass one verification round of 20."
+        },
+        {
+          "segment_id": 27,
+          "start": 190.62,
+          "end": 191.94,
+          "quote": " That'll be your drill."
+        },
+        {
+          "segment_id": 31,
+          "start": 207.68,
+          "end": 212.46,
+          "quote": " We're not trying to block out the feeling of C as a home base."
+        },
+        {
+          "segment_id": 32,
+          "start": 212.58,
+          "end": 213.78,
+          "quote": " No, no, we never do this."
+        },
+        {
+          "segment_id": 33,
+          "start": 214.4,
+          "end": 217.4,
+          "quote": " If this feeling is there, we allow it to be there."
+        },
+        {
+          "segment_id": 34,
+          "start": 217.4,
+          "end": 221.8,
+          "quote": " The exercises naturally will accomplish this for us."
+        },
+        {
+          "segment_id": 35,
+          "start": 222.1,
+          "end": 224.64,
+          "quote": " So the two black tones, we'll work with them."
+        }
+      ],
+      "prerequisites": [],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "No detailed correction or reset procedure is specified for this practice in this lesson.",
+        "E flat/A flat is the illustrated pair, not stated as the only permitted pair."
+      ]
+    },
+    {
+      "id": "master-class-17-p03",
+      "info": {"purpose": "Check the shortened single-tone mixed pattern and optional finger counting.", "source_lesson_id": "master-class-17", "source_audio": "David Lucas Burge - Master Class 17 - The Perfect Pitch Ear Training SuperCourse [0OY4qfGBhZE].mp3", "source_windows": [{"start": 227.32, "end": 236.0, "description": "Change the mixed drill to three white singles followed by one black single."}, {"start": 243.74, "end": 273.59, "description": "Three verification rounds of ten and optional fourth-finger-to-thumb counting."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Black-and-white drill: three white singles, one black single",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify pitches in a shortened mixed pattern",
+      "source_instructions": [
+        "Return to the black-and-white drill, now with three white tones followed by one black tone.",
+        "Pass three verification rounds of ten.",
+        "Optionally count fourth, third, second finger, thumb; thumb marks black."
+      ],
+      "materials": {
+        "instrument": "keyboard",
+        "sequence": [
+          "white single",
+          "white single",
+          "white single",
+          "black single"
+        ]
+      },
+      "presentation": "Three white singles, one black single; repeat.",
+      "response": "Identify each pitch.",
+      "correction": null,
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 3,
+          "patterns_per_round": 10,
+          "tones_per_pattern": 4
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 37,
+          "start": 227.32,
+          "end": 230.42,
+          "quote": " And then we'll go back to our white and black tone drill."
+        },
+        {
+          "segment_id": 38,
+          "start": 231.12,
+          "end": 236.0,
+          "quote": " But this time we'll use three white tones and one black tone."
+        },
+        {
+          "segment_id": 43,
+          "start": 243.74,
+          "end": 253.75,
+          "quote": " B. C sharp. There's our black tone. And we'll do three verification rounds of 10. And when"
+        },
+        {
+          "segment_id": 44,
+          "start": 253.75,
+          "end": 260.09,
+          "quote": " we count this, you can start counting on your fourth finger instead of your pinky. So you"
+        },
+        {
+          "segment_id": 45,
+          "start": 260.09,
+          "end": 266.69,
+          "quote": " go 4, 3, 2, and when you get to your thumb, that is the black tone. So that's the way"
+        },
+        {
+          "segment_id": 46,
+          "start": 266.69,
+          "end": 273.59,
+          "quote": " you can count that if you want. Then for our final drill for this session, we'll have black"
+        }
+      ],
+      "prerequisites": [
+        "Class 14 black-and-white drill and counting convention."
+      ],
+      "implementation_decisions": [
+        "“Rounds of ten” is represented as ten patterns under the continued black-and-white drill convention, not ten individual tones."
+      ],
+      "uncertainties": [
+        "Correct-pattern/reset rules are not restated here."
+      ]
+    },
+    {
+      "id": "master-class-17-p04",
+      "info": {"purpose": "Learn the black harmonic-fours singing task, slow pacing, and octave guidance.", "source_lesson_id": "master-class-17", "source_audio": "David Lucas Burge - Master Class 17 - The Perfect Pitch Ear Training SuperCourse [0OY4qfGBhZE].mp3", "source_windows": [{"start": 266.69, "end": 310.01, "description": "Black harmonic fours: go slowly, first unlock and sing, then identify; listen for octave duplication."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Black harmonic fours — unlock and sing",
+      "relationship": "continued",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Separate four simultaneous black-key tones",
+      "source_instructions": [
+        "Reach out at random on black keys only to make fours. Listen carefully and go slowly.",
+        "First unlock by ear and sing; later do another verification round identifying the actual tones.",
+        "Listen for octave duplications; do not let them throw you."
+      ],
+      "materials": {
+        "instrument": "keyboard",
+        "target_pool": "black keys",
+        "simultaneous_tones": 4
+      },
+      "presentation": "Four black-key tones harmonically.",
+      "response": "Unlock and sing the tones.",
+      "correction": null,
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "items_per_round": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 46,
+          "start": 266.69,
+          "end": 273.59,
+          "quote": " you can count that if you want. Then for our final drill for this session, we'll have black"
+        },
+        {
+          "segment_id": 47,
+          "start": 273.59,
+          "end": 282.87,
+          "quote": " fours again listen very carefully and go slowly with this do not rush your fours"
+        },
+        {
+          "segment_id": 48,
+          "start": 282.87,
+          "end": 290.13,
+          "quote": " well first just sing them unlock them by ear and do your singing and then later"
+        },
+        {
+          "segment_id": 49,
+          "start": 290.13,
+          "end": 295.83,
+          "quote": " on you can do another verification round and identify the actual tones just"
+        },
+        {
+          "segment_id": 50,
+          "start": 295.83,
+          "end": 302.57,
+          "quote": " reaching out at random on the black keys only and be sure again to listen for the"
+        },
+        {
+          "segment_id": 51,
+          "start": 302.57,
+          "end": 310.01,
+          "quote": " octaves don't let the octaves throw you solo guitarists I'll give you your drill"
+        }
+      ],
+      "prerequisites": [],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "A verification round is requested, but its size and detailed error/reset rules are not restated in this lesson.",
+        "No detailed correction or reset procedure is specified for this practice in this lesson.",
+        "One round per version is inferred from “another verification round” after the singing version; the singing count is not independently restated.",
+        "The local passage does not restate singing direction."
+      ]
+    },
+    {
+      "id": "master-class-17-p05",
+      "info": {"purpose": "Check identification after singing and the black-key/octave restrictions for fours.", "source_lesson_id": "master-class-17", "source_audio": "David Lucas Burge - Master Class 17 - The Perfect Pitch Ear Training SuperCourse [0OY4qfGBhZE].mp3", "source_windows": [{"start": 266.69, "end": 310.01, "description": "After the black-fours singing version, identify actual tones in another verification round; attend to octaves."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Black harmonic fours — identify pitches",
+      "relationship": "continued",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Separate four simultaneous black-key tones",
+      "source_instructions": [
+        "Reach out at random on black keys only to make fours. Listen carefully and go slowly.",
+        "First unlock by ear and sing; later do another verification round identifying the actual tones.",
+        "Listen for octave duplications; do not let them throw you."
+      ],
+      "materials": {
+        "instrument": "keyboard",
+        "target_pool": "black keys",
+        "simultaneous_tones": 4
+      },
+      "presentation": "Four black-key tones harmonically.",
+      "response": "Identify all four actual tones.",
+      "correction": null,
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "items_per_round": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 46,
+          "start": 266.69,
+          "end": 273.59,
+          "quote": " you can count that if you want. Then for our final drill for this session, we'll have black"
+        },
+        {
+          "segment_id": 47,
+          "start": 273.59,
+          "end": 282.87,
+          "quote": " fours again listen very carefully and go slowly with this do not rush your fours"
+        },
+        {
+          "segment_id": 48,
+          "start": 282.87,
+          "end": 290.13,
+          "quote": " well first just sing them unlock them by ear and do your singing and then later"
+        },
+        {
+          "segment_id": 49,
+          "start": 290.13,
+          "end": 295.83,
+          "quote": " on you can do another verification round and identify the actual tones just"
+        },
+        {
+          "segment_id": 50,
+          "start": 295.83,
+          "end": 302.57,
+          "quote": " reaching out at random on the black keys only and be sure again to listen for the"
+        },
+        {
+          "segment_id": 51,
+          "start": 302.57,
+          "end": 310.01,
+          "quote": " octaves don't let the octaves throw you solo guitarists I'll give you your drill"
+        }
+      ],
+      "prerequisites": [
+        "Do the black-fours singing version first."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "A verification round is requested, but its size and detailed error/reset rules are not restated in this lesson.",
+        "No detailed correction or reset procedure is specified for this practice in this lesson.",
+        "One round per version is inferred from “another verification round” after the singing version; the singing count is not independently restated.",
+        "The local passage does not restate singing direction."
+      ]
+    },
+    {
+      "id": "master-class-17-p06",
+      "info": {"purpose": "Check the guitar A/G sequence and the change from earlier A/D references.", "source_lesson_id": "master-class-17", "source_audio": "David Lucas Burge - Master Class 17 - The Perfect Pitch Ear Training SuperCourse [0OY4qfGBhZE].mp3", "source_windows": [{"start": 310.01, "end": 360.27, "description": "Spoken guitar A/G formula, extra targets, and comparison with the earlier A/D references."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Alternating A-string/G-string drill",
+      "relationship": "modified",
+      "audience": [
+        "solo guitarists"
+      ],
+      "skill": "Identify pitches under closer shifting reference tones",
+      "source_instructions": [
+        "Alternate A string and any tone three times, then an extra any tone; do the same with G string.",
+        "Continue the former A/D pattern using A and G as home bases instead."
+      ],
+      "materials": {
+        "instrument": "guitar",
+        "reference_strings": [
+          "A",
+          "G"
+        ],
+        "targets": "any tones"
+      },
+      "presentation": "A,t,A,t,A,t,t,G,t,G,t,G,t,t; repeat (t = any tone).",
+      "response": "Identify target tones.",
+      "correction": null,
+      "completion": {
+        "kind": "unspecified",
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 52,
+          "start": 310.01,
+          "end": 316.39,
+          "quote": " now you'll probably want to write this down I'll give you the formula here goes"
+        },
+        {
+          "segment_id": 53,
+          "start": 316.39,
+          "end": 327.79,
+          "quote": " a string any tone a string any tone a string any tone any tone G string any"
+        },
+        {
+          "segment_id": 54,
+          "start": 327.79,
+          "end": 355.13,
+          "quote": " Any tone, G string. Any tone, G string. Any tone, any tone. It's really the same as what we've done before except we're using the G string now. So this will be interesting because before we went back and forth with A and D as our home bases, now we're going between A and G as the home bases. And A and G are closer together than A and D."
+        },
+        {
+          "segment_id": 55,
+          "start": 355.13,
+          "end": 360.27,
+          "quote": " So see how you do on that one. That's your drill for this session. That's all you have to do."
+        }
+      ],
+      "prerequisites": [
+        "Class 14 alternating A/D drill."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "No verification target is restated; do not invent a fixed mastery score.",
+        "No detailed correction or reset procedure is specified for this practice in this lesson."
+      ]
+    },
+    {
+      "id": "master-class-17-p07",
+      "info": {"purpose": "Check the F-sharp meditation addition and continuation of doubles.", "source_lesson_id": "master-class-17", "source_audio": "David Lucas Burge - Master Class 17 - The Perfect Pitch Ear Training SuperCourse [0OY4qfGBhZE].mp3", "source_windows": [{"start": 362.32, "end": 370.32, "description": "Add F sharp to the meditation collection."}, {"start": 394.94, "end": 402.36, "description": "Continue meditation doubles."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Meditation doubles: add F sharp",
+      "relationship": "modified",
+      "audience": [
+        "keyboard/standard-tone meditation learners"
+      ],
+      "skill": "Expand inner hearing and pair recall",
+      "source_instructions": [
+        "Add the new tone to the existing collection and continue doubles.",
+        "Add F sharp to the current collection."
+      ],
+      "materials": {
+        "instrument": "own instrument/keyboard",
+        "pitch_pool": "C major plus A flat and F sharp"
+      },
+      "presentation": "Established meditation doubles: imagine, sing, check.",
+      "response": "Continue the established doubles routine.",
+      "correction": null,
+      "completion": {
+        "kind": "ongoing",
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 56,
+          "start": 362.32,
+          "end": 370.32,
+          "quote": " For our ear training meditation technique this time, this time we'll add F sharp to our collection."
+        },
+        {
+          "segment_id": 57,
+          "start": 371.8,
+          "end": 375.56,
+          "quote": " And guitarists, we're going to deviate from the keyboardists here."
+        },
+        {
+          "segment_id": 58,
+          "start": 376.12,
+          "end": 383.56,
+          "quote": " Usually we've been taking the same tones as the keyboardists, but we've been transposing those tones down a minor third."
+        },
+        {
+          "segment_id": 59,
+          "start": 383.56,
+          "end": 386.52,
+          "quote": " But this time I want you to deviate just a little."
+        },
+        {
+          "segment_id": 60,
+          "start": 386.68,
+          "end": 390.76,
+          "quote": " We're going to take a C natural as our next tone"
+        },
+        {
+          "segment_id": 61,
+          "start": 390.76,
+          "end": 394.28,
+          "quote": " because I want your ear to get into that C sound right now."
+        },
+        {
+          "segment_id": 62,
+          "start": 394.94,
+          "end": 397.56,
+          "quote": " And we'll continue to work with our doubles"
+        },
+        {
+          "segment_id": 63,
+          "start": 397.56,
+          "end": 399.2,
+          "quote": " and you know what to do."
+        },
+        {
+          "segment_id": 64,
+          "start": 399.76,
+          "end": 402.36,
+          "quote": " So that's your ear training meditation assignment."
+        }
+      ],
+      "prerequisites": [
+        "Class 16 meditation doubles."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "Doubles’ melodic/harmonic format and completion count are not restated."
+      ]
+    },
+    {
+      "id": "master-class-17-p08",
+      "info": {"purpose": "Check why guitar meditation adds C natural rather than following the earlier transposition.", "source_lesson_id": "master-class-17", "source_audio": "David Lucas Burge - Master Class 17 - The Perfect Pitch Ear Training SuperCourse [0OY4qfGBhZE].mp3", "source_windows": [{"start": 371.8, "end": 394.28, "description": "Guitar deliberately departs from the earlier transposition by adding C natural."}, {"start": 394.94, "end": 402.36, "description": "Continue meditation doubles."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Meditation doubles: add C natural",
+      "relationship": "modified",
+      "audience": [
+        "solo guitarists"
+      ],
+      "skill": "Expand inner hearing and pair recall",
+      "source_instructions": [
+        "Add the new tone to the existing collection and continue doubles.",
+        "For guitar add C natural, deliberately deviating from the earlier minor-third-down transposition."
+      ],
+      "materials": {
+        "instrument": "guitar",
+        "pitch_pool": "A major plus F natural and C natural"
+      },
+      "presentation": "Established meditation doubles: imagine, sing, check.",
+      "response": "Continue the established doubles routine.",
+      "correction": null,
+      "completion": {
+        "kind": "ongoing",
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 56,
+          "start": 362.32,
+          "end": 370.32,
+          "quote": " For our ear training meditation technique this time, this time we'll add F sharp to our collection."
+        },
+        {
+          "segment_id": 57,
+          "start": 371.8,
+          "end": 375.56,
+          "quote": " And guitarists, we're going to deviate from the keyboardists here."
+        },
+        {
+          "segment_id": 58,
+          "start": 376.12,
+          "end": 383.56,
+          "quote": " Usually we've been taking the same tones as the keyboardists, but we've been transposing those tones down a minor third."
+        },
+        {
+          "segment_id": 59,
+          "start": 383.56,
+          "end": 386.52,
+          "quote": " But this time I want you to deviate just a little."
+        },
+        {
+          "segment_id": 60,
+          "start": 386.68,
+          "end": 390.76,
+          "quote": " We're going to take a C natural as our next tone"
+        },
+        {
+          "segment_id": 61,
+          "start": 390.76,
+          "end": 394.28,
+          "quote": " because I want your ear to get into that C sound right now."
+        },
+        {
+          "segment_id": 62,
+          "start": 394.94,
+          "end": 397.56,
+          "quote": " And we'll continue to work with our doubles"
+        },
+        {
+          "segment_id": 63,
+          "start": 397.56,
+          "end": 399.2,
+          "quote": " and you know what to do."
+        },
+        {
+          "segment_id": 64,
+          "start": 399.76,
+          "end": 402.36,
+          "quote": " So that's your ear training meditation assignment."
+        }
+      ],
+      "prerequisites": [
+        "Class 16 meditation doubles."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "Doubles’ melodic/harmonic format and completion count are not restated."
+      ]
+    },
+    {
+      "id": "master-class-17-p09",
+      "info": {"purpose": "Check when to keep or optionally change the pre-session recalled tone.", "source_lesson_id": "master-class-17", "source_audio": "David Lucas Burge - Master Class 17 - The Perfect Pitch Ear Training SuperCourse [0OY4qfGBhZE].mp3", "source_windows": [{"start": 403.22, "end": 427.42, "description": "Continue pre-session C/A recall; optionally choose another tone if consistent, otherwise continue without worry."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Sing the reference before each session; change it when consistent",
+      "relationship": "modified",
+      "audience": [
+        "all learners"
+      ],
+      "skill": "Unprompted pitch recall",
+      "source_instructions": [
+        "Continue singing C (or guitar A) before each session.",
+        "If that tone can be sung pretty consistently, optionally pick another tone to sing before the session.",
+        "If C or A is not yet consistent, do not worry; continue."
+      ],
+      "materials": {
+        "initial_reference": "C or guitar A",
+        "new_reference": "another tone chosen by learner, only when ready"
+      },
+      "presentation": "Before each ear-training session.",
+      "response": "Sing the recalled reference tone.",
+      "correction": null,
+      "completion": {
+        "kind": "ongoing",
+        "details": "A different tone is optional once C/A is pretty consistent; no numerical threshold."
+      },
+      "evidence": [
+        {
+          "segment_id": 65,
+          "start": 403.22,
+          "end": 406.62,
+          "quote": " Now, are you still singing your C or your A"
+        },
+        {
+          "segment_id": 66,
+          "start": 406.62,
+          "end": 409.3,
+          "quote": " before each ear training session?"
+        },
+        {
+          "segment_id": 67,
+          "start": 409.62,
+          "end": 410.76,
+          "quote": " Are we still doing this?"
+        },
+        {
+          "segment_id": 68,
+          "start": 410.76,
+          "end": 421.86,
+          "quote": " If you can do the C or A pretty consistently at this point, great. Then you could pick another tone to sing before your session."
+        },
+        {
+          "segment_id": 69,
+          "start": 422.22,
+          "end": 427.42,
+          "quote": " But if you can't quite sing the C or A at this point, don't worry about it. Just continue."
+        }
+      ],
+      "prerequisites": [
+        "Previously learned pre-session reference singing."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "No cents tolerance, number of consecutive successes, or next-tone restriction is specified."
+      ]
+    },
+    {
+      "id": "master-class-17-p10",
+      "info": {"purpose": "Check the explicit team F-sharp addition without inferring a new drill format.", "source_lesson_id": "master-class-17", "source_audio": "David Lucas Burge - Master Class 17 - The Perfect Pitch Ear Training SuperCourse [0OY4qfGBhZE].mp3", "source_windows": [{"start": 429.04, "end": 437.6, "description": "Team players add the corresponding F sharp or C natural and continue as before."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Team continuation: add F sharp",
+      "relationship": "modified",
+      "audience": [
+        "team keyboard/standard-tone players"
+      ],
+      "skill": "Recognize newly added pitches in existing partner work",
+      "source_instructions": [
+        "Add the same new tone as the corresponding meditation assignment and continue as before."
+      ],
+      "materials": {
+        "players": 2,
+        "added_tone": "F sharp",
+        "scale_collection": "C major plus A flat and F sharp"
+      },
+      "presentation": "Previously learned team forms; this sentence changes their available tones.",
+      "response": "Continue partner pitch identification.",
+      "correction": null,
+      "completion": {
+        "kind": "inherited_unspecified",
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 70,
+          "start": 429.04,
+          "end": 437.6,
+          "quote": " For our team players, you'll be adding these same tones of F sharp or C natural, and you'll continue as before."
+        }
+      ],
+      "prerequisites": [],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "“Continue as before” does not say whether all team forms, diminished subsets, or both are reissued; do not merge the new tone into the earlier restricted four-tone diminished-seventh drill.",
+        "No local counts, corrections, or range are specified."
+      ]
+    },
+    {
+      "id": "master-class-17-p11",
+      "info": {"purpose": "Check the explicit guitar-team C-natural addition without inferring a new drill format.", "source_lesson_id": "master-class-17", "source_audio": "David Lucas Burge - Master Class 17 - The Perfect Pitch Ear Training SuperCourse [0OY4qfGBhZE].mp3", "source_windows": [{"start": 429.04, "end": 437.6, "description": "Team players add the corresponding F sharp or C natural and continue as before."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Team continuation: add C natural",
+      "relationship": "modified",
+      "audience": [
+        "team guitar players"
+      ],
+      "skill": "Recognize newly added pitches in existing partner work",
+      "source_instructions": [
+        "Add the same new tone as the corresponding meditation assignment and continue as before."
+      ],
+      "materials": {
+        "players": 2,
+        "added_tone": "C natural",
+        "scale_collection": "A major plus F natural and C natural"
+      },
+      "presentation": "Previously learned team forms; this sentence changes their available tones.",
+      "response": "Continue partner pitch identification.",
+      "correction": null,
+      "completion": {
+        "kind": "inherited_unspecified",
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 70,
+          "start": 429.04,
+          "end": 437.6,
+          "quote": " For our team players, you'll be adding these same tones of F sharp or C natural, and you'll continue as before."
+        }
+      ],
+      "prerequisites": [],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "“Continue as before” does not say whether all team forms, diminished subsets, or both are reissued; do not merge the new tone into the earlier restricted four-tone diminished-seventh drill.",
+        "No local counts, corrections, or range are specified."
+      ]
+    }
+  ],
+  "carry_forward": [
+    {
+      "instruction": "Do not force the home-base feeling away; allow it while the exercises progress.",
+      "evidence": [
+        {
+          "segment_id": 28,
+          "start": 191.94,
+          "end": 203.58,
+          "quote": " By taking the two black tones, you're going to find, again, that the feeling of the C home base is going to start to leave you."
+        },
+        {
+          "segment_id": 29,
+          "start": 203.74,
+          "end": 205.72,
+          "quote": " And this is what we're allowing to happen."
+        },
+        {
+          "segment_id": 30,
+          "start": 205.98,
+          "end": 207.36,
+          "quote": " We're not trying to force this."
+        },
+        {
+          "segment_id": 31,
+          "start": 207.68,
+          "end": 212.46,
+          "quote": " We're not trying to block out the feeling of C as a home base."
+        },
+        {
+          "segment_id": 32,
+          "start": 212.58,
+          "end": 213.78,
+          "quote": " No, no, we never do this."
+        },
+        {
+          "segment_id": 33,
+          "start": 214.4,
+          "end": 217.4,
+          "quote": " If this feeling is there, we allow it to be there."
+        },
+        {
+          "segment_id": 34,
+          "start": 217.4,
+          "end": 221.8,
+          "quote": " The exercises naturally will accomplish this for us."
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "Two black tones after C major are harmonic, not two successive single tones.",
+    "Black fours are called “again,” so they are continued rather than asserted to be first introduced here.",
+    "Team continuation and meditation additions are explicit, but their local verification sizes and detailed inherited forms are not restated."
+  ],
+  "trainer_mapping": []
+}

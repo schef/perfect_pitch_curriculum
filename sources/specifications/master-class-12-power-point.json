@@ -1,0 +1,589 @@
+{
+  "schema_version": 1,
+  "lesson_id": "master-class-12-power-point",
+  "source_audio": "David Lucas Burge - Master Class 12 Power Point - The Perfect Pitch Ear Training SuperCourse [n3c3bjAHP7g].mp3",
+  "source_sha256": "7986974647eff05a1c6d53c26362f41875448e873571db4971c847e932d65cb2",
+  "review_status": "text_supported_audio_unverified",
+  "lesson_role": "Troubleshooting supplement and general advice, not a new numbered practice progression. Closely parallel material is retained under its own source and timestamps.",
+  "practices": [],
+  "carry_forward": [
+    {
+      "instruction": "Plateaus need not indicate failure. Avoid forcing; for tired ears vary existing work with major/minor chords or speed recognition, or take a couple of days off without habitual skipping.",
+      "evidence": [
+        {
+          "segment_id": 5,
+          "start": 81.36,
+          "end": 90.26,
+          "quote": "We don't look for progress on a day-by-day basis. We recognize that the"
+        },
+        {
+          "segment_id": 6,
+          "start": 90.26,
+          "end": 96.7,
+          "quote": "ear grows gradually and it's often imperceptible. And you may have a plateau"
+        },
+        {
+          "segment_id": 7,
+          "start": 96.7,
+          "end": 101.9,
+          "quote": "where you go for, you know, a number of days and then nothing really seems to be"
+        },
+        {
+          "segment_id": 8,
+          "start": 101.9,
+          "end": 105.82,
+          "quote": "happening and then all of a sudden one day you jump up to a new level of"
+        },
+        {
+          "segment_id": 15,
+          "start": 133.82,
+          "end": 140.82,
+          "quote": "Just don't become impatient or overeager to quickly rush and try to force the ear."
+        },
+        {
+          "segment_id": 16,
+          "start": 140.92,
+          "end": 143.76,
+          "quote": "Because if you get impatient and then you try to force the ear,"
+        },
+        {
+          "segment_id": 17,
+          "start": 143.88,
+          "end": 147.06,
+          "quote": "then you definitely will backtrack your progress."
+        },
+        {
+          "segment_id": 18,
+          "start": 147.28,
+          "end": 150.78,
+          "quote": "So we just are easy and however long it takes is fine."
+        },
+        {
+          "segment_id": 19,
+          "start": 150.98,
+          "end": 157.2,
+          "quote": "And if we ever feel like we're in a slump or our ear is tired or something,"
+        },
+        {
+          "segment_id": 20,
+          "start": 157.94,
+          "end": 163.4,
+          "quote": "you can always do fun little things instead of your regular ear training for that day."
+        },
+        {
+          "segment_id": 21,
+          "start": 163.82,
+          "end": 169.96,
+          "quote": "Do something that you would like, like instead of doing the difficult chords like this, or"
+        },
+        {
+          "segment_id": 22,
+          "start": 169.96,
+          "end": 172.7,
+          "quote": "this, do all major and minor chords."
+        },
+        {
+          "segment_id": 23,
+          "start": 176.32,
+          "end": 181.66,
+          "quote": "Maybe that'll be fun for your ear to play with for a while, or do some speed recognition."
+        },
+        {
+          "segment_id": 24,
+          "start": 182.22,
+          "end": 187.46,
+          "quote": "Do some different kinds of drills than your regular drills to give your ear a break."
+        },
+        {
+          "segment_id": 26,
+          "start": 191.66,
+          "end": 200.94,
+          "quote": "but if you do get in a slump you can always take a couple days off if you practice regularly"
+        },
+        {
+          "segment_id": 27,
+          "start": 201.6,
+          "end": 207.98,
+          "quote": "there's no problem in taking just a couple days off if you have to it's just that we don't make"
+        },
+        {
+          "segment_id": 28,
+          "start": 207.98,
+          "end": 214.36,
+          "quote": "a regular habit of skipping our practice days it's not a strict recipe remember this is an art"
+        }
+      ]
+    },
+    {
+      "instruction": "Do not block relative pitch. Listen for color even when the relationship already reveals the answer.",
+      "evidence": [
+        {
+          "segment_id": 43,
+          "start": 257.06,
+          "end": 259.38,
+          "quote": "Now, this is not correct practice."
+        },
+        {
+          "segment_id": 50,
+          "start": 276.2,
+          "end": 283.6,
+          "quote": "trying to block that out means trying not to hear it you're sort of ignoring any feeling of"
+        },
+        {
+          "segment_id": 51,
+          "start": 283.6,
+          "end": 288.24,
+          "quote": "relationship just so you're only thinking about color now this is not correct practice it's a"
+        },
+        {
+          "segment_id": 52,
+          "start": 288.24,
+          "end": 295.1,
+          "quote": "very common mistake that people make by unnaturally straining the ear in this way you'll actually"
+        },
+        {
+          "segment_id": 53,
+          "start": 295.1,
+          "end": 302.34,
+          "quote": "interfere with developing that delicate value of pitch color we never try to block out the"
+        },
+        {
+          "segment_id": 54,
+          "start": 302.34,
+          "end": 309.7,
+          "quote": "relative pitch. The relative pitch is always there. The C color will always have the same"
+        },
+        {
+          "segment_id": 76,
+          "start": 394.7,
+          "end": 401.24,
+          "quote": "So the way to correct it is, all we care about is listening to the colors, and if the relative"
+        },
+        {
+          "segment_id": 77,
+          "start": 401.24,
+          "end": 402.54,
+          "quote": "pitch is also there, great."
+        },
+        {
+          "segment_id": 78,
+          "start": 403.3,
+          "end": 405.26,
+          "quote": "The relationships are always there."
+        },
+        {
+          "segment_id": 79,
+          "start": 405.62,
+          "end": 410.62,
+          "quote": "If you know what the pitch is by the relationship, then just listen for the color anyway."
+        },
+        {
+          "segment_id": 84,
+          "start": 428.34,
+          "end": 435.72,
+          "quote": "So we never think that we want to block out relative pitch in order to gain this better"
+        },
+        {
+          "segment_id": 85,
+          "start": 435.72,
+          "end": 436.24,
+          "quote": "perception."
+        },
+        {
+          "segment_id": 87,
+          "start": 438.98,
+          "end": 441.42,
+          "quote": "Relative pitch and perfect pitch both work together."
+        },
+        {
+          "segment_id": 92,
+          "start": 461.0,
+          "end": 465.1,
+          "quote": "always listen for the color whether or not we know it by relationship or"
+        },
+        {
+          "segment_id": 93,
+          "start": 465.1,
+          "end": 469.64,
+          "quote": "whatever we always listen for the color remember it's not a mistake to know it"
+        },
+        {
+          "segment_id": 94,
+          "start": 469.64,
+          "end": 474.3,
+          "quote": "relationship but it is a mistake to block out the relative pitch because"
+        }
+      ]
+    },
+    {
+      "instruction": "Pay extra attention to difficult tones; occasional errors do not imply absence of pitch perception. Avoid compulsory verbal descriptions of every color.",
+      "evidence": [
+        {
+          "segment_id": 99,
+          "start": 501.42,
+          "end": 507.24,
+          "quote": "more listening before we start to be accurate with them. So we just continue and pay special"
+        },
+        {
+          "segment_id": 100,
+          "start": 507.24,
+          "end": 511.76,
+          "quote": "attention to the tones which we may be having a little bit of difficulty with, but the exercises"
+        },
+        {
+          "segment_id": 101,
+          "start": 511.76,
+          "end": 518.46,
+          "quote": "will round out all of these tones so that we're able to pick them up. We're learning all these"
+        },
+        {
+          "segment_id": 128,
+          "start": 634.55,
+          "end": 638.79,
+          "quote": "well fine anybody with perfect pitch can make a mistake every now and then it doesn't mean that"
+        },
+        {
+          "segment_id": 129,
+          "start": 638.79,
+          "end": 640.23,
+          "quote": "that it's not absolute pitch."
+        },
+        {
+          "segment_id": 130,
+          "start": 640.39,
+          "end": 644.43,
+          "quote": "The word perfect doesn't mean that we are perfect."
+        },
+        {
+          "segment_id": 131,
+          "start": 644.77,
+          "end": 646.21,
+          "quote": "We can always make a mistake."
+        },
+        {
+          "segment_id": 132,
+          "start": 646.39,
+          "end": 648.13,
+          "quote": "Anybody with perfect pitch can make a mistake."
+        },
+        {
+          "segment_id": 227,
+          "start": 1089.71,
+          "end": 1096.85,
+          "quote": "and enjoy the ear you're developing step by step. If you have problems, backtrack to a more"
+        },
+        {
+          "segment_id": 228,
+          "start": 1096.85,
+          "end": 1103.61,
+          "quote": "comfortable drill. And don't try to label the colors. I don't give descriptions for the colors."
+        },
+        {
+          "segment_id": 229,
+          "start": 1103.61,
+          "end": 1109.73,
+          "quote": "People often say, if you only gave me more descriptions, I'd be able to do this, but it's not possible."
+        },
+        {
+          "segment_id": 230,
+          "start": 1109.99,
+          "end": 1118.19,
+          "quote": "It's not possible for me to tell other people what each tone sounds like. That's not going to help you hear the color."
+        }
+      ]
+    },
+    {
+      "instruction": "Chord analysis means separating simultaneous tones and identifying their individual pitches. Monophonic instrumentalists may first establish strong single-tone recognition before moving to chords.",
+      "evidence": [
+        {
+          "segment_id": 158,
+          "start": 737.97,
+          "end": 739.23,
+          "quote": "Yes, oral chord analysis,"
+        },
+        {
+          "segment_id": 159,
+          "start": 739.39,
+          "end": 743.63,
+          "quote": "that's when we take two tones or three tones at once"
+        },
+        {
+          "segment_id": 160,
+          "start": 743.63,
+          "end": 745.23,
+          "quote": "and you have to listen in there"
+        },
+        {
+          "segment_id": 161,
+          "start": 745.23,
+          "end": 752.35,
+          "quote": "and tell what the tones are this is C and a flat now this is a wonderful drill"
+        },
+        {
+          "segment_id": 162,
+          "start": 752.35,
+          "end": 758.43,
+          "quote": "because you have to be able to unlock that chord first see this is one sound"
+        },
+        {
+          "segment_id": 164,
+          "start": 764.93,
+          "end": 770.87,
+          "quote": "hears that one sound and the first thing you have to do is unlock it what are the"
+        },
+        {
+          "segment_id": 165,
+          "start": 770.87,
+          "end": 777.53,
+          "quote": "the parts that compose that one sound? Well, it's this tone and this tone. And then once"
+        },
+        {
+          "segment_id": 166,
+          "start": 777.53,
+          "end": 782.77,
+          "quote": "you can hear that it's this tone and this tone, then you have to listen deeper to hear"
+        },
+        {
+          "segment_id": 167,
+          "start": 783.11,
+          "end": 790.25,
+          "quote": "that this is the C color and this is the A flat color. It's much more refined than just"
+        },
+        {
+          "segment_id": 176,
+          "start": 827.81,
+          "end": 836.57,
+          "quote": "So the aural chord analysis has the ability to stabilize the experience of pitch color"
+        },
+        {
+          "segment_id": 177,
+          "start": 836.57,
+          "end": 840.21,
+          "quote": "far more than just identifying single tones."
+        },
+        {
+          "segment_id": 178,
+          "start": 840.61,
+          "end": 845.51,
+          "quote": "But for the instrumentalist, like a flutist, when you can't play chords, get a very, very"
+        },
+        {
+          "segment_id": 179,
+          "start": 845.51,
+          "end": 850.35,
+          "quote": "good color discrimination and then go on to do this aural chord analysis."
+        },
+        {
+          "segment_id": 180,
+          "start": 850.35,
+          "end": 854.65,
+          "quote": "When you can zoom in, unlock the tones in a chord,"
+        },
+        {
+          "segment_id": 181,
+          "start": 854.79,
+          "end": 857.41,
+          "quote": "and then identify the colors you're hearing in that chord,"
+        }
+      ]
+    },
+    {
+      "instruction": "Continue normal instrument practice alongside brief ear training. If stuck, study relative pitch, try partner/team work, or backtrack to a comfortable drill; no new fixed protocol is supplied.",
+      "evidence": [
+        {
+          "segment_id": 187,
+          "start": 873.91,
+          "end": 879.19,
+          "quote": "Ear training is only practical in a practical context."
+        },
+        {
+          "segment_id": 188,
+          "start": 879.19,
+          "end": 885.87,
+          "quote": "We have to be a practicing musician and then use this foundation of ear training."
+        },
+        {
+          "segment_id": 191,
+          "start": 894.93,
+          "end": 899.25,
+          "quote": "But the thing is, if you practice your ear training, just do it a short time,"
+        },
+        {
+          "segment_id": 192,
+          "start": 899.43,
+          "end": 902.29,
+          "quote": "and then you go into your studio and practice your instrument,"
+        },
+        {
+          "segment_id": 193,
+          "start": 902.77,
+          "end": 908.67,
+          "quote": "This is the way to stabilize the total musicianship that we want."
+        },
+        {
+          "segment_id": 205,
+          "start": 954.72,
+          "end": 959.14,
+          "quote": "The main thing, if you have any difficulty with your perfect pitch ear training,"
+        },
+        {
+          "segment_id": 206,
+          "start": 959.26,
+          "end": 962.74,
+          "quote": "is we should study relative pitch."
+        },
+        {
+          "segment_id": 207,
+          "start": 963.02,
+          "end": 967.88,
+          "quote": "It's very important to have a certain degree of relative pitch"
+        },
+        {
+          "segment_id": 208,
+          "start": 967.88,
+          "end": 974.84,
+          "quote": "in order to penetrate into this deeper level of color perception. Any"
+        },
+        {
+          "segment_id": 211,
+          "start": 983.02,
+          "end": 988.97,
+          "quote": "number one thing I'm going to recommend to anyone who's having a difficulty. And"
+        },
+        {
+          "segment_id": 212,
+          "start": 988.97,
+          "end": 994.79,
+          "quote": "another thing you can do, get a partner. Go to the old-fashioned way of doing"
+        },
+        {
+          "segment_id": 213,
+          "start": 994.79,
+          "end": 1001.93,
+          "quote": "things. Have someone to sit there. Do the team practice. One person drills the other ear. The"
+        },
+        {
+          "segment_id": 214,
+          "start": 1001.93,
+          "end": 1008.43,
+          "quote": "team sequence of tones is different than the solo practice. If you're having any difficulty with"
+        },
+        {
+          "segment_id": 215,
+          "start": 1008.43,
+          "end": 1016.95,
+          "quote": "solo practice, then go to team practice because this may be easier for you to grasp step by step"
+        },
+        {
+          "segment_id": 216,
+          "start": 1016.95,
+          "end": 1021.67,
+          "quote": "because it's a different training. So if you have difficulty with one way of training,"
+        },
+        {
+          "segment_id": 217,
+          "start": 1021.67,
+          "end": 1026.25,
+          "quote": "go to a different way of training. You'll find when you approach your ear training"
+        },
+        {
+          "segment_id": 220,
+          "start": 1038.57,
+          "end": 1046.43,
+          "quote": "work with your drills. Be patient, be relaxed, be easygoing. Another thing is"
+        },
+        {
+          "segment_id": 227,
+          "start": 1089.71,
+          "end": 1096.85,
+          "quote": "and enjoy the ear you're developing step by step. If you have problems, backtrack to a more"
+        },
+        {
+          "segment_id": 228,
+          "start": 1096.85,
+          "end": 1103.61,
+          "quote": "comfortable drill. And don't try to label the colors. I don't give descriptions for the colors."
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    {
+      "question": "Claims about color deafness and monotone speech are speaker assertions, not diagnostic criteria or evidence of guaranteed trainability.",
+      "evidence": [
+        {
+          "segment_id": 233,
+          "start": 1128.81,
+          "end": 1142.29,
+          "quote": "Now, some people say, well, what if I'm color-deaf? You could be color-blind. Some people cannot see visual colors. What if I'm one of these people who cannot hear aural colors?"
+        },
+        {
+          "segment_id": 234,
+          "start": 1142.71,
+          "end": 1156.39,
+          "quote": "Well, this is possible. It is possible that maybe some people cannot develop this color hearing, but what I have found is any musician can develop it."
+        },
+        {
+          "segment_id": 235,
+          "start": 1156.39,
+          "end": 1163.37,
+          "quote": "A musician is someone that is into music. They're practicing. They have a certain level of skill."
+        },
+        {
+          "segment_id": 236,
+          "start": 1163.65,
+          "end": 1171.57,
+          "quote": "And these people I found are not color deaf. Someone who is lacking in their ears awareness."
+        },
+        {
+          "segment_id": 237,
+          "start": 1171.81,
+          "end": 1176.71,
+          "quote": "These tend to be people that talk in a monotone. They talk like this all the time. They don't have"
+        },
+        {
+          "segment_id": 238,
+          "start": 1176.71,
+          "end": 1181.23,
+          "quote": "any expression in their voice. They don't hear pitch very well. These are the type of people"
+        },
+        {
+          "segment_id": 239,
+          "start": 1181.23,
+          "end": 1188.05,
+          "quote": "who tend to be color deaf i don't find this in musicians you can do this you heard yourself that"
+        }
+      ]
+    },
+    {
+      "question": "This source closely parallels the other Power Points source. Its timing and segment IDs remain source-specific; it is not an extra mastery stage.",
+      "evidence": [
+        {
+          "segment_id": 1,
+          "start": 21.55,
+          "end": 32.88,
+          "quote": "the david lucas burge ear training library for musical excellence the perfect pitch"
+        },
+        {
+          "segment_id": 2,
+          "start": 32.88,
+          "end": 66.61,
+          "quote": "ear training super course power points if you have become stuck in your color hearing technique"
+        },
+        {
+          "segment_id": 3,
+          "start": 66.61,
+          "end": 72.51,
+          "quote": "exercises david lucas will now help you get unstuck with these power points on perfect"
+        },
+        {
+          "segment_id": 4,
+          "start": 72.51,
+          "end": 81.36,
+          "quote": "pitch ear training sometimes i go for many days and i don't really notice any progress at all"
+        }
+      ]
+    }
+  ],
+  "trainer_mapping": []
+}

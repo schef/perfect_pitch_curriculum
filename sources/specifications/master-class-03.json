@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "lesson_id": "master-class-03",
+  "source_audio": "David Lucas Burge - Master Class 03 - The Perfect Pitch Ear Training SuperCourse [ycBcUX6jcRk].mp3",
+  "source_sha256": "4f906cc1044d134be4acce7f791852246cb696bfe56b7d11931e7a60ff359ac3",
+  "review_status": "text_supported_audio_unverified",
+  "lesson_role": "Refine effortless listening, explore octave/chord qualities, then complete an explicit listen–read–listen sequence. Descriptions of advanced levels are not new tests.",
+  "practices": [
+    {
+      "id": "master-class-03-p01", "name": "Return to pitch-quality listening, including octave exploration", "relationship": "modified", "audience": ["all musicians"],
+      "info": {"purpose": "Listen within individual tones gently, recognizing subtle qualities across register.", "source_lesson_id": "master-class-03", "source_audio": "David Lucas Burge - Master Class 03 - The Perfect Pitch Ear Training SuperCourse [ycBcUX6jcRk].mp3", "source_windows": [{"start": 364.88, "end": 441.58, "description": "Octave exploration; center register before extreme tones."}, {"start": 2187.32, "end": 2232.93, "description": "Return to your instrument for the first listening assignment."}], "review_status": "text_supported_audio_unverified"},
+      "skill": "Listen within individual tones gently, recognizing subtle qualities across register.",
+      "source_instructions": ["Return to your own instrument and listen again to the qualities discussed: F-sharp, E-flat, and A-flat.", "If not already tried, listen up an octave. Begin learning colors in the center of the keyboard or fretboard; do not demand immediate clarity at extremes.", "Listen gently, without forcing clarity or requiring verbal adjectives."],
+      "materials": {"instrument": "own familiar instrument", "discussed_tones": ["F-sharp", "E-flat", "A-flat"], "register": "center first; try an octave higher", "pitch_standard": "concert pitches for these color examples"},
+      "presentation": "Self-play individual tones and attend to their intrinsic qualities, not only the interval between them.", "response": "Listening only; no scored note naming.", "correction": "If the quality is fleeting or absent, relax and continue rather than strain.",
+      "completion": {"kind": "exploratory_assignment", "details": "Have another listen before reading the handbook; no round, count or accuracy criterion."},
+      "evidence": [
+        {"segment_id": 64, "start": 364.88, "end": 369.24, "quote": "Did you try listening up an octave?"},
+        {"segment_id": 65, "start": 369.46, "end": 371.66, "quote": "If not, you'll have to do that a little later here."},
+        {"segment_id": 76, "start": 415.48, "end": 421.46, "quote": "in the center of the keyboard or the center of the fretboard, if you're a guitarist, first"},
+        {"segment_id": 104, "start": 555.3, "end": 559.38, "quote": "The F sharp is twangy and the E flat is mellow, but let's listen to the A flat."},
+        {"segment_id": 116, "start": 622.76, "end": 626.94, "quote": "What I would like you to do is go back to your instrument and listen to all these things"},
+        {"segment_id": 448, "start": 2187.32, "end": 2201.59, "quote": "So now let's go and do three things. First, listen a little more for yourself. Go back to your own"},
+        {"segment_id": 387, "start": 1888.58, "end": 1895.84, "quote": "a concert F sharp is always the twangy one"}
+      ],
+      "prerequisites": ["master-class-02-p01"], "implementation_decisions": ["Treat discussed tones as listening examples, not a randomly generated mandatory three-note recognition pool."],
+      "uncertainties": ["No prescribed number of octaves, examples, minutes or accuracy threshold; additional octave demonstrations do not require extreme-register testing."]
+    },
+    {
+      "id": "master-class-03-p02", "name": "Explore pitch qualities in major chords", "relationship": "introduced", "audience": ["musicians with a chord-capable instrument"],
+      "info": {"purpose": "Notice intrinsic differences between similarly structured major chords.", "source_lesson_id": "master-class-03", "source_audio": "David Lucas Burge - Master Class 03 - The Perfect Pitch Ear Training SuperCourse [ycBcUX6jcRk].mp3", "source_windows": [{"start": 710.51, "end": 782.76, "description": "Try F-sharp-major versus E-flat-major live, noticing subtle rather than interval differences."}], "review_status": "text_supported_audio_unverified"},
+      "skill": "Notice intrinsic differences between similarly structured major chords.",
+      "source_instructions": ["Try the F-sharp-major and E-flat-major chord comparison live on piano or your own chord-capable instrument.", "Listen for a subtle change in quality, not merely higher/lower pitch or the interval relationship."],
+      "materials": {"instrument": "piano or own chord-capable instrument", "chords": ["F-sharp major", "E-flat major"], "related_demonstration": "F-sharp major versus A-flat major"},
+      "presentation": "Self-play the major chords and listen to their qualities.", "response": "Notice a subtle difference; no required chord-name answer.", "correction": null,
+      "completion": {"kind": "exploratory_assignment", "details": "Try the comparison; no scored round."},
+      "evidence": [
+        {"segment_id": 134, "start": 710.51, "end": 712.45, "quote": "Let's listen to the F sharp major chord"},
+        {"segment_id": 135, "start": 712.45, "end": 714.07, "quote": "and an E flat major chord."},
+        {"segment_id": 137, "start": 731.09, "end": 735.77, "quote": "Try this on a piano live or on your own instrument"},
+        {"segment_id": 138, "start": 735.77, "end": 737.87, "quote": "if you can play chords on your instrument"},
+        {"segment_id": 142, "start": 745.51, "end": 746.37, "quote": "It's a subtle thing."}
+      ], "prerequisites": [], "implementation_decisions": ["Do not convert the earlier A-flat chord illustration into an additional required scored exercise."],
+      "uncertainties": ["Voicing, octave, duration, repetition count and performance accuracy are unspecified/unverified."]
+    },
+    {
+      "id": "master-class-03-p03", "name": "Read the Perfect Pitch handbook", "relationship": "introduced", "audience": ["all learners"], "skill": "Review the concepts between live listening sessions.",
+      "info": {"purpose": "Review the concepts between live listening sessions.", "source_lesson_id": "master-class-03", "source_audio": "David Lucas Burge - Master Class 03 - The Perfect Pitch Ear Training SuperCourse [ycBcUX6jcRk].mp3", "source_windows": [{"start": 2226.93, "end": 2242.93, "description": "Read the Perfect Pitch handbook after listening."}], "review_status": "text_supported_audio_unverified"},
+      "source_instructions": ["After the first listening, read your Perfect Pitch handbook; then return to the instrument."], "materials": {"reading": "the course's Perfect Pitch handbook; no page range given"},
+      "presentation": "Noninteractive reading assignment.", "response": "Read for review and subtleties.", "correction": null,
+      "completion": {"kind": "assignment_done", "details": "Finish the assigned reading before the next listening; no quiz or score."},
+      "evidence": [{"segment_id": 453, "start": 2226.93, "end": 2232.93, "quote": "This is the first thing to do. The second is to read your perfect pitch handbook."}, {"segment_id": 455, "start": 2237.53, "end": 2242.93, "quote": "Now when you've read your handbook, the third thing is to go back again"}],
+      "prerequisites": ["master-class-03-p01"], "implementation_decisions": ["The historical course handbook is the assigned material; previously generated app/handbook drills are not source evidence."], "uncertainties": ["Edition and page range are not stated; access to the original assigned handbook is not established here."]
+    },
+    {
+      "id": "master-class-03-p04", "name": "Listen again after reading", "relationship": "continued", "audience": ["all musicians"], "skill": "Revisit subtle tone qualities after conceptual review.",
+      "info": {"purpose": "Revisit subtle tone qualities after conceptual review.", "source_lesson_id": "master-class-03", "source_audio": "David Lucas Burge - Master Class 03 - The Perfect Pitch Ear Training SuperCourse [ycBcUX6jcRk].mp3", "source_windows": [{"start": 2237.53, "end": 2269.85, "description": "Return after reading and listen gently without straining."}], "review_status": "text_supported_audio_unverified"},
+      "source_instructions": ["Return to your instrument after reading and listen yet again.", "Listen gently and naturally, without straining, forcing, or trying to make the colors concrete."], "materials": {"instrument": "own instrument", "tones": "the same discussed tones; no new pool introduced"},
+      "presentation": "Non-scored self-directed listening after the handbook.", "response": "Listen and notice how you hear the tones now.", "correction": null,
+      "completion": {"kind": "assignment_done", "details": "Complete listen–read–listen, then continue with session four."},
+      "evidence": [{"segment_id": 456, "start": 2243.43, "end": 2250.85, "quote": "to your instrument and have yet another listen to the tones. Remember, listen gently and"}, {"segment_id": 457, "start": 2251.49, "end": 2257.85, "quote": "easily to the tones. No straining or forcing. And don't try to hear the colors clearly. Just be"}, {"segment_id": 458, "start": 2257.85, "end": 2265.47, "quote": "do these three things. Listen, read, and then listen some more."}],
+      "prerequisites": ["master-class-03-p03"], "implementation_decisions": ["Preserve the reading/listening sequence rather than a scored trainer round."], "uncertainties": ["No minutes, example count or naming criterion is assigned."]
+    }
+  ],
+  "carry_forward": [{"practice_spec_id": "master-class-02-p01", "details": "Explicitly revisit the original qualities; the new octave/listening work is specified in p01, not a blanket obligation to repeat prior demos.", "evidence": [{"segment_id": 4, "start": 82.06, "end": 86.26, "quote": "Were you able to hear some slight difference between these tones?"}]}],
+  "open_questions": ["All performed notes/chords remain audio-unverified. The source's claimed perceptual qualities are instructional descriptions, not independently verified properties.", "Advanced discrimination, tuning and recall explanations are not prescribed new drills here."],
+  "trainer_mapping": []
+}

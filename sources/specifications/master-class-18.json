@@ -1,0 +1,768 @@
+{
+  "schema_version": 1,
+  "lesson_id": "master-class-18",
+  "source_audio": "David Lucas Burge - Master Class 18 - The Perfect Pitch Ear Training SuperCourse [fzuFmulqaAQ].mp3",
+  "source_sha256": "74f95d66dea2e72b3a31910e5289d914726998e4e12daee6697b95f4318be095",
+  "review_status": "text_supported_audio_unverified",
+  "lesson_role": "Partner semitone comparison aid; expanded keyboard chord/double patterns; guitar A/D/G cycle; added meditation tones and individualized confusion repair.",
+  "practices": [
+    {
+      "id": "master-class-18-p01",
+      "info": {"purpose": "Learn the up/down semitone comparison aid and its unrestricted additional requests.", "source_lesson_id": "master-class-18", "source_audio": "David Lucas Burge - Master Class 18 - The Perfect Pitch Ear Training SuperCourse [fzuFmulqaAQ].mp3", "source_windows": [{"start": 74.47, "end": 105.53, "description": "When uncertain, request up/down; the tester moves a half step and the listener judges the original tone."}, {"start": 105.67, "end": 144.45, "description": "Further up/down comparisons are allowed as needed; no fixed hint maximum."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Ask for neighboring semitones when uncertain",
+      "relationship": "introduced",
+      "audience": [
+        "partner listener and tester"
+      ],
+      "skill": "Resolve pitch-name uncertainty through surrounding colors",
+      "source_instructions": [
+        "If unsure between note names, say “up” or “down”; the tester plays a half step up or down.",
+        "Listen to the surrounding tones and judge the original uncertain tone.",
+        "If still unsure, request further up or down steps as much as desired."
+      ],
+      "materials": {
+        "players": 2,
+        "comparison_interval": "half step"
+      },
+      "presentation": "A doubtful target followed by tester-provided neighboring semitone steps on request.",
+      "response": "Request up/down; evaluate and identify the uncertain note.",
+      "correction": "Use additional neighboring tones as an aid; no penalty or maximum number of hints is imposed.",
+      "completion": {
+        "kind": "as_needed",
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 4,
+          "start": 63.41,
+          "end": 68.03,
+          "quote": " If the person listening is not sure of what a tone is,"
+        },
+        {
+          "segment_id": 7,
+          "start": 74.47,
+          "end": 78.43,
+          "quote": " well, it's either a G or an A flat, and I don't know what it is."
+        },
+        {
+          "segment_id": 8,
+          "start": 79.15,
+          "end": 81.93,
+          "quote": " Then what he can say is, up."
+        },
+        {
+          "segment_id": 9,
+          "start": 83.07,
+          "end": 86.63,
+          "quote": " He tells the tester up, and the tester will then play up a half step."
+        },
+        {
+          "segment_id": 10,
+          "start": 87.83,
+          "end": 93.37,
+          "quote": " And then the person listening says, well, if that had been a G, now it should be an A-flat."
+        },
+        {
+          "segment_id": 12,
+          "start": 94.87,
+          "end": 99.35,
+          "quote": " Or maybe he'll say down, and the tester will go down a half step."
+        },
+        {
+          "segment_id": 13,
+          "start": 99.79,
+          "end": 105.53,
+          "quote": " And oftentimes, this will give the listener a final judgment as to what it is."
+        },
+        {
+          "segment_id": 14,
+          "start": 105.67,
+          "end": 109.63,
+          "quote": " When he hears the one note, he's not sure if it's G or A-flat."
+        },
+        {
+          "segment_id": 15,
+          "start": 109.63,
+          "end": 119.07,
+          "quote": " but when you go up or down then he can make a very final judgment he's he's sure then this is"
+        },
+        {
+          "segment_id": 16,
+          "start": 119.07,
+          "end": 124.21,
+          "quote": " a very good procedure if you ever have a doubt it's a choice between two notes then don't be"
+        },
+        {
+          "segment_id": 17,
+          "start": 124.21,
+          "end": 131.77,
+          "quote": " afraid say up or down and if you still don't know say up again you can go up up up as much as you"
+        },
+        {
+          "segment_id": 18,
+          "start": 131.77,
+          "end": 137.01,
+          "quote": " want or down down down as much as you want in order to listen to the surrounding notes to make"
+        },
+        {
+          "segment_id": 19,
+          "start": 137.01,
+          "end": 142.13,
+          "quote": " make your evaluation. This is fine because this is all the development of this color"
+        },
+        {
+          "segment_id": 20,
+          "start": 142.13,
+          "end": 144.45,
+          "quote": " hearing, comparing the surrounding notes."
+        }
+      ],
+      "prerequisites": [],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "The source does not specify a return-to-original protocol, boundary handling, or effect on verification-round counting."
+      ]
+    },
+    {
+      "id": "master-class-18-p02",
+      "info": {"purpose": "Check remaining major-chord assignments and their opposite-color two-tone targets.", "source_lesson_id": "master-class-18", "source_audio": "David Lucas Burge - Master Class 18 - The Perfect Pitch Ear Training SuperCourse [fzuFmulqaAQ].mp3", "source_windows": [{"start": 154.58, "end": 193.4, "description": "Complete remaining white-root chords with two black targets, then black-root chords with two white targets."}], "review_status": "text_supported_audio_unverified"},
+      "name": "All remaining major chords followed by harmonic doubles",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify two pitches after varied chord contexts",
+      "source_instructions": [
+        "C major is already done. Complete white-root D, E, F, G, A, B major, followed by two black tones.",
+        "Then do black-root major chords beginning with C sharp, followed by two white tones."
+      ],
+      "materials": {
+        "instrument": "keyboard",
+        "white_root_order": [
+          "D",
+          "E",
+          "F",
+          "G",
+          "A",
+          "B"
+        ],
+        "black_root_order": "start C sharp, then the other black-root major chords",
+        "white_root_targets": "harmonic black doubles",
+        "black_root_targets": "harmonic white doubles"
+      },
+      "presentation": "Fixed major chord, harmonic target double; repeat each chord task separately.",
+      "response": "Identify both pitches.",
+      "correction": null,
+      "completion": {
+        "kind": "inherited_unspecified",
+        "details": {
+          "rounds_per_chord": null,
+          "items_per_round": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 23,
+          "start": 154.58,
+          "end": 161.8,
+          "quote": " Now we're going to complete all of our other major chords, then two tones. We've already"
+        },
+        {
+          "segment_id": 24,
+          "start": 161.8,
+          "end": 171.72,
+          "quote": " done C major. What I'd like you to do is first the white major chords D, E, F, G, A,"
+        },
+        {
+          "segment_id": 25,
+          "start": 172.0,
+          "end": 180.38,
+          "quote": " and B, and then go ahead and do your black major chords, starting with C sharp. When we do our"
+        },
+        {
+          "segment_id": 26,
+          "start": 180.38,
+          "end": 187.28,
+          "quote": " white major chords, we'll follow with two black tones, and when we do our black major chords,"
+        },
+        {
+          "segment_id": 27,
+          "start": 187.42,
+          "end": 193.4,
+          "quote": " we'll of course follow with two white tones. Then we're going to do something a little different"
+        }
+      ],
+      "prerequisites": [
+        "Class 17 C-major/harmonic-black-double drill."
+      ],
+      "implementation_decisions": [
+        "Harmonic presentation follows the expressly continued two-tone chord drill from class 17."
+      ],
+      "uncertainties": [
+        "This passage says “two tones” without restating harmonic presentation or verification targets.",
+        "Order of black-root chords after C sharp is not specified locally.",
+        "No detailed correction or reset procedure is specified for this practice in this lesson."
+      ]
+    },
+    {
+      "id": "master-class-18-p03",
+      "info": {"purpose": "Check the three-white-double/black-single pattern and its verification assignment.", "source_lesson_id": "master-class-18", "source_audio": "David Lucas Burge - Master Class 18 - The Perfect Pitch Ear Training SuperCourse [fzuFmulqaAQ].mp3", "source_windows": [{"start": 193.4, "end": 239.5, "description": "Three white harmonic doubles then one black single; three verification rounds of ten."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Three white harmonic doubles, then one black single",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify mixed-color harmonic patterns",
+      "source_instructions": [
+        "Play three sets of harmonic white doubles by reaching out for any two white tones per set.",
+        "Then play one single black tone.",
+        "Repeat the four-example pattern; pass three verification rounds of ten."
+      ],
+      "materials": {
+        "instrument": "keyboard",
+        "pattern": [
+          "white harmonic double",
+          "white harmonic double",
+          "white harmonic double",
+          "black single"
+        ]
+      },
+      "presentation": "Three white doubles then the specified black example.",
+      "response": "Identify all pitches in each example.",
+      "correction": null,
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 3,
+          "patterns_per_round": 10
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 28,
+          "start": 193.4,
+          "end": 201.82,
+          "quote": " with our black and white drill. We're going to first have harmonic doubles, three sets of them,"
+        },
+        {
+          "segment_id": 29,
+          "start": 202.0,
+          "end": 222.14,
+          "quote": " with our white tones. That's reaching out any two white tones. C, E, A, G, D, A-flat."
+        },
+        {
+          "segment_id": 30,
+          "start": 223.07,
+          "end": 230.86,
+          "quote": " So that's three sets of white doubles and then one single black tone. That's the formula."
+        },
+        {
+          "segment_id": 31,
+          "start": 230.86,
+          "end": 239.5,
+          "quote": " Three verification rounds of 10. Then for our last drill on this session, we'll have our harmonic"
+        }
+      ],
+      "prerequisites": [
+        "Established black-and-white drill counting convention."
+      ],
+      "implementation_decisions": [
+        "Ten is counted in complete patterns, following the continued black-and-white drill convention."
+      ],
+      "uncertainties": [
+        "Error/correct-pattern reset policy is not restated."
+      ]
+    },
+    {
+      "id": "master-class-18-p04",
+      "info": {"purpose": "Check the all-double mixed-color pattern and its completion instruction.", "source_lesson_id": "master-class-18", "source_audio": "David Lucas Burge - Master Class 18 - The Perfect Pitch Ear Training SuperCourse [fzuFmulqaAQ].mp3", "source_windows": [{"start": 230.86, "end": 268.39, "description": "Three white harmonic doubles followed by a black harmonic double; three verification rounds of ten."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Three white harmonic doubles, then one black harmonic double",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify mixed-color harmonic patterns",
+      "source_instructions": [
+        "Play three sets of harmonic white doubles by reaching out for any two white tones per set.",
+        "Then play one set of harmonic black doubles.",
+        "Repeat the four-example pattern; pass three verification rounds of ten."
+      ],
+      "materials": {
+        "instrument": "keyboard",
+        "pattern": [
+          "white harmonic double",
+          "white harmonic double",
+          "white harmonic double",
+          "black harmonic double"
+        ]
+      },
+      "presentation": "Three white doubles then the specified black example.",
+      "response": "Identify all pitches in each example.",
+      "correction": null,
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 3,
+          "patterns_per_round": 10
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 31,
+          "start": 230.86,
+          "end": 239.5,
+          "quote": " Three verification rounds of 10. Then for our last drill on this session, we'll have our harmonic"
+        },
+        {
+          "segment_id": 32,
+          "start": 239.5,
+          "end": 247.9,
+          "quote": " doubles times three the same way and harmonic doubles with the black tones. So that's three"
+        },
+        {
+          "segment_id": 33,
+          "start": 247.9,
+          "end": 262.37,
+          "quote": " examples of double white tones and then one example of double black tones. Three verification rounds"
+        },
+        {
+          "segment_id": 34,
+          "start": 262.37,
+          "end": 268.39,
+          "quote": " of 10. You're becoming pros at this. I don't even have to explain much. So"
+        }
+      ],
+      "prerequisites": [
+        "Established black-and-white drill counting convention."
+      ],
+      "implementation_decisions": [
+        "Ten is counted in complete patterns, following the continued black-and-white drill convention."
+      ],
+      "uncertainties": [
+        "Error/correct-pattern reset policy is not restated."
+      ]
+    },
+    {
+      "id": "master-class-18-p05",
+      "info": {"purpose": "Learn the three-reference guitar cycle and its extra targets before each change.", "source_lesson_id": "master-class-18", "source_audio": "David Lucas Burge - Master Class 18 - The Perfect Pitch Ear Training SuperCourse [fzuFmulqaAQ].mp3", "source_windows": [{"start": 274.26, "end": 311.56, "description": "A/D/G reference-string formula with an extra target before each change; repeat from A."}, {"start": 314.6, "end": 320.62, "description": "The home base now shifts among three locations."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Alternating A/D/G reference-string cycle",
+      "relationship": "modified",
+      "audience": [
+        "solo guitarists"
+      ],
+      "skill": "Identify pitches while three home bases shift",
+      "source_instructions": [
+        "Use (A string, any tone) three times, then one extra any tone.",
+        "Use (D string, any tone) three times, then one extra any tone.",
+        "Use (G string, any tone) three times, then one extra any tone; repeat from A."
+      ],
+      "materials": {
+        "instrument": "guitar",
+        "reference_strings": [
+          "A",
+          "D",
+          "G"
+        ],
+        "targets": "any tones"
+      },
+      "presentation": "A,t,A,t,A,t,t,D,t,D,t,D,t,t,G,t,G,t,G,t,t; repeat.",
+      "response": "Identify target tones.",
+      "correction": null,
+      "completion": {
+        "kind": "unspecified",
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 35,
+          "start": 268.39,
+          "end": 272.45,
+          "quote": " Logitaris, here's your formula. You're gonna want to write this down again."
+        },
+        {
+          "segment_id": 36,
+          "start": 274.26,
+          "end": 286.88,
+          "quote": " A string, any tone. A string, any tone. A string, any tone. Any tone, D string. Any tone, D"
+        },
+        {
+          "segment_id": 37,
+          "start": 286.88,
+          "end": 299.98,
+          "quote": " D string, any tone, D string, any tone, any tone, G string, any tone, G string, any tone,"
+        },
+        {
+          "segment_id": 38,
+          "start": 300.22,
+          "end": 305.04,
+          "quote": " G string, any tone, any tone."
+        },
+        {
+          "segment_id": 39,
+          "start": 305.6,
+          "end": 309.32,
+          "quote": " Then it repeats all over again starting with the A string."
+        },
+        {
+          "segment_id": 40,
+          "start": 309.58,
+          "end": 311.56,
+          "quote": " You'll see how it goes like a round."
+        },
+        {
+          "segment_id": 42,
+          "start": 314.6,
+          "end": 320.62,
+          "quote": " your home bases are going to be shifting to three different locations now. See how"
+        }
+      ],
+      "prerequisites": [
+        "Earlier alternating-string drills."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "No verification count or stopping criterion is supplied.",
+        "No detailed correction or reset procedure is specified for this practice in this lesson."
+      ]
+    },
+    {
+      "id": "master-class-18-p06",
+      "info": {"purpose": "Check E-flat addition, enharmonic spelling, and the ambiguously headed continuation forms.", "source_lesson_id": "master-class-18", "source_audio": "David Lucas Burge - Master Class 18 - The Perfect Pitch Ear Training SuperCourse [fzuFmulqaAQ].mp3", "source_windows": [{"start": 320.62, "end": 350.58, "description": "Meditation adds keyboard E flat or guitar D sharp; explanation of the spelling distinction."}, {"start": 351.16, "end": 370.88, "description": "Enharmonic equivalence and the named melodic/harmonic forms with inherited verification rounds."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Meditation/form continuation: add E flat (keyboard)",
+      "relationship": "modified",
+      "audience": [
+        "keyboard/standard-tone meditation learners"
+      ],
+      "skill": "Expand the studied pitch collection",
+      "source_instructions": [
+        "Add D sharp for guitar or E flat for keyboard. These are the same sounding pitch with different spelling.",
+        "The passage assigns melodic singles, doubles and triples and harmonic doubles and triples, with verification rounds “the same as before.”"
+      ],
+      "materials": {
+        "instrument": "own instrument/keyboard",
+        "pitch_pool": "C major plus A flat, F sharp and E flat",
+        "named_forms": [
+          "melodic single",
+          "melodic double",
+          "melodic triple",
+          "harmonic double",
+          "harmonic triple"
+        ]
+      },
+      "presentation": "Established meditation/form practice; no new mechanics supplied.",
+      "response": "Continue the named forms using the added pitch.",
+      "correction": null,
+      "completion": {
+        "kind": "inherited_unspecified",
+        "details": {
+          "rounds_per_form": null,
+          "items_per_round": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 43,
+          "start": 320.62,
+          "end": 327.38,
+          "quote": " you do with this one. For our ear training meditation we will add the tone"
+        },
+        {
+          "segment_id": 44,
+          "start": 327.38,
+          "end": 334.8,
+          "quote": " E-flat for our keyboardists and for our guitarists we'll add D-sharp. It's the"
+        },
+        {
+          "segment_id": 45,
+          "start": 334.8,
+          "end": 341.18,
+          "quote": " very same tone. E-flat and D-sharp. We're just spelling them differently. We have"
+        },
+        {
+          "segment_id": 46,
+          "start": 341.18,
+          "end": 346.7,
+          "quote": " to spell them a little differently because of relative pitch considerations with our diminished"
+        },
+        {
+          "segment_id": 47,
+          "start": 346.7,
+          "end": 350.58,
+          "quote": " seventh chords. That's a spelling concern. I'm not going to go into that on this course."
+        },
+        {
+          "segment_id": 48,
+          "start": 351.16,
+          "end": 358.92,
+          "quote": " These are enharmonic tones. They're spelled differently, but they sound exactly the same,"
+        },
+        {
+          "segment_id": 49,
+          "start": 359.04,
+          "end": 365.14,
+          "quote": " but the spelling is important. We're going to do melodic singles, doubles and triples,"
+        },
+        {
+          "segment_id": 50,
+          "start": 365.14,
+          "end": 370.36,
+          "quote": " triples, and harmonic doubles and triples, and your verification rounds are the same"
+        },
+        {
+          "segment_id": 51,
+          "start": 370.36,
+          "end": 370.88,
+          "quote": " as before."
+        }
+      ],
+      "prerequisites": [
+        "Class 17 meditation collection and established forms."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "The paragraph is headed meditation but shifts to identification-style forms/verification language; it may cover partner continuation too. Do not invent a partner requirement or a new solo harmonic-meditation protocol.",
+        "“Same as before” does not uniquely identify which earlier verification rule applies."
+      ]
+    },
+    {
+      "id": "master-class-18-p07",
+      "info": {"purpose": "Check the guitar D-sharp addition and retain the meditation/team realization uncertainty.", "source_lesson_id": "master-class-18", "source_audio": "David Lucas Burge - Master Class 18 - The Perfect Pitch Ear Training SuperCourse [fzuFmulqaAQ].mp3", "source_windows": [{"start": 320.62, "end": 350.58, "description": "Add D sharp for guitar, enharmonically the same tone as keyboard E flat."}, {"start": 351.16, "end": 370.88, "description": "Enharmonic equivalence and named forms; local meditation/team realization remains ambiguous."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Meditation/form continuation: add D sharp (guitar)",
+      "relationship": "modified",
+      "audience": [
+        "solo guitarists"
+      ],
+      "skill": "Expand the studied pitch collection",
+      "source_instructions": [
+        "Add D sharp for guitar or E flat for keyboard. These are the same sounding pitch with different spelling.",
+        "The passage assigns melodic singles, doubles and triples and harmonic doubles and triples, with verification rounds “the same as before.”"
+      ],
+      "materials": {
+        "instrument": "guitar",
+        "pitch_pool": "A major plus F natural, C natural and D sharp",
+        "named_forms": [
+          "melodic single",
+          "melodic double",
+          "melodic triple",
+          "harmonic double",
+          "harmonic triple"
+        ]
+      },
+      "presentation": "Established meditation/form practice; no new mechanics supplied.",
+      "response": "Continue the named forms using the added pitch.",
+      "correction": null,
+      "completion": {
+        "kind": "inherited_unspecified",
+        "details": {
+          "rounds_per_form": null,
+          "items_per_round": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 43,
+          "start": 320.62,
+          "end": 327.38,
+          "quote": " you do with this one. For our ear training meditation we will add the tone"
+        },
+        {
+          "segment_id": 44,
+          "start": 327.38,
+          "end": 334.8,
+          "quote": " E-flat for our keyboardists and for our guitarists we'll add D-sharp. It's the"
+        },
+        {
+          "segment_id": 45,
+          "start": 334.8,
+          "end": 341.18,
+          "quote": " very same tone. E-flat and D-sharp. We're just spelling them differently. We have"
+        },
+        {
+          "segment_id": 46,
+          "start": 341.18,
+          "end": 346.7,
+          "quote": " to spell them a little differently because of relative pitch considerations with our diminished"
+        },
+        {
+          "segment_id": 47,
+          "start": 346.7,
+          "end": 350.58,
+          "quote": " seventh chords. That's a spelling concern. I'm not going to go into that on this course."
+        },
+        {
+          "segment_id": 48,
+          "start": 351.16,
+          "end": 358.92,
+          "quote": " These are enharmonic tones. They're spelled differently, but they sound exactly the same,"
+        },
+        {
+          "segment_id": 49,
+          "start": 359.04,
+          "end": 365.14,
+          "quote": " but the spelling is important. We're going to do melodic singles, doubles and triples,"
+        },
+        {
+          "segment_id": 50,
+          "start": 365.14,
+          "end": 370.36,
+          "quote": " triples, and harmonic doubles and triples, and your verification rounds are the same"
+        },
+        {
+          "segment_id": 51,
+          "start": 370.36,
+          "end": 370.88,
+          "quote": " as before."
+        }
+      ],
+      "prerequisites": [
+        "Class 17 meditation collection and established forms."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "The paragraph is headed meditation but shifts to identification-style forms/verification language; it may cover partner continuation too. Do not invent a partner requirement or a new solo harmonic-meditation protocol.",
+        "“Same as before” does not uniquely identify which earlier verification rule applies."
+      ]
+    },
+    {
+      "id": "master-class-18-p08",
+      "info": {"purpose": "Find the advice for polishing the learner's own recurring two-tone confusions.", "source_lesson_id": "master-class-18", "source_audio": "David Lucas Burge - Master Class 18 - The Perfect Pitch Ear Training SuperCourse [fzuFmulqaAQ].mp3", "source_windows": [{"start": 575.82, "end": 608.96, "description": "Personal confusion examples and extra careful listening to the two problem tones."}, {"start": 609.52, "end": 632.32, "description": "Work the confused pair more and polish the area your own ear needs; no fixed recipe."}], "review_status": "text_supported_audio_unverified"},
+      "name": "Polish recurring two-tone confusions",
+      "relationship": "introduced",
+      "audience": [
+        "all learners"
+      ],
+      "skill": "Differentiate personally confusable pitch colors",
+      "source_instructions": [
+        "If the same two tones keep being confused, spend a little more work and careful listening on those two tones.",
+        "Find the weak area and polish it according to what your own ear needs; E flat/A flat and C sharp/F sharp are examples, not mandatory restricted pairs."
+      ],
+      "materials": {
+        "pitch_pool": "the learner’s own recurring confused pair"
+      },
+      "presentation": "Extra attentive listening to the two problem tones; no fixed alternation or randomization method is prescribed.",
+      "response": "Learn to distinguish the pair and improve the weak area.",
+      "correction": null,
+      "completion": {
+        "kind": "self_directed",
+        "details": null
+      },
+      "evidence": [
+        {
+          "segment_id": 82,
+          "start": 575.82,
+          "end": 583.36,
+          "quote": " didn't think I could possibly make a mistake so I went home and I worked on these two I listened"
+        },
+        {
+          "segment_id": 83,
+          "start": 583.36,
+          "end": 588.56,
+          "quote": " to them a little bit more carefully so that I could hear the difference between the E flat and"
+        },
+        {
+          "segment_id": 84,
+          "start": 588.56,
+          "end": 594.56,
+          "quote": " the A flat. So if you're having an experience like this where sometimes you confuse two of the notes"
+        },
+        {
+          "segment_id": 85,
+          "start": 594.56,
+          "end": 601.72,
+          "quote": " like the C sharp and the F sharp because they have a little bit of a similar sound in some ways."
+        },
+        {
+          "segment_id": 86,
+          "start": 602.02,
+          "end": 608.96,
+          "quote": " It's a very subjective thing. So if you ever have this experience where you're confusing two"
+        },
+        {
+          "segment_id": 87,
+          "start": 609.52,
+          "end": 614.08,
+          "quote": " tones, then work with those two tones a little bit more. You'll get to know the difference."
+        },
+        {
+          "segment_id": 88,
+          "start": 614.66,
+          "end": 620.7,
+          "quote": " See, at this point you'll have to see what your own ear needs. We don't have a recipe."
+        },
+        {
+          "segment_id": 89,
+          "start": 620.94,
+          "end": 626.94,
+          "quote": " You have to be your own ear trainer. And wherever you're finding a little weakness, a little"
+        },
+        {
+          "segment_id": 90,
+          "start": 626.94,
+          "end": 632.32,
+          "quote": " polishing needs to be done, then take that area up and polish that area."
+        }
+      ],
+      "prerequisites": [],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "No required repetitions, pass threshold, order, interval, or duration is given.",
+        "The school-story drill is anecdotal context, not a newly assigned class-group test."
+      ]
+    }
+  ],
+  "carry_forward": [
+    {
+      "instruction": "Use neighboring semitone comparisons when doubtful, and personally polish recurring confusions instead of following a fixed recipe.",
+      "evidence": [
+        {
+          "segment_id": 16,
+          "start": 119.07,
+          "end": 124.21,
+          "quote": " a very good procedure if you ever have a doubt it's a choice between two notes then don't be"
+        },
+        {
+          "segment_id": 17,
+          "start": 124.21,
+          "end": 131.77,
+          "quote": " afraid say up or down and if you still don't know say up again you can go up up up as much as you"
+        },
+        {
+          "segment_id": 18,
+          "start": 131.77,
+          "end": 137.01,
+          "quote": " want or down down down as much as you want in order to listen to the surrounding notes to make"
+        },
+        {
+          "segment_id": 87,
+          "start": 609.52,
+          "end": 614.08,
+          "quote": " tones, then work with those two tones a little bit more. You'll get to know the difference."
+        },
+        {
+          "segment_id": 88,
+          "start": 614.66,
+          "end": 620.7,
+          "quote": " See, at this point you'll have to see what your own ear needs. We don't have a recipe."
+        },
+        {
+          "segment_id": 89,
+          "start": 620.94,
+          "end": 626.94,
+          "quote": " You have to be your own ear trainer. And wherever you're finding a little weakness, a little"
+        },
+        {
+          "segment_id": 90,
+          "start": 626.94,
+          "end": 632.32,
+          "quote": " polishing needs to be done, then take that area up and polish that area."
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "The additions E flat (keyboard) and D sharp (guitar) are enharmonically the same sounding tone; the guitar addition is not a further minor-third transposition.",
+    "The meditation paragraph names melodic singles/doubles/triples and harmonic doubles/triples with inherited verification rounds. This resembles team-form language, but no new team heading appears; audience and realization remain ambiguous.",
+    "The example in segment 29 is sparsely transcribed; use the explicit three-white-doubles/one-black rule, not a reconstructed audio performance."
+  ],
+  "trainer_mapping": []
+}

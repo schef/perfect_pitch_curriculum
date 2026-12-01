@@ -1,0 +1,2388 @@
+{
+  "schema_version": 1,
+  "lesson_id": "master-class-13",
+  "source_audio": "David Lucas Burge - Master Class 13 - The Perfect Pitch Ear Training SuperCourse Unlisted [rNSNEJNpw6U].mp3",
+  "source_sha256": "5bb82d7cfeeaa9c654c3c70df406d45978bc4c5cbdc092815ca4ea7be6bfccb1",
+  "review_status": "text_supported_audio_unverified",
+  "lesson_role": "Phase 2 entry and expanded inner-ear meditation: gentle listening/imagination, recall, anchored comparisons, chord adaptations and random recall. Flexible techniques, not a numbered verification prescription.",
+  "practices": [
+    {
+      "id": "master-class-13-p01",
+      "name": "Instructor C/D listen–imagine demonstration",
+      "relationship": "demonstration_only",
+      "audience": [
+        "all participants"
+      ],
+      "skill": "Understand gentle inner listening",
+      "source_instructions": [
+        "Listen to the played tone, optionally close the eyes, then hear it silently in the mind.",
+        "Instructor identifies the first tone as middle C and then demonstrates D."
+      ],
+      "materials": {
+        "demonstrated_tones": [
+          "middle C",
+          "D"
+        ]
+      },
+      "presentation": "Instructor plays then leaves space for inner listening.",
+      "response": "Imagine and feel the tone without forcing clarity.",
+      "correction": null,
+      "completion": {
+        "kind": null,
+        "details": "Guided demonstration, not a passed identification task."
+      },
+      "evidence": [
+        {
+          "segment_id": 64,
+          "start": 371.5,
+          "end": 372.7,
+          "quote": "Here's what I'd like you to do."
+        },
+        {
+          "segment_id": 65,
+          "start": 373.08,
+          "end": 378.56,
+          "quote": "I'm going to play this tone and just listen to it."
+        },
+        {
+          "segment_id": 66,
+          "start": 382.92,
+          "end": 384.94,
+          "quote": "Now close your eyes and listen to it."
+        },
+        {
+          "segment_id": 67,
+          "start": 392.2,
+          "end": 393.38,
+          "quote": "I'm going to play it."
+        },
+        {
+          "segment_id": 68,
+          "start": 393.38,
+          "end": 398.7,
+          "quote": "listen to it and then I'm not going to play it and just think it inside just"
+        },
+        {
+          "segment_id": 69,
+          "start": 398.7,
+          "end": 412.58,
+          "quote": "hear it inside your mind now just listen to it inside your mind now listen to it"
+        },
+        {
+          "segment_id": 70,
+          "start": 412.58,
+          "end": 430.14,
+          "quote": "again now listen to it inside your mind imagine it feel that tone feel it now"
+        },
+        {
+          "segment_id": 71,
+          "start": 434.82,
+          "end": 441.12,
+          "quote": "we're starting to listen to the finer values of this tone this is a C it's"
+        },
+        {
+          "segment_id": 72,
+          "start": 441.12,
+          "end": 449.82,
+          "quote": "middle C. Usually music goes by so fast that we just simply do not dwell on any one tone"
+        },
+        {
+          "segment_id": 77,
+          "start": 480.73,
+          "end": 490.53,
+          "quote": "to it and then think it inside our own mind, hear it inside of our mind, and just become"
+        },
+        {
+          "segment_id": 78,
+          "start": 490.53,
+          "end": 497.23,
+          "quote": "intimate with that tone, gently. We don't try to think it real clearly. We just let"
+        },
+        {
+          "segment_id": 79,
+          "start": 497.23,
+          "end": 503.29,
+          "quote": "it be gently in our imagination. And we feel that tone. And that is a C. And we know it's"
+        },
+        {
+          "segment_id": 80,
+          "start": 503.29,
+          "end": 512.63,
+          "quote": "a C. This is perfect pitch color hearing technique, an advanced technique for this, because we're"
+        },
+        {
+          "segment_id": 81,
+          "start": 512.63,
+          "end": 519.25,
+          "quote": "allowing ourselves to directly go into that tone and feel it. See, when we go to the D"
+        },
+        {
+          "segment_id": 82,
+          "start": 519.25,
+          "end": 530.78,
+          "quote": "and do the same thing, listen to that tone, and then think that tone inside, and then"
+        },
+        {
+          "segment_id": 83,
+          "start": 530.78,
+          "end": 539.93,
+          "quote": "Then play it again, think it inside, feel that tone."
+        },
+        {
+          "segment_id": 84,
+          "start": 542.63,
+          "end": 548.77,
+          "quote": "Then we start to notice as we keep doing this that the tones have a different feeling."
+        }
+      ],
+      "prerequisites": [],
+      "implementation_decisions": [
+        "Separate the instructor’s demonstrated middle-C register from the learner’s own-instrument assignment."
+      ],
+      "uncertainties": [],
+      "info": {
+        "purpose": "Understand gentle inner listening. Listen to the played tone, optionally close the eyes, then hear it silently in the mind.",
+        "source_lesson_id": "master-class-13",
+        "source_audio": "David Lucas Burge - Master Class 13 - The Perfect Pitch Ear Training SuperCourse Unlisted [rNSNEJNpw6U].mp3",
+        "source_windows": [
+          {
+            "start": 371.5,
+            "end": 378.56,
+            "description": "Instructor C/D listen–imagine demonstration — instructions and/or worked examples (source segments 64–65)."
+          },
+          {
+            "start": 382.92,
+            "end": 384.94,
+            "description": "Instructor C/D listen–imagine demonstration — instructions and/or worked examples (source segments 66)."
+          },
+          {
+            "start": 392.2,
+            "end": 430.14,
+            "description": "Instructor C/D listen–imagine demonstration — instructions and/or worked examples (source segments 67–70)."
+          },
+          {
+            "start": 434.82,
+            "end": 449.82,
+            "description": "Instructor C/D listen–imagine demonstration — instructions and/or worked examples (source segments 71–72)."
+          },
+          {
+            "start": 480.73,
+            "end": 548.77,
+            "description": "Instructor C/D listen–imagine demonstration — instructions and/or worked examples (source segments 77–84)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-13-p02",
+      "name": "Single-tone listening and imagination",
+      "relationship": "modified",
+      "audience": [
+        "all instrumentalists; vocalists at keyboard"
+      ],
+      "skill": "Absorb the sound of a known pitch internally",
+      "source_instructions": [
+        "Play a known C on your own instrument; it need not be concert C.",
+        "Listen gently, replay, then imagine and feel it without sounding; play it again.",
+        "Repeat with D; return mentally to C before playing C to check.",
+        "Let the note come naturally rather than force a clear image."
+      ],
+      "materials": {
+        "instrument": "own main instrument; keyboard for vocalists",
+        "initial_tones": [
+          "C",
+          "D"
+        ],
+        "register": null
+      },
+      "presentation": "Known sounded tone alternates with silence and inner hearing.",
+      "response": "Imagine the tone and attend to its quality; no required sung response in the basic listening stage.",
+      "correction": "If recall fails, relax; find the tone with relative pitch, or play it to remind yourself and continue imagining. Initially finish by playing after imagining to check.",
+      "completion": {
+        "kind": null,
+        "details": "Flexible meditation; no repetitions, pass score, or required duration."
+      },
+      "evidence": [
+        {
+          "segment_id": 7,
+          "start": 97.24,
+          "end": 104.62,
+          "quote": "While listening to this session have your own keyboard guitar or other main instrument at your side so that you can actively participate"
+        },
+        {
+          "segment_id": 8,
+          "start": 104.62,
+          "end": 105.64,
+          "quote": "in the instructions"
+        },
+        {
+          "segment_id": 9,
+          "start": 106.6,
+          "end": 108.1,
+          "quote": "Vocalists may sit at the keyboard"
+        },
+        {
+          "segment_id": 90,
+          "start": 580.97,
+          "end": 582.59,
+          "quote": "So this is what I'd like you to do."
+        },
+        {
+          "segment_id": 91,
+          "start": 582.69,
+          "end": 588.03,
+          "quote": "Take your own instrument right now, whether it's piano or synthesizer or guitar or whatever"
+        },
+        {
+          "segment_id": 92,
+          "start": 588.03,
+          "end": 595.13,
+          "quote": "it is, and play a C. It doesn't have to be a concert C. It can be a C on your own instrument."
+        },
+        {
+          "segment_id": 93,
+          "start": 596.21,
+          "end": 608.22,
+          "quote": "Play that C and listen to it. Play it again and listen very carefully and easily. Let"
+        },
+        {
+          "segment_id": 94,
+          "start": 608.22,
+          "end": 616.18,
+          "quote": "the note come to you. Don't you go to the note. Let it come to you and just listen to"
+        },
+        {
+          "segment_id": 95,
+          "start": 616.18,
+          "end": 634.45,
+          "quote": "that tone. Play it again. Now just imagine that tone. Just feel that tone. However it feels to"
+        },
+        {
+          "segment_id": 96,
+          "start": 634.45,
+          "end": 650.86,
+          "quote": "you. You know it's a C and just feel this is a C. Now play the tone again. All right, now we have"
+        },
+        {
+          "segment_id": 105,
+          "start": 700.74,
+          "end": 708.89,
+          "quote": "Now let's do the same thing with the D. Very gently, play the D on your instrument and"
+        },
+        {
+          "segment_id": 106,
+          "start": 708.89,
+          "end": 726.36,
+          "quote": "and just listen to it easily. Play it again. Now imagine what that D sounds like without"
+        },
+        {
+          "segment_id": 107,
+          "start": 726.36,
+          "end": 746.21,
+          "quote": "it sounding at all. Now play the D so you can hear it. Now imagine the D again without"
+        },
+        {
+          "segment_id": 108,
+          "start": 746.21,
+          "end": 758.75,
+          "quote": "the D sounding. Feel the feeling of a D. You say, I know that this is a D and just feel"
+        },
+        {
+          "segment_id": 109,
+          "start": 758.75,
+          "end": 764.75,
+          "quote": "it deep inside. Feel what that D feels like. We're not going out. We're allowing that D"
+        },
+        {
+          "segment_id": 110,
+          "start": 764.75,
+          "end": 780.09,
+          "quote": "to settle inside of us and feel it. Now play the D. Now, can you remember what a C felt"
+        },
+        {
+          "segment_id": 111,
+          "start": 780.09,
+          "end": 786.83,
+          "quote": "like? Sure, I know that you can go down a whole step. That's simple, but that's fine."
+        },
+        {
+          "segment_id": 112,
+          "start": 787.09,
+          "end": 798.64,
+          "quote": "Go down a whole step and feel a C without playing it and hear that C in your mind. Now"
+        },
+        {
+          "segment_id": 113,
+          "start": 798.64,
+          "end": 801.58,
+          "quote": "Now play the C. Were you right?"
+        },
+        {
+          "segment_id": 114,
+          "start": 802.98,
+          "end": 806.84,
+          "quote": "I'm sure that most of us can get that C just by relative pitch."
+        },
+        {
+          "segment_id": 115,
+          "start": 806.94,
+          "end": 807.5,
+          "quote": "That's fine."
+        },
+        {
+          "segment_id": 116,
+          "start": 807.7,
+          "end": 813.3,
+          "quote": "The important thing is that once we do get the pitch then we imagine it and feel it again."
+        },
+        {
+          "segment_id": 117,
+          "start": 814.2,
+          "end": 818.2,
+          "quote": "Let our mind just be easy with it and play the C to see if we were correct."
+        },
+        {
+          "segment_id": 136,
+          "start": 883.92,
+          "end": 886.76,
+          "quote": "Now let me tell you what will just ruin the whole thing."
+        },
+        {
+          "segment_id": 137,
+          "start": 887.16,
+          "end": 888.34,
+          "quote": "That is if you try."
+        },
+        {
+          "segment_id": 138,
+          "start": 889.06,
+          "end": 891.26,
+          "quote": "If you sit there and fight with these notes,"
+        },
+        {
+          "segment_id": 141,
+          "start": 899.9,
+          "end": 901.96,
+          "quote": "That would upset the entire process."
+        },
+        {
+          "segment_id": 142,
+          "start": 902.66,
+          "end": 907.96,
+          "quote": "That's why we're sitting here doing this very relaxed and very unhurried,"
+        },
+        {
+          "segment_id": 143,
+          "start": 909.66,
+          "end": 913.22,
+          "quote": "because any straining will not allow that note to settle down."
+        },
+        {
+          "segment_id": 144,
+          "start": 913.98,
+          "end": 916.34,
+          "quote": "And it will not allow us to hear that color clearly."
+        },
+        {
+          "segment_id": 147,
+          "start": 920.12,
+          "end": 922.9,
+          "quote": "The principle of easy listening."
+        },
+        {
+          "segment_id": 148,
+          "start": 923.06,
+          "end": 924.62,
+          "quote": "The principle of easiness."
+        },
+        {
+          "segment_id": 258,
+          "start": 1526.55,
+          "end": 1532.23,
+          "quote": "applies here. We have to get back to our principle of easiness. We don't try to remember the"
+        },
+        {
+          "segment_id": 259,
+          "start": 1532.23,
+          "end": 1537.45,
+          "quote": "C, we just let it come naturally, and then it'll be there. Now what happens if it doesn't"
+        },
+        {
+          "segment_id": 260,
+          "start": 1537.45,
+          "end": 1543.05,
+          "quote": "come there? Even though we relax and we still can't remember it, then we get down to the"
+        },
+        {
+          "segment_id": 261,
+          "start": 1543.05,
+          "end": 1548.99,
+          "quote": "C using relative pitch. We get there any way possible, and if we really just cannot remember"
+        },
+        {
+          "segment_id": 262,
+          "start": 1548.99,
+          "end": 1554.81,
+          "quote": "remember the C, under any conditions, then we just play the C. And then we continue."
+        },
+        {
+          "segment_id": 265,
+          "start": 1579.47,
+          "end": 1586.79,
+          "quote": "if while we're imagining that C, other notes start to come in and we can't really get"
+        },
+        {
+          "segment_id": 266,
+          "start": 1586.79,
+          "end": 1591.81,
+          "quote": "Get it, then just play that C again real gently to remind us of what that C sounded like,"
+        },
+        {
+          "segment_id": 267,
+          "start": 1593.29,
+          "end": 1596.71,
+          "quote": "and then continue imagining what that C sounds like."
+        },
+        {
+          "segment_id": 268,
+          "start": 1601.55,
+          "end": 1606.03,
+          "quote": "Now we play it again just to make sure that our imagination didn't go astray, and I'm"
+        },
+        {
+          "segment_id": 271,
+          "start": 1610.31,
+          "end": 1617.03,
+          "quote": "We always end up by hearing that C after we've just imagined it, just to make sure that we"
+        },
+        {
+          "segment_id": 272,
+          "start": 1617.03,
+          "end": 1617.49,
+          "quote": "were correct."
+        }
+      ],
+      "prerequisites": [
+        "Earlier ear-training meditation imagine–sing–check; this session deepens attention rather than merely scoring answers."
+      ],
+      "implementation_decisions": [
+        "No forced timed silence, fixed repeat count, or analytic color adjective.",
+        "Own-instrument C may be a transposing-instrument C, not concert C."
+      ],
+      "uncertainties": [
+        "Exact octaves and durations are not prescribed."
+      ],
+      "info": {
+        "purpose": "Absorb the sound of a known pitch internally. Play a known C on your own instrument; it need not be concert C.",
+        "source_lesson_id": "master-class-13",
+        "source_audio": "David Lucas Burge - Master Class 13 - The Perfect Pitch Ear Training SuperCourse Unlisted [rNSNEJNpw6U].mp3",
+        "source_windows": [
+          {
+            "start": 97.24,
+            "end": 108.1,
+            "description": "Single-tone listening and imagination — instructions and/or worked examples (source segments 7–9)."
+          },
+          {
+            "start": 580.97,
+            "end": 650.86,
+            "description": "Single-tone listening and imagination — instructions and/or worked examples (source segments 90–96)."
+          },
+          {
+            "start": 700.74,
+            "end": 818.2,
+            "description": "Single-tone listening and imagination — instructions and/or worked examples, correction or recall guidance (source segments 105–117)."
+          },
+          {
+            "start": 883.92,
+            "end": 891.26,
+            "description": "Single-tone listening and imagination — assignment context and practice guidance (source segments 136–138)."
+          },
+          {
+            "start": 899.9,
+            "end": 916.34,
+            "description": "Single-tone listening and imagination — assignment context and practice guidance (source segments 141–144)."
+          },
+          {
+            "start": 920.12,
+            "end": 924.62,
+            "description": "Single-tone listening and imagination — instructions and/or worked examples (source segments 147–148)."
+          },
+          {
+            "start": 1526.55,
+            "end": 1554.81,
+            "description": "Single-tone listening and imagination — instructions and/or worked examples, correction or recall guidance (source segments 258–262)."
+          },
+          {
+            "start": 1579.47,
+            "end": 1596.71,
+            "description": "Single-tone listening and imagination — instructions and/or worked examples, correction or recall guidance (source segments 265–267)."
+          },
+          {
+            "start": 1601.55,
+            "end": 1606.03,
+            "description": "Single-tone listening and imagination — instructions and/or worked examples (source segments 268)."
+          },
+          {
+            "start": 1610.31,
+            "end": 1617.49,
+            "description": "Single-tone listening and imagination — instructions and/or worked examples (source segments 271–272)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-13-p03",
+      "name": "Keyboard meditation progression: white, black, then mixed",
+      "relationship": "modified",
+      "audience": [
+        "pianists/keyboardists"
+      ],
+      "skill": "Recall and compare individual pitch qualities",
+      "source_instructions": [
+        "Begin on white notes; gently listen and imagine C, D, E and the other notes.",
+        "When white notes feel known fairly clearly, move mentally between notes, sing, and play to check.",
+        "After all white notes, do black notes similarly, then mix white and black."
+      ],
+      "materials": {
+        "initial_collection": "white keys",
+        "later_collection": "black keys, then mixed",
+        "register": null
+      },
+      "presentation": "Self-directed note changes; C→G and then B are examples, not a fixed route.",
+      "response": "Imagine/feel each pitch, sing it, then play to check.",
+      "correction": "Use relative pitch if needed to locate a note; then dwell on it and check. Slight sharpness/flatness is not a reason for frustration.",
+      "completion": {
+        "kind": "subjective_familiarity",
+        "details": "Move to inter-note recall when white notes feel fairly clear, then extend to black and mixed notes. No numeric accuracy threshold."
+      },
+      "evidence": [
+        {
+          "segment_id": 149,
+          "start": 925.8,
+          "end": 928.98,
+          "quote": "Now, what we'll do, if we're a pianist,"
+        },
+        {
+          "segment_id": 150,
+          "start": 929.06,
+          "end": 931.56,
+          "quote": "it would be a good idea to practice this drill"
+        },
+        {
+          "segment_id": 151,
+          "start": 932.72,
+          "end": 934.72,
+          "quote": "just on the white notes at first."
+        },
+        {
+          "segment_id": 152,
+          "start": 938.29,
+          "end": 940.21,
+          "quote": "We can listen to the C for a little while."
+        },
+        {
+          "segment_id": 153,
+          "start": 941.05,
+          "end": 942.61,
+          "quote": "And then get the D."
+        },
+        {
+          "segment_id": 154,
+          "start": 943.85,
+          "end": 944.91,
+          "quote": "Then get the E."
+        },
+        {
+          "segment_id": 155,
+          "start": 944.91,
+          "end": 950.27,
+          "quote": "E. Get these various flavors of these notes. They all have a different flavor, a different"
+        },
+        {
+          "segment_id": 156,
+          "start": 950.27,
+          "end": 958.01,
+          "quote": "feeling to them, just by gently hearing them. Later on, when we feel that we know all the"
+        },
+        {
+          "segment_id": 157,
+          "start": 958.01,
+          "end": 964.95,
+          "quote": "white notes pretty clearly, we can start going back and forth between them. Think of the"
+        },
+        {
+          "segment_id": 158,
+          "start": 964.95,
+          "end": 973.13,
+          "quote": "feeling of the C, and then think of the feeling of the G, and imagine that G inside your mind"
+        },
+        {
+          "segment_id": 159,
+          "start": 973.13,
+          "end": 985.94,
+          "quote": "and just feel it and then sing it and play to make sure you're correct and once again don't"
+        },
+        {
+          "segment_id": 160,
+          "start": 985.94,
+          "end": 992.66,
+          "quote": "be one of these people that says oh I was a little sharp or I was a little flat no don't even be"
+        },
+        {
+          "segment_id": 161,
+          "start": 992.66,
+          "end": 998.18,
+          "quote": "concerned about if you're sharp or flat that's not the issue with perfect pitch this is such"
+        },
+        {
+          "segment_id": 166,
+          "start": 1024.44,
+          "end": 1028.4,
+          "quote": "a little flat. But we don't care about that because we're not concerned if we're right"
+        },
+        {
+          "segment_id": 167,
+          "start": 1028.4,
+          "end": 1034.56,
+          "quote": "on the G or a little sharp. All we're concerned about is that we hit the range of the G and"
+        },
+        {
+          "segment_id": 168,
+          "start": 1034.56,
+          "end": 1035.18,
+          "quote": "and then we're satisfied."
+        },
+        {
+          "segment_id": 172,
+          "start": 1044.36,
+          "end": 1047.88,
+          "quote": "So we don't care about hitting that G exactly."
+        },
+        {
+          "segment_id": 173,
+          "start": 1047.98,
+          "end": 1049.62,
+          "quote": "We think of that feeling of the G,"
+        },
+        {
+          "segment_id": 174,
+          "start": 1049.78,
+          "end": 1051.08,
+          "quote": "and then sing it."
+        },
+        {
+          "segment_id": 176,
+          "start": 1053.5,
+          "end": 1055.6,
+          "quote": "And we play it to see if we were right."
+        },
+        {
+          "segment_id": 177,
+          "start": 1057.04,
+          "end": 1060.04,
+          "quote": "Then we might go to another note, the B,"
+        },
+        {
+          "segment_id": 180,
+          "start": 1064.84,
+          "end": 1067.36,
+          "quote": "Now, what if we can't think of the feeling of a B?"
+        },
+        {
+          "segment_id": 181,
+          "start": 1068.56,
+          "end": 1070.62,
+          "quote": "Then we go to it through relative pitch."
+        },
+        {
+          "segment_id": 182,
+          "start": 1071.38,
+          "end": 1075.6,
+          "quote": "You can use your minor sixth to get down to it,"
+        },
+        {
+          "segment_id": 183,
+          "start": 1075.64,
+          "end": 1077.72,
+          "quote": "or you can use a major third to get up to it."
+        },
+        {
+          "segment_id": 184,
+          "start": 1077.74,
+          "end": 1078.54,
+          "quote": "It doesn't make any difference."
+        },
+        {
+          "segment_id": 185,
+          "start": 1078.62,
+          "end": 1080.34,
+          "quote": "But somehow find that note."
+        },
+        {
+          "segment_id": 186,
+          "start": 1081.02,
+          "end": 1082.52,
+          "quote": "And once you get to it,"
+        },
+        {
+          "segment_id": 187,
+          "start": 1082.56,
+          "end": 1086.96,
+          "quote": "then maybe you'll feel that the B has a certain flavor to it."
+        },
+        {
+          "segment_id": 189,
+          "start": 1089.2,
+          "end": 1092.2,
+          "quote": "And you just feel it deep inside yourself."
+        },
+        {
+          "segment_id": 190,
+          "start": 1092.2,
+          "end": 1094.24,
+          "quote": "and then you play that note to see if you're right."
+        },
+        {
+          "segment_id": 192,
+          "start": 1097.92,
+          "end": 1100.82,
+          "quote": "Go back and forth between all these notes,"
+        },
+        {
+          "segment_id": 193,
+          "start": 1102.0,
+          "end": 1104.24,
+          "quote": "here to here to here,"
+        },
+        {
+          "segment_id": 194,
+          "start": 1105.52,
+          "end": 1108.72,
+          "quote": "and each time feeling and each time listening,"
+        },
+        {
+          "segment_id": 195,
+          "start": 1108.92,
+          "end": 1112.42,
+          "quote": "and this is the way the ear will start to feel these colors more clearly."
+        },
+        {
+          "segment_id": 196,
+          "start": 1112.72,
+          "end": 1116.38,
+          "quote": "Then, when you do all the white notes, you can go to the black notes"
+        },
+        {
+          "segment_id": 197,
+          "start": 1118.62,
+          "end": 1120.02,
+          "quote": "and do them the same way."
+        },
+        {
+          "segment_id": 198,
+          "start": 1120.02,
+          "end": 1132.84,
+          "quote": "then you can start going back and forth between white notes and black notes like that so you start"
+        },
+        {
+          "segment_id": 199,
+          "start": 1132.84,
+          "end": 1138.16,
+          "quote": "to culture the full range here now if you're a guitarist we don't work with white notes and"
+        }
+      ],
+      "prerequisites": [
+        "Single-tone listen–imagine technique in this lesson."
+      ],
+      "implementation_decisions": [
+        "Treat the given C/G/B motions as examples, not an exhaustive target order."
+      ],
+      "uncertainties": [
+        "In the range of G is qualitative, not an authorization to invent a cents tolerance or octave acceptance rule."
+      ],
+      "info": {
+        "purpose": "Recall and compare individual pitch qualities. Begin on white notes; gently listen and imagine C, D, E and the other notes.",
+        "source_lesson_id": "master-class-13",
+        "source_audio": "David Lucas Burge - Master Class 13 - The Perfect Pitch Ear Training SuperCourse Unlisted [rNSNEJNpw6U].mp3",
+        "source_windows": [
+          {
+            "start": 925.8,
+            "end": 998.18,
+            "description": "Keyboard meditation progression: white, black, then mixed — instructions and/or worked examples (source segments 149–161)."
+          },
+          {
+            "start": 1024.44,
+            "end": 1035.18,
+            "description": "Keyboard meditation progression: white, black, then mixed — assignment context and practice guidance (source segments 166–168)."
+          },
+          {
+            "start": 1044.36,
+            "end": 1051.08,
+            "description": "Keyboard meditation progression: white, black, then mixed — instructions and/or worked examples (source segments 172–174)."
+          },
+          {
+            "start": 1053.5,
+            "end": 1060.04,
+            "description": "Keyboard meditation progression: white, black, then mixed — instructions and/or worked examples (source segments 176–177)."
+          },
+          {
+            "start": 1064.84,
+            "end": 1086.96,
+            "description": "Keyboard meditation progression: white, black, then mixed — correction or recall guidance (source segments 180–187)."
+          },
+          {
+            "start": 1089.2,
+            "end": 1094.24,
+            "description": "Keyboard meditation progression: white, black, then mixed — instructions and/or worked examples (source segments 189–190)."
+          },
+          {
+            "start": 1097.92,
+            "end": 1138.16,
+            "description": "Keyboard meditation progression: white, black, then mixed — instructions and/or worked examples (source segments 192–199)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-13-p04",
+      "name": "Guitar meditation on one string",
+      "relationship": "modified",
+      "audience": [
+        "guitarists"
+      ],
+      "skill": "Imagine and sing chromatic pitches on a single string",
+      "source_instructions": [
+        "Use chromatic tones on a single string rather than white/black categories.",
+        "D string is an example; work up only part of the fretboard if desired.",
+        "Feel, sing and imagine the tones using the same gentle technique."
+      ],
+      "materials": {
+        "string": "one string; D suggested as example",
+        "tones": "chromatic tones along a selected portion of that string",
+        "fret_limits": null
+      },
+      "presentation": "Sounded and internally imagined chromatic pitches.",
+      "response": "Imagine/feel and sing each tone; check on the instrument as in the shared technique.",
+      "correction": "Use shared relaxed recall recovery: relative pitch, or replay to remind yourself.",
+      "completion": {
+        "kind": null,
+        "details": "No number of frets, repetitions or verification rounds."
+      },
+      "evidence": [
+        {
+          "segment_id": 199,
+          "start": 1132.84,
+          "end": 1138.16,
+          "quote": "to culture the full range here now if you're a guitarist we don't work with white notes and"
+        },
+        {
+          "segment_id": 200,
+          "start": 1138.16,
+          "end": 1143.4,
+          "quote": "black notes we just work with chromatic tones on a single string for instance you may take your"
+        },
+        {
+          "segment_id": 201,
+          "start": 1143.4,
+          "end": 1152.4,
+          "quote": "d string and then work on all the chromatic tones on that d string going up you don't have to go"
+        },
+        {
+          "segment_id": 202,
+          "start": 1152.4,
+          "end": 1157.08,
+          "quote": "the whole way up the fretboard, but just maybe part of the way up and use them for a while."
+        },
+        {
+          "segment_id": 203,
+          "start": 1157.4,
+          "end": 1164.98,
+          "quote": "Feeling and singing them and imagining them. This is the technique here. See how simple"
+        },
+        {
+          "segment_id": 204,
+          "start": 1164.98,
+          "end": 1175.3,
+          "quote": "this is? The best time to practice this mental kind of thinking of these notes is in the"
+        },
+        {
+          "segment_id": 205,
+          "start": 1175.3,
+          "end": 1184.0,
+          "quote": "the morning when your mind is clear. A clear mind is very essential to developing our senses."
+        },
+        {
+          "segment_id": 206,
+          "start": 1184.3,
+          "end": 1191.76,
+          "quote": "If the mind is not clear, we're fighting in order to hear. But if we practice with an"
+        },
+        {
+          "segment_id": 207,
+          "start": 1191.76,
+          "end": 1197.76,
+          "quote": "easy attitude and the mind is fresh, like when we first get up, then you'll gain the"
+        }
+      ],
+      "prerequisites": [
+        "Single-tone meditation technique in this lesson."
+      ],
+      "implementation_decisions": [
+        "Do not convert the D-string example into a mandatory string or fret interval."
+      ],
+      "uncertainties": [],
+      "info": {
+        "purpose": "Imagine and sing chromatic pitches on a single string. Use chromatic tones on a single string rather than white/black categories.",
+        "source_lesson_id": "master-class-13",
+        "source_audio": "David Lucas Burge - Master Class 13 - The Perfect Pitch Ear Training SuperCourse Unlisted [rNSNEJNpw6U].mp3",
+        "source_windows": [
+          {
+            "start": 1132.84,
+            "end": 1197.76,
+            "description": "Guitar meditation on one string — instructions and/or worked examples (source segments 199–207)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-13-p05",
+      "name": "Bottom-note meditation drill",
+      "relationship": "introduced",
+      "audience": [
+        "all instrumentalists; adapt to own instrument"
+      ],
+      "skill": "Stabilize a reference tone by alternating it with other chromatic tones",
+      "source_instructions": [
+        "Study C, then C#, then C again, then D, then C, Eb, C, E, and continue upwards.",
+        "For each studied tone listen, imagine/feel, and check by replaying; sing the imagined next tone when changing to it.",
+        "Return to the lower C every other study; include the upper C as a separate note with the same color/different tint; finish on lower C.",
+        "Later use another bottom reference such as C# on different days."
+      ],
+      "materials": {
+        "demonstrated_anchor": "lower C",
+        "demonstrated_upper_bound": "C an octave above anchor",
+        "ordered_pattern": "C, C#, C, D, C, Eb, C, E, ... C, upper C, lower C",
+        "octave_number": null
+      },
+      "presentation": "Anchored comparisons, each with sounded and silent-imagined listening.",
+      "response": "Imagine and feel each tone, sing transitions, and play to check.",
+      "correction": "If another note intrudes, relax; use relative pitch, or replay the desired tone, then resume. Do not force analytical descriptions of the color difference.",
+      "completion": {
+        "kind": "complete_set",
+        "details": "One described set includes comparisons up through upper C and ends on lower C. No required set count or pass score."
+      },
+      "evidence": [
+        {
+          "segment_id": 213,
+          "start": 1228.82,
+          "end": 1232.6,
+          "quote": "And let's play a C again and listen to it."
+        },
+        {
+          "segment_id": 215,
+          "start": 1234.02,
+          "end": 1234.88,
+          "quote": "Play C."
+        },
+        {
+          "segment_id": 216,
+          "start": 1239.25,
+          "end": 1241.35,
+          "quote": "Play it again, listening gently."
+        },
+        {
+          "segment_id": 217,
+          "start": 1241.83,
+          "end": 1243.73,
+          "quote": "Let the tone come to you."
+        },
+        {
+          "segment_id": 218,
+          "start": 1248.71,
+          "end": 1251.75,
+          "quote": "Close the eyes and continue listening to it."
+        },
+        {
+          "segment_id": 219,
+          "start": 1251.81,
+          "end": 1252.65,
+          "quote": "Play it again."
+        },
+        {
+          "segment_id": 220,
+          "start": 1257.24,
+          "end": 1260.72,
+          "quote": "All right, now just imagine that tone."
+        },
+        {
+          "segment_id": 221,
+          "start": 1263.36,
+          "end": 1264.62,
+          "quote": "Feel that tone."
+        },
+        {
+          "segment_id": 222,
+          "start": 1270.94,
+          "end": 1271.86,
+          "quote": "Play the tone again."
+        },
+        {
+          "segment_id": 224,
+          "start": 1278.72,
+          "end": 1282.56,
+          "quote": "Now, imagine a C-sharp, even though you haven't played it yet."
+        },
+        {
+          "segment_id": 225,
+          "start": 1282.74,
+          "end": 1287.8,
+          "quote": "Go up one half step and just imagine what that C-sharp would sound like."
+        },
+        {
+          "segment_id": 227,
+          "start": 1294.82,
+          "end": 1296.94,
+          "quote": "Now, sing the C-sharp."
+        },
+        {
+          "segment_id": 228,
+          "start": 1303.21,
+          "end": 1306.99,
+          "quote": "Okay, now play the C-sharp and see how accurate you were."
+        },
+        {
+          "segment_id": 229,
+          "start": 1309.24,
+          "end": 1311.12,
+          "quote": "Don't worry if you were a little bit off."
+        },
+        {
+          "segment_id": 230,
+          "start": 1311.22,
+          "end": 1315.36,
+          "quote": "As I said, as long as it was in that range of a C-sharp, then you did it fine."
+        },
+        {
+          "segment_id": 231,
+          "start": 1316.74,
+          "end": 1318.22,
+          "quote": "Now, let's work with the C-sharp."
+        },
+        {
+          "segment_id": 232,
+          "start": 1318.22,
+          "end": 1348.47,
+          "quote": "Play the C sharp. Play it again, listening gently. Now imagine that C sharp. Feel that C sharp. You know it's a C sharp. So just imagine it, knowing that all that you're thinking is C sharp."
+        },
+        {
+          "segment_id": 233,
+          "start": 1348.47,
+          "end": 1359.66,
+          "quote": "C-sharp, do you feel some kind of difference between that C-sharp and the C? Don't try"
+        },
+        {
+          "segment_id": 234,
+          "start": 1359.66,
+          "end": 1365.44,
+          "quote": "to pinpoint it. Don't try to clearly think, oh, well the C is a certain way and the C-sharp"
+        },
+        {
+          "segment_id": 235,
+          "start": 1365.44,
+          "end": 1373.56,
+          "quote": "is another way. What I'm asking you is, do you feel some kind of vague, unclear difference,"
+        },
+        {
+          "segment_id": 236,
+          "start": 1373.56,
+          "end": 1383.56,
+          "quote": "difference, some faint difference in quality between the C sharp and the C. Actually, just"
+        },
+        {
+          "segment_id": 239,
+          "start": 1395.89,
+          "end": 1402.53,
+          "quote": "might sense, but we don't try to sense it. We just know that there is a difference. Let's"
+        },
+        {
+          "segment_id": 243,
+          "start": 1416.96,
+          "end": 1429.04,
+          "quote": "All right, now let's go back down to the C. Before playing the C, imagine it."
+        },
+        {
+          "segment_id": 244,
+          "start": 1433.12,
+          "end": 1433.88,
+          "quote": "Sing it."
+        },
+        {
+          "segment_id": 245,
+          "start": 1436.73,
+          "end": 1445.1,
+          "quote": "Now play the C. Listen to the C a little bit more."
+        },
+        {
+          "segment_id": 246,
+          "start": 1445.7,
+          "end": 1448.06,
+          "quote": "Whether you got it right or wrong is not important."
+        },
+        {
+          "segment_id": 247,
+          "start": 1448.26,
+          "end": 1456.46,
+          "quote": "We just continue by listening to the C. Feel that C. It feels like a C somehow."
+        },
+        {
+          "segment_id": 248,
+          "start": 1456.62,
+          "end": 1457.96,
+          "quote": "It's different than that C sharp."
+        },
+        {
+          "segment_id": 249,
+          "start": 1457.96,
+          "end": 1472.42,
+          "quote": "you just know that it is different. This is a C we're on now. Play it again. Listen. Now don't"
+        },
+        {
+          "segment_id": 250,
+          "start": 1472.42,
+          "end": 1488.33,
+          "quote": "play anything and imagine that C. Now when we're imagining the C, you may sometimes find that your"
+        },
+        {
+          "segment_id": 258,
+          "start": 1526.55,
+          "end": 1532.23,
+          "quote": "applies here. We have to get back to our principle of easiness. We don't try to remember the"
+        },
+        {
+          "segment_id": 259,
+          "start": 1532.23,
+          "end": 1537.45,
+          "quote": "C, we just let it come naturally, and then it'll be there. Now what happens if it doesn't"
+        },
+        {
+          "segment_id": 260,
+          "start": 1537.45,
+          "end": 1543.05,
+          "quote": "come there? Even though we relax and we still can't remember it, then we get down to the"
+        },
+        {
+          "segment_id": 261,
+          "start": 1543.05,
+          "end": 1548.99,
+          "quote": "C using relative pitch. We get there any way possible, and if we really just cannot remember"
+        },
+        {
+          "segment_id": 262,
+          "start": 1548.99,
+          "end": 1554.81,
+          "quote": "remember the C, under any conditions, then we just play the C. And then we continue."
+        },
+        {
+          "segment_id": 266,
+          "start": 1586.79,
+          "end": 1591.81,
+          "quote": "Get it, then just play that C again real gently to remind us of what that C sounded like,"
+        },
+        {
+          "segment_id": 267,
+          "start": 1593.29,
+          "end": 1596.71,
+          "quote": "and then continue imagining what that C sounds like."
+        },
+        {
+          "segment_id": 271,
+          "start": 1610.31,
+          "end": 1617.03,
+          "quote": "We always end up by hearing that C after we've just imagined it, just to make sure that we"
+        },
+        {
+          "segment_id": 272,
+          "start": 1617.03,
+          "end": 1617.49,
+          "quote": "were correct."
+        },
+        {
+          "segment_id": 273,
+          "start": 1617.49,
+          "end": 1626.49,
+          "quote": "correct. Now we go up to D. We've already done C sharp. We go up to D. So we started"
+        },
+        {
+          "segment_id": 274,
+          "start": 1626.49,
+          "end": 1631.77,
+          "quote": "at C and we went up to C sharp, then we went back down to C, and now we're going up to"
+        },
+        {
+          "segment_id": 275,
+          "start": 1631.77,
+          "end": 1638.99,
+          "quote": "D. So we think of what the feeling of a D is. Feel it. Imagine what that sound would"
+        },
+        {
+          "segment_id": 276,
+          "start": 1638.99,
+          "end": 1652.25,
+          "quote": "be. Go ahead. Now we play a D on our instrument and see if we were correct. Now we continue"
+        },
+        {
+          "segment_id": 277,
+          "start": 1652.25,
+          "end": 1665.79,
+          "quote": "to listen to that D, play it again. Now we don't play anything and we just imagine the sound of the D."
+        },
+        {
+          "segment_id": 278,
+          "start": 1670.52,
+          "end": 1680.7,
+          "quote": "And now we play the D one more time. Now we will go back to C again. This is our bottom note drill."
+        },
+        {
+          "segment_id": 279,
+          "start": 1681.38,
+          "end": 1690.06,
+          "quote": "Each time we go back to the C, every other one that we study is a C. We're trying to drill this C into our ear"
+        },
+        {
+          "segment_id": 280,
+          "start": 1690.06,
+          "end": 1692.56,
+          "quote": "and every other note is a different note."
+        },
+        {
+          "segment_id": 281,
+          "start": 1692.68,
+          "end": 1699.84,
+          "quote": "We go C, C sharp, C, D, C, E flat, C, E."
+        },
+        {
+          "segment_id": 282,
+          "start": 1700.46,
+          "end": 1703.38,
+          "quote": "In a sense, we're comparing the C with every other note,"
+        },
+        {
+          "segment_id": 283,
+          "start": 1703.5,
+          "end": 1707.66,
+          "quote": "every other color, but every other time we're studying the C."
+        },
+        {
+          "segment_id": 285,
+          "start": 1712.92,
+          "end": 1724.29,
+          "quote": "We study just like this, and we always go up to the high C"
+        },
+        {
+          "segment_id": 286,
+          "start": 1724.29,
+          "end": 1727.49,
+          "quote": "and treat that as a different note, even though it's the same color,"
+        },
+        {
+          "segment_id": 287,
+          "start": 1727.59,
+          "end": 1730.89,
+          "quote": "because we want to make sure that the ear understands"
+        },
+        {
+          "segment_id": 288,
+          "start": 1730.89,
+          "end": 1733.73,
+          "quote": "that this is the same color, just a different tint."
+        },
+        {
+          "segment_id": 289,
+          "start": 1733.99,
+          "end": 1736.31,
+          "quote": "And then we end up on the low C,"
+        },
+        {
+          "segment_id": 290,
+          "start": 1736.41,
+          "end": 1739.83,
+          "quote": "a complete set of this bottom note drill."
+        },
+        {
+          "segment_id": 306,
+          "start": 1822.81,
+          "end": 1826.81,
+          "quote": "let me show you another little few adaptations you can do here. We have the bottom note drill"
+        },
+        {
+          "segment_id": 307,
+          "start": 1826.81,
+          "end": 1834.29,
+          "quote": "where we keep coming back to the bottom, but then later on you'll study a C sharp and you"
+        },
+        {
+          "segment_id": 308,
+          "start": 1834.29,
+          "end": 1839.56,
+          "quote": "And you do the same thing every time coming back to a C sharp."
+        },
+        {
+          "segment_id": 309,
+          "start": 1840.0,
+          "end": 1842.24,
+          "quote": "And we keep doing this on various days."
+        },
+        {
+          "segment_id": 310,
+          "start": 1842.48,
+          "end": 1845.64,
+          "quote": "We keep going to different notes and studying different tones."
+        }
+      ],
+      "prerequisites": [
+        "Gentle single-tone listening and imagination."
+      ],
+      "implementation_decisions": [
+        "Ellipsis reflects the source’s systematic upward chromatic continuation; do not turn example days of study into a fixed schedule.",
+        "The earlier instructor middle C does not establish a mandatory register for this own-instrument drill."
+      ],
+      "uncertainties": [
+        "Other-root practice is permitted but its exact octave/register is not re-demonstrated."
+      ],
+      "info": {
+        "purpose": "Stabilize a reference tone by alternating it with other chromatic tones. Study C, then C#, then C again, then D, then C, Eb, C, E, and continue upwards.",
+        "source_lesson_id": "master-class-13",
+        "source_audio": "David Lucas Burge - Master Class 13 - The Perfect Pitch Ear Training SuperCourse Unlisted [rNSNEJNpw6U].mp3",
+        "source_windows": [
+          {
+            "start": 1228.82,
+            "end": 1232.6,
+            "description": "Bottom-note meditation drill — instructions and/or worked examples (source segments 213)."
+          },
+          {
+            "start": 1234.02,
+            "end": 1234.88,
+            "description": "Bottom-note meditation drill — instructions and/or worked examples (source segments 215)."
+          },
+          {
+            "start": 1239.25,
+            "end": 1243.73,
+            "description": "Bottom-note meditation drill — instructions and/or worked examples (source segments 216–217)."
+          },
+          {
+            "start": 1248.71,
+            "end": 1252.65,
+            "description": "Bottom-note meditation drill — instructions and/or worked examples (source segments 218–219)."
+          },
+          {
+            "start": 1257.24,
+            "end": 1264.62,
+            "description": "Bottom-note meditation drill — instructions and/or worked examples (source segments 220–221)."
+          },
+          {
+            "start": 1270.94,
+            "end": 1271.86,
+            "description": "Bottom-note meditation drill — instructions and/or worked examples (source segments 222)."
+          },
+          {
+            "start": 1278.72,
+            "end": 1287.8,
+            "description": "Bottom-note meditation drill — instructions and/or worked examples (source segments 224–225)."
+          },
+          {
+            "start": 1294.82,
+            "end": 1296.94,
+            "description": "Bottom-note meditation drill — instructions and/or worked examples (source segments 227)."
+          },
+          {
+            "start": 1303.21,
+            "end": 1383.56,
+            "description": "Bottom-note meditation drill — instructions and/or worked examples (source segments 228–236)."
+          },
+          {
+            "start": 1395.89,
+            "end": 1402.53,
+            "description": "Bottom-note meditation drill — assignment context and practice guidance (source segments 239)."
+          },
+          {
+            "start": 1416.96,
+            "end": 1429.04,
+            "description": "Bottom-note meditation drill — instructions and/or worked examples (source segments 243)."
+          },
+          {
+            "start": 1433.12,
+            "end": 1488.33,
+            "description": "Bottom-note meditation drill — instructions and/or worked examples, correction or recall guidance (source segments 244–250)."
+          },
+          {
+            "start": 1526.55,
+            "end": 1554.81,
+            "description": "Bottom-note meditation drill — instructions and/or worked examples, correction or recall guidance (source segments 258–262)."
+          },
+          {
+            "start": 1586.79,
+            "end": 1596.71,
+            "description": "Bottom-note meditation drill — instructions and/or worked examples, correction or recall guidance (source segments 266–267)."
+          },
+          {
+            "start": 1610.31,
+            "end": 1665.79,
+            "description": "Bottom-note meditation drill — instructions and/or worked examples (source segments 271–277)."
+          },
+          {
+            "start": 1670.52,
+            "end": 1707.66,
+            "description": "Bottom-note meditation drill — instructions and/or worked examples (source segments 278–283)."
+          },
+          {
+            "start": 1712.92,
+            "end": 1739.83,
+            "description": "Bottom-note meditation drill — assignment context and practice guidance (source segments 285–290)."
+          },
+          {
+            "start": 1822.81,
+            "end": 1845.64,
+            "description": "Bottom-note meditation drill — instructions and/or worked examples (source segments 306–310)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-13-p06",
+      "name": "First-tone recall before reference playback",
+      "relationship": "continued",
+      "audience": [
+        "all participants"
+      ],
+      "skill": "Uncued aural recall of current meditation anchor",
+      "source_instructions": [
+        "At the first morning practice, imagine the current bottom tone before touching any note.",
+        "Sing it and check whether it was correct.",
+        "If studying another root on later days, recall that root instead."
+      ],
+      "materials": {
+        "target": "current studied bottom/reference pitch; C and later C# are examples",
+        "time": "first thing in morning suggested"
+      },
+      "presentation": "No instrument tone before the recall attempt.",
+      "response": "Imagine, sing, then sound the pitch to check.",
+      "correction": "Apply the shared non-straining approach; no penalty protocol is assigned.",
+      "completion": {
+        "kind": null,
+        "details": "Recurring opening recall, not a passed round."
+      },
+      "evidence": [
+        {
+          "segment_id": 311,
+          "start": 1846.5,
+          "end": 1853.6,
+          "quote": "Now when you come first thing in the morning to do your ear training and you are going"
+        },
+        {
+          "segment_id": 312,
+          "start": 1853.6,
+          "end": 1857.4,
+          "quote": "to study, let's say, your C, that's going to be your bottom tone."
+        },
+        {
+          "segment_id": 313,
+          "start": 1857.66,
+          "end": 1859.04,
+          "quote": "Think of what that C is."
+        },
+        {
+          "segment_id": 314,
+          "start": 1859.46,
+          "end": 1860.2,
+          "quote": "Imagine it."
+        },
+        {
+          "segment_id": 315,
+          "start": 1860.22,
+          "end": 1862.24,
+          "quote": "Don't touch a single tone, but imagine it."
+        },
+        {
+          "segment_id": 316,
+          "start": 1863.98,
+          "end": 1868.36,
+          "quote": "La, and sing it, and see if you're correct."
+        },
+        {
+          "segment_id": 317,
+          "start": 1869.18,
+          "end": 1874.96,
+          "quote": "Because you're studying the C maybe for a day or two or three or four or five, so see"
+        },
+        {
+          "segment_id": 318,
+          "start": 1874.96,
+          "end": 1877.84,
+          "quote": "before you start your drill if you can remember what that C is."
+        },
+        {
+          "segment_id": 319,
+          "start": 1878.14,
+          "end": 1883.86,
+          "quote": "Then later on when you're studying a C sharp in your drills, before you start your playing,"
+        },
+        {
+          "segment_id": 320,
+          "start": 1884.1,
+          "end": 1885.72,
+          "quote": "see if you can remember that C sharp."
+        },
+        {
+          "segment_id": 321,
+          "start": 1885.94,
+          "end": 1890.38,
+          "quote": "See what we're doing is we're actually cultivating aural recall from the very start."
+        }
+      ],
+      "prerequisites": [
+        "Earlier session-opening C/A recall; current bottom-tone meditation."
+      ],
+      "implementation_decisions": [
+        "The one-to-five-day examples do not prescribe a mandatory number of days per root."
+      ],
+      "uncertainties": [],
+      "info": {
+        "purpose": "Uncued aural recall of current meditation anchor. At the first morning practice, imagine the current bottom tone before touching any note.",
+        "source_lesson_id": "master-class-13",
+        "source_audio": "David Lucas Burge - Master Class 13 - The Perfect Pitch Ear Training SuperCourse Unlisted [rNSNEJNpw6U].mp3",
+        "source_windows": [
+          {
+            "start": 1846.5,
+            "end": 1890.38,
+            "description": "First-tone recall before reference playback — instructions and/or worked examples (source segments 311–321)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-13-p07",
+      "name": "Top-note meditation drill",
+      "relationship": "introduced",
+      "audience": [
+        "all instrumentalists"
+      ],
+      "skill": "Anchor comparisons on an upper reference",
+      "source_instructions": [
+        "Reverse the bottom-note approach: take C as the top tone.",
+        "Study C, B, C, Bb and keep descending in the same manner."
+      ],
+      "materials": {
+        "anchor": "upper C",
+        "demonstrated_pattern": [
+          "C",
+          "B",
+          "C",
+          "Bb"
+        ],
+        "lower_bound": null
+      },
+      "presentation": "Alternating top anchor and descending comparison tones.",
+      "response": "Imagine/feel, sing as appropriate, and check using the shared meditation technique.",
+      "correction": "Use the shared relaxed relative-pitch/replay fallback.",
+      "completion": {
+        "kind": null,
+        "details": "Adaptation; no explicit full endpoint, set count, or verification criterion."
+      },
+      "evidence": [
+        {
+          "segment_id": 326,
+          "start": 1905.12,
+          "end": 1908.86,
+          "quote": "Now you can also have top-drill, top-note drill."
+        },
+        {
+          "segment_id": 327,
+          "start": 1909.16,
+          "end": 1912.54,
+          "quote": "You take that C and have the top note and just do it in reverse."
+        },
+        {
+          "segment_id": 328,
+          "start": 1912.88,
+          "end": 1916.78,
+          "quote": "Study C, then B, then C, then B-flat."
+        },
+        {
+          "segment_id": 329,
+          "start": 1917.26,
+          "end": 1921.37,
+          "quote": "And we can keep going like that."
+        }
+      ],
+      "prerequisites": [
+        "Bottom-note meditation drill."
+      ],
+      "implementation_decisions": [
+        "Do not fill in an unspoken lower endpoint just because the bottom drill spans an octave."
+      ],
+      "uncertainties": [],
+      "info": {
+        "purpose": "Anchor comparisons on an upper reference. Reverse the bottom-note approach: take C as the top tone.",
+        "source_lesson_id": "master-class-13",
+        "source_audio": "David Lucas Burge - Master Class 13 - The Perfect Pitch Ear Training SuperCourse Unlisted [rNSNEJNpw6U].mp3",
+        "source_windows": [
+          {
+            "start": 1905.12,
+            "end": 1921.37,
+            "description": "Top-note meditation drill — assignment context and practice guidance (source segments 326–329)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-13-p08",
+      "name": "Chord and interval meditation adaptations",
+      "relationship": "introduced",
+      "audience": [
+        "participants able to play or hear chord/interval examples"
+      ],
+      "skill": "Imagine individual chord tones, then the complete sonority",
+      "source_instructions": [
+        "Play a C-major triad and imagine/hear it internally.",
+        "Move up a half step, imagine the new chord, play to check, then imagine each note separately and replay; move onward to D.",
+        "Explore minor, dominant seventh, fourths, and diminished-seventh relationships.",
+        "Think each individual tone slowly, pausing on it; later imagine the entire chord together more quickly."
+      ],
+      "materials": {
+        "first_example": [
+          "C",
+          "E",
+          "G"
+        ],
+        "optional_relationships": [
+          "major",
+          "minor",
+          "dominant seventh",
+          "fourths",
+          "diminished seventh"
+        ],
+        "voicing": null,
+        "register": null
+      },
+      "presentation": "Sounded chord alternates with slow individual-tone imagery, later whole-chord imagery.",
+      "response": "Hear and feel each constituent tone internally; sung/melodic illustration occurs, but no mandatory vocal format or chord label quiz is assigned.",
+      "correction": "Play to check imagined tones; apply the shared relaxed fallback when unsure.",
+      "completion": {
+        "kind": null,
+        "details": "Flexible adaptations, not a checklist with fixed chord counts."
+      },
+      "evidence": [
+        {
+          "segment_id": 330,
+          "start": 1923.09,
+          "end": 1929.01,
+          "quote": "Then, another thing you can do, which is extremely valuable, is do chords."
+        },
+        {
+          "segment_id": 331,
+          "start": 1929.13,
+          "end": 1940.37,
+          "quote": "You think C, E, G. Play it, and then imagine it, la, la, la, la, la, like that."
+        },
+        {
+          "segment_id": 332,
+          "start": 1940.51,
+          "end": 1942.21,
+          "quote": "In your mind, hear it."
+        },
+        {
+          "segment_id": 333,
+          "start": 1945.19,
+          "end": 1948.43,
+          "quote": "Feel what that feels like, a C major triad."
+        },
+        {
+          "segment_id": 334,
+          "start": 1949.69,
+          "end": 1952.89,
+          "quote": "Then go up a half step and imagine what that C sharp sounds like."
+        },
+        {
+          "segment_id": 335,
+          "start": 1956.91,
+          "end": 1958.49,
+          "quote": "Play it to see if you were correct."
+        },
+        {
+          "segment_id": 336,
+          "start": 1959.49,
+          "end": 1964.97,
+          "quote": "then imagine it again, each note individually, and then play it again."
+        },
+        {
+          "segment_id": 337,
+          "start": 1967.18,
+          "end": 1969.92,
+          "quote": "Then up to the D. You can do this with minor."
+        },
+        {
+          "segment_id": 338,
+          "start": 1971.82,
+          "end": 1974.88,
+          "quote": "You can do it with dominant seventh chords."
+        },
+        {
+          "segment_id": 339,
+          "start": 1977.74,
+          "end": 1980.12,
+          "quote": "Try this one. Do it with fourths."
+        },
+        {
+          "segment_id": 340,
+          "start": 1982.82,
+          "end": 1983.74,
+          "quote": "Up a half step."
+        },
+        {
+          "segment_id": 341,
+          "start": 1986.1,
+          "end": 1991.36,
+          "quote": "All various ways to get the ear to think about listening to these tones."
+        },
+        {
+          "segment_id": 342,
+          "start": 1991.58,
+          "end": 1993.22,
+          "quote": "We put them with different relationships."
+        },
+        {
+          "segment_id": 343,
+          "start": 1993.64,
+          "end": 1995.9,
+          "quote": "We might have a minor chord one time, a major chord another."
+        },
+        {
+          "segment_id": 344,
+          "start": 1995.9,
+          "end": 2001.09,
+          "quote": "another diminished seventh. We keep putting these tones with different relationships,"
+        },
+        {
+          "segment_id": 345,
+          "start": 2001.37,
+          "end": 2007.35,
+          "quote": "but we're always studying the individual tones, and you go slowly. When you're doing the chords"
+        },
+        {
+          "segment_id": 346,
+          "start": 2007.35,
+          "end": 2015.99,
+          "quote": "like this, think them slowly in your mind. You pause on each one to make sure that that"
+        },
+        {
+          "segment_id": 347,
+          "start": 2015.99,
+          "end": 2023.25,
+          "quote": "color produces a kind of a flavor inside of you. Never worry if you're really hearing"
+        },
+        {
+          "segment_id": 348,
+          "start": 2023.25,
+          "end": 2028.39,
+          "quote": "the flavor just feel that pitch and then the flavor is there automatically it's"
+        },
+        {
+          "segment_id": 349,
+          "start": 2028.39,
+          "end": 2033.43,
+          "quote": "there if you've got the pitch but go slowly then later on hear the whole"
+        },
+        {
+          "segment_id": 350,
+          "start": 2033.43,
+          "end": 2040.31,
+          "quote": "thing together in your mind just kind of like that kind of hear it quickly in"
+        },
+        {
+          "segment_id": 351,
+          "start": 2040.31,
+          "end": 2047.23,
+          "quote": "your mind and get the whole feeling of the entire chord and do some random sets"
+        }
+      ],
+      "prerequisites": [
+        "Comfort with the shared inner-hearing technique."
+      ],
+      "implementation_decisions": [
+        "Do not invent exact fourth voicings or make every optional harmony a separately passed drill."
+      ],
+      "uncertainties": [
+        "The transcript leaves precise chord shapes and the extent of transposition unspecified."
+      ],
+      "info": {
+        "purpose": "Imagine individual chord tones, then the complete sonority. Play a C-major triad and imagine/hear it internally.",
+        "source_lesson_id": "master-class-13",
+        "source_audio": "David Lucas Burge - Master Class 13 - The Perfect Pitch Ear Training SuperCourse Unlisted [rNSNEJNpw6U].mp3",
+        "source_windows": [
+          {
+            "start": 1923.09,
+            "end": 1952.89,
+            "description": "Chord and interval meditation adaptations — instructions and/or worked examples (source segments 330–334)."
+          },
+          {
+            "start": 1956.91,
+            "end": 2047.23,
+            "description": "Chord and interval meditation adaptations — instructions and/or worked examples (source segments 335–351)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-13-p09",
+      "name": "Random inner recall with progressively fewer checks",
+      "relationship": "introduced",
+      "audience": [
+        "participants becoming proficient with meditation"
+      ],
+      "skill": "Confident mental pitch recall without constant prompts",
+      "source_instructions": [
+        "As proficiency develops, move among notes at random; D, G#, B, C# are examples.",
+        "Imagine the named tones and know what they are.",
+        "Begin checking less only when sure the tone is correct; if doubtful, sound it to check drift."
+      ],
+      "materials": {
+        "tones": "random chosen pitches; not limited to demonstration sequence",
+        "register": null
+      },
+      "presentation": "Self-selected random named tones, mentally heard without a required preceding reference.",
+      "response": "Imagine/feel and sing as in the shared practice; check when doubtful.",
+      "correction": "When uncertain, play the pitch to reassure or detect drift; do not suppress needed checks.",
+      "completion": {
+        "kind": "subjective_familiarity",
+        "details": "Confidence develops over time; no threshold licenses removal of all checks."
+      },
+      "evidence": [
+        {
+          "segment_id": 351,
+          "start": 2040.31,
+          "end": 2047.23,
+          "quote": "your mind and get the whole feeling of the entire chord and do some random sets"
+        },
+        {
+          "segment_id": 352,
+          "start": 2047.23,
+          "end": 2051.19,
+          "quote": "Also, as you get proficient, have a D, for example."
+        },
+        {
+          "segment_id": 353,
+          "start": 2051.55,
+          "end": 2052.53,
+          "quote": "Work on it."
+        },
+        {
+          "segment_id": 354,
+          "start": 2052.73,
+          "end": 2057.03,
+          "quote": "And then go up to a G sharp, a B, a C sharp."
+        },
+        {
+          "segment_id": 355,
+          "start": 2057.17,
+          "end": 2064.69,
+          "quote": "Go all around at random to test and see if you can imagine these notes and know what"
+        },
+        {
+          "segment_id": 356,
+          "start": 2064.69,
+          "end": 2065.17,
+          "quote": "they are."
+        },
+        {
+          "segment_id": 357,
+          "start": 2065.47,
+          "end": 2069.67,
+          "quote": "And then as you go, start to prompt yourself less."
+        },
+        {
+          "segment_id": 358,
+          "start": 2070.09,
+          "end": 2076.39,
+          "quote": "That means don't check yourself as much, because you just know that you're singing"
+        },
+        {
+          "segment_id": 359,
+          "start": 2076.39,
+          "end": 2079.37,
+          "quote": "singing and imagining the correct tones, you don't even need to check yourself."
+        },
+        {
+          "segment_id": 360,
+          "start": 2079.67,
+          "end": 2085.81,
+          "quote": "This kind of confidence will grow as you work the drills in this way because pretty soon"
+        },
+        {
+          "segment_id": 361,
+          "start": 2085.81,
+          "end": 2090.35,
+          "quote": "after some time you're so sure that you've got the tone right that there's no need to"
+        },
+        {
+          "segment_id": 362,
+          "start": 2090.35,
+          "end": 2090.61,
+          "quote": "check."
+        },
+        {
+          "segment_id": 363,
+          "start": 2090.85,
+          "end": 2096.19,
+          "quote": "If you have a doubt, then play the tone and reassure yourself or see if you've drifted"
+        },
+        {
+          "segment_id": 364,
+          "start": 2096.19,
+          "end": 2096.77,
+          "quote": "from the pitch."
+        },
+        {
+          "segment_id": 365,
+          "start": 2096.99,
+          "end": 2099.47,
+          "quote": "But if you know it, then don't even check yourself."
+        },
+        {
+          "segment_id": 366,
+          "start": 2099.47,
+          "end": 2108.97,
+          "quote": "When you start to be able to hear a note mentally and you're sure that it is correct, then you know that you've really got it."
+        }
+      ],
+      "prerequisites": [
+        "Proficiency with earlier meditation techniques; reduced checking is explicitly later, not beginner practice."
+      ],
+      "implementation_decisions": [
+        "Preserve the contrast between initial always-check instruction and later confidence-dependent reduced checking."
+      ],
+      "uncertainties": [],
+      "info": {
+        "purpose": "Confident mental pitch recall without constant prompts. As proficiency develops, move among notes at random; D, G#, B, C# are examples.",
+        "source_lesson_id": "master-class-13",
+        "source_audio": "David Lucas Burge - Master Class 13 - The Perfect Pitch Ear Training SuperCourse Unlisted [rNSNEJNpw6U].mp3",
+        "source_windows": [
+          {
+            "start": 2040.31,
+            "end": 2108.97,
+            "description": "Random inner recall with progressively fewer checks — instructions and/or worked examples (source segments 351–366)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-13-p10",
+      "name": "Normal music practice after meditation",
+      "relationship": "continued",
+      "audience": [
+        "all participants"
+      ],
+      "skill": "Stabilize focused listening in musical use",
+      "source_instructions": [
+        "After the ear-training practice, play normal lessons, songs, or concert preparation.",
+        "Practice for at least a few minutes after the listening work."
+      ],
+      "materials": {
+        "material": "regular musical practice",
+        "exact_minutes": null
+      },
+      "presentation": "Immediately following meditation/listening.",
+      "response": "Play the instrument normally.",
+      "correction": null,
+      "completion": {
+        "kind": null,
+        "details": "At least a few minutes is qualitative; no numeric timer is assigned."
+      },
+      "evidence": [
+        {
+          "segment_id": 296,
+          "start": 1765.13,
+          "end": 1773.09,
+          "quote": "once we become flavorful, we feel like we really are into those tones, then after we practice the"
+        },
+        {
+          "segment_id": 297,
+          "start": 1773.09,
+          "end": 1778.47,
+          "quote": "ear training, we practice our regular lessons or whatever we're studying. Maybe we're getting some"
+        },
+        {
+          "segment_id": 298,
+          "start": 1778.47,
+          "end": 1786.13,
+          "quote": "songs together for a concert we're going to give or whatever. We always practice after the ear"
+        },
+        {
+          "segment_id": 299,
+          "start": 1786.13,
+          "end": 1791.03,
+          "quote": "training because then that stabilizes what the ear was listening to. You opened up your ear by"
+        },
+        {
+          "segment_id": 300,
+          "start": 1791.03,
+          "end": 1796.31,
+          "quote": "doing the ear training and then you put it into practice by practicing for at least a few minutes"
+        },
+        {
+          "segment_id": 301,
+          "start": 1796.31,
+          "end": 1800.87,
+          "quote": "after ear training because that will help greatly in stabilizing this whole thing. But see, the"
+        }
+      ],
+      "prerequisites": [
+        "Current ear-training or meditation practice."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [],
+      "info": {
+        "purpose": "Stabilize focused listening in musical use. After the ear-training practice, play normal lessons, songs, or concert preparation.",
+        "source_lesson_id": "master-class-13",
+        "source_audio": "David Lucas Burge - Master Class 13 - The Perfect Pitch Ear Training SuperCourse Unlisted [rNSNEJNpw6U].mp3",
+        "source_windows": [
+          {
+            "start": 1765.13,
+            "end": 1800.87,
+            "description": "Normal music practice after meditation — instructions and/or worked examples (source segments 296–301)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    }
+  ],
+  "carry_forward": [
+    {
+      "description": "Effortlessness/easiness is central: do not strain, fight intruding notes, force vivid color, or become frustrated by imperfect singing. The source does not define a numeric acceptable pitch band.",
+      "evidence": [
+        {
+          "segment_id": 22,
+          "start": 193.5,
+          "end": 196.24,
+          "quote": "We're going to call it the principle of easiness."
+        },
+        {
+          "segment_id": 24,
+          "start": 199.32,
+          "end": 200.8,
+          "quote": "We just take it easy."
+        },
+        {
+          "segment_id": 25,
+          "start": 201.64,
+          "end": 205.02,
+          "quote": "When we're developing the ear, we don't force the ear."
+        },
+        {
+          "segment_id": 26,
+          "start": 205.22,
+          "end": 208.42,
+          "quote": "We just gently lead it to what we want it to hear."
+        },
+        {
+          "segment_id": 27,
+          "start": 208.42,
+          "end": 213.24,
+          "quote": "If we try to force, we try to hear something we're not sure of, then that just results in a headache."
+        },
+        {
+          "segment_id": 28,
+          "start": 213.66,
+          "end": 216.48,
+          "quote": "And we don't want that. And we don't want to be frustrated."
+        },
+        {
+          "segment_id": 29,
+          "start": 216.7,
+          "end": 221.52,
+          "quote": "We don't want to become one of these individuals who come up to me every now and then"
+        },
+        {
+          "segment_id": 30,
+          "start": 221.52,
+          "end": 226.72,
+          "quote": "and they're frustrated because they're so intellectual that if they're a little flat or a little sharp,"
+        },
+        {
+          "segment_id": 31,
+          "start": 226.82,
+          "end": 228.74,
+          "quote": "they don't feel the results are proper."
+        },
+        {
+          "segment_id": 32,
+          "start": 229.02,
+          "end": 232.82,
+          "quote": "Or if they make a mistake, they're all frustrated that they made a mistake."
+        },
+        {
+          "segment_id": 33,
+          "start": 233.34,
+          "end": 236.84,
+          "quote": "Well, obviously, we're going to make mistakes while we're in training"
+        },
+        {
+          "segment_id": 46,
+          "start": 287.76,
+          "end": 291.46,
+          "quote": "So we want to keep in mind, though, this principle of easiness."
+        },
+        {
+          "segment_id": 142,
+          "start": 902.66,
+          "end": 907.96,
+          "quote": "That's why we're sitting here doing this very relaxed and very unhurried,"
+        },
+        {
+          "segment_id": 143,
+          "start": 909.66,
+          "end": 913.22,
+          "quote": "because any straining will not allow that note to settle down."
+        },
+        {
+          "segment_id": 159,
+          "start": 973.13,
+          "end": 985.94,
+          "quote": "and just feel it and then sing it and play to make sure you're correct and once again don't"
+        },
+        {
+          "segment_id": 160,
+          "start": 985.94,
+          "end": 992.66,
+          "quote": "be one of these people that says oh I was a little sharp or I was a little flat no don't even be"
+        },
+        {
+          "segment_id": 161,
+          "start": 992.66,
+          "end": 998.18,
+          "quote": "concerned about if you're sharp or flat that's not the issue with perfect pitch this is such"
+        },
+        {
+          "segment_id": 166,
+          "start": 1024.44,
+          "end": 1028.4,
+          "quote": "a little flat. But we don't care about that because we're not concerned if we're right"
+        },
+        {
+          "segment_id": 167,
+          "start": 1028.4,
+          "end": 1034.56,
+          "quote": "on the G or a little sharp. All we're concerned about is that we hit the range of the G and"
+        },
+        {
+          "segment_id": 168,
+          "start": 1034.56,
+          "end": 1035.18,
+          "quote": "and then we're satisfied."
+        },
+        {
+          "segment_id": 229,
+          "start": 1309.24,
+          "end": 1311.12,
+          "quote": "Don't worry if you were a little bit off."
+        },
+        {
+          "segment_id": 230,
+          "start": 1311.22,
+          "end": 1315.36,
+          "quote": "As I said, as long as it was in that range of a C-sharp, then you did it fine."
+        }
+      ],
+      "uncertainty": null
+    },
+    {
+      "description": "Have the main instrument available, avoid driving or distractions, and choose a fresh/clear mind (morning suggested). These are active practices, not passive audio listening.",
+      "evidence": [
+        {
+          "segment_id": 7,
+          "start": 97.24,
+          "end": 104.62,
+          "quote": "While listening to this session have your own keyboard guitar or other main instrument at your side so that you can actively participate"
+        },
+        {
+          "segment_id": 8,
+          "start": 104.62,
+          "end": 105.64,
+          "quote": "in the instructions"
+        },
+        {
+          "segment_id": 9,
+          "start": 106.6,
+          "end": 108.1,
+          "quote": "Vocalists may sit at the keyboard"
+        },
+        {
+          "segment_id": 10,
+          "start": 108.92,
+          "end": 114.28,
+          "quote": "Because you will be involved in the session directly we recommend that you refrain from driving or other"
+        },
+        {
+          "segment_id": 11,
+          "start": 114.28,
+          "end": 119.38,
+          "quote": "distractions so that you can focus your full attention on the subject matter I"
+        },
+        {
+          "segment_id": 204,
+          "start": 1164.98,
+          "end": 1175.3,
+          "quote": "this is? The best time to practice this mental kind of thinking of these notes is in the"
+        },
+        {
+          "segment_id": 205,
+          "start": 1175.3,
+          "end": 1184.0,
+          "quote": "the morning when your mind is clear. A clear mind is very essential to developing our senses."
+        },
+        {
+          "segment_id": 206,
+          "start": 1184.3,
+          "end": 1191.76,
+          "quote": "If the mind is not clear, we're fighting in order to hear. But if we practice with an"
+        },
+        {
+          "segment_id": 207,
+          "start": 1191.76,
+          "end": 1197.76,
+          "quote": "easy attitude and the mind is fresh, like when we first get up, then you'll gain the"
+        }
+      ],
+      "uncertainty": null
+    },
+    {
+      "description": "Use these flexible meditation techniques from time to time or for a break from ordinary training. No set recipe or new round threshold is given; the closing discussion explicitly deepens prior ear-training meditation.",
+      "evidence": [
+        {
+          "segment_id": 209,
+          "start": 1204.14,
+          "end": 1210.3,
+          "quote": "here, and then you'll be on your own. You'll be able to adapt these any little which way. See,"
+        },
+        {
+          "segment_id": 210,
+          "start": 1210.34,
+          "end": 1216.14,
+          "quote": "there's just no set recipe for ear training. It's just a few principles. And once you understand"
+        },
+        {
+          "segment_id": 211,
+          "start": 1216.14,
+          "end": 1221.72,
+          "quote": "the principles, and most importantly, once you understand the delicacy of the process,"
+        },
+        {
+          "segment_id": 212,
+          "start": 1222.02,
+          "end": 1227.96,
+          "quote": "then you're in control of your own practices. So let's just talk a little bit more here."
+        },
+        {
+          "segment_id": 378,
+          "start": 2178.36,
+          "end": 2181.48,
+          "quote": "This talk you've just heard was recorded years ago,"
+        },
+        {
+          "segment_id": 379,
+          "start": 2181.76,
+          "end": 2185.68,
+          "quote": "but the techniques are classic for our perfect pitch ear training."
+        },
+        {
+          "segment_id": 380,
+          "start": 2186.38,
+          "end": 2188.8,
+          "quote": "Work with these techniques as you wish."
+        },
+        {
+          "segment_id": 381,
+          "start": 2189.02,
+          "end": 2191.98,
+          "quote": "Whenever you need a break from your usual ear training,"
+        },
+        {
+          "segment_id": 382,
+          "start": 2192.62,
+          "end": 2199.58,
+          "quote": "these drills soothe and settle your ear before as you were practicing your ear training meditation"
+        },
+        {
+          "segment_id": 383,
+          "start": 2200.41,
+          "end": 2206.94,
+          "quote": "were you doing it more on the surface level were you just singing the tone and then checking to"
+        },
+        {
+          "segment_id": 384,
+          "start": 2206.94,
+          "end": 2213.0,
+          "quote": "make sure you got it correct many of us as we continued our practices we get into this habit"
+        },
+        {
+          "segment_id": 385,
+          "start": 2213.0,
+          "end": 2219.34,
+          "quote": "of going quickly and we get concerned only with if we're right or not but here i wanted you to"
+        },
+        {
+          "segment_id": 386,
+          "start": 2219.34,
+          "end": 2225.64,
+          "quote": "experience how you can pause and be with the tones, fully in the moment, like a meditation."
+        },
+        {
+          "segment_id": 387,
+          "start": 2227.02,
+          "end": 2233.88,
+          "quote": "When you practice this way without any feverishness to accomplish something, you find that your"
+        },
+        {
+          "segment_id": 389,
+          "start": 2240.7,
+          "end": 2242.26,
+          "quote": "developing aural recall."
+        },
+        {
+          "segment_id": 390,
+          "start": 2242.64,
+          "end": 2248.66,
+          "quote": "That's why I had you do these right from the start, and that's why we spent more time going"
+        },
+        {
+          "segment_id": 391,
+          "start": 2248.66,
+          "end": 2255.04,
+          "quote": "going into detail here at a nice leisurely pace. So play with these techniques, use these"
+        },
+        {
+          "segment_id": 392,
+          "start": 2255.04,
+          "end": 2260.84,
+          "quote": "techniques from time to time as you can, and I'll see you tomorrow for our next session."
+        }
+      ],
+      "uncertainty": null
+    }
+  ],
+  "open_questions": [
+    "No verification-round count, fixed repetitions, timed session length, or numeric singing tolerance is assigned.",
+    "Most initial C/D and chromatic demonstrations apply to the learner’s own instrument, not necessarily concert pitch. Vocalists may sit at a keyboard.",
+    "The bottom-note drill specifies C through upper C with returns to lower C; the top-note and other-root adaptations are less fully enumerated. Do not invent a fixed daily rotation.",
+    "Later reduce-checking advice is proficiency-dependent and qualifies the earlier always-check advice; retain both stages."
+  ],
+  "trainer_mapping": []
+}

@@ -1,0 +1,485 @@
+{
+  "recordings": 29,
+  "assignments": 250,
+  "lessons": [
+    {
+      "id": "master-class-01",
+      "chapter": "masterclasses/master-class-01.md",
+      "transcript": "transcripts/master-class-01.md",
+      "source_sha256": "55d1ae8e693dfe676d9575e8bfb6cc400132009366825aaa0b089b7ade9a7cb9",
+      "practice_ids": []
+    },
+    {
+      "id": "master-class-02",
+      "chapter": "masterclasses/master-class-02.md",
+      "transcript": "transcripts/master-class-02.md",
+      "source_sha256": "5da170ff73e0bf880d0b58f7c8e0f62b6c3480ed5a8e3460f99420340ccd2f48",
+      "practice_ids": [
+        "master-class-02-p01"
+      ]
+    },
+    {
+      "id": "master-class-03",
+      "chapter": "masterclasses/master-class-03.md",
+      "transcript": "transcripts/master-class-03.md",
+      "source_sha256": "4f906cc1044d134be4acce7f791852246cb696bfe56b7d11931e7a60ff359ac3",
+      "practice_ids": [
+        "master-class-03-p01",
+        "master-class-03-p02",
+        "master-class-03-p03",
+        "master-class-03-p04"
+      ]
+    },
+    {
+      "id": "master-class-04",
+      "chapter": "masterclasses/master-class-04.md",
+      "transcript": "transcripts/master-class-04.md",
+      "source_sha256": "d97eaa456b3cafe8e651aaf242c440f9146ec6e52f8f2be06447b6573373f380",
+      "practice_ids": [
+        "master-class-04-p01"
+      ]
+    },
+    {
+      "id": "master-class-05",
+      "chapter": "masterclasses/master-class-05.md",
+      "transcript": "transcripts/master-class-05.md",
+      "source_sha256": "ffd9790b76043e2886e98c6c126bc7c8c5dd882bb1fa31f04fa23c5a51240a85",
+      "practice_ids": [
+        "master-class-05-p01",
+        "master-class-05-p02",
+        "master-class-05-p03",
+        "master-class-05-p04"
+      ]
+    },
+    {
+      "id": "master-class-06",
+      "chapter": "masterclasses/master-class-06.md",
+      "transcript": "transcripts/master-class-06.md",
+      "source_sha256": "a5c3943caa2e6a834d8a847e1fc9e3c9c443813dbb23349c5e85dc570c09bc94",
+      "practice_ids": [
+        "master-class-06-p01",
+        "master-class-06-p02",
+        "master-class-06-p03",
+        "master-class-06-p04",
+        "master-class-06-p05",
+        "master-class-06-p06",
+        "master-class-06-p07",
+        "master-class-06-p08",
+        "master-class-06-p09",
+        "master-class-06-p10",
+        "master-class-06-p11",
+        "master-class-06-p12",
+        "master-class-06-p13",
+        "master-class-06-p14"
+      ]
+    },
+    {
+      "id": "master-class-07",
+      "chapter": "masterclasses/master-class-07.md",
+      "transcript": "transcripts/master-class-07.md",
+      "source_sha256": "16b833d503d6ac276ccbf4ffd6fbd48be9c568f4497fafadb081ca28a35e904a",
+      "practice_ids": [
+        "master-class-07-p01",
+        "master-class-07-p02",
+        "master-class-07-p03",
+        "master-class-07-p04",
+        "master-class-07-p05",
+        "master-class-07-p06",
+        "master-class-07-p07",
+        "master-class-07-p08",
+        "master-class-07-p09"
+      ]
+    },
+    {
+      "id": "master-class-08",
+      "chapter": "masterclasses/master-class-08.md",
+      "transcript": "transcripts/master-class-08.md",
+      "source_sha256": "8a0eb0387bb226c3706efc95d9908ad3ccb5013d708c98253e8aa3c4a4f91db9",
+      "practice_ids": [
+        "master-class-08-p01",
+        "master-class-08-p02",
+        "master-class-08-p03",
+        "master-class-08-p04",
+        "master-class-08-p05",
+        "master-class-08-p06",
+        "master-class-08-p07",
+        "master-class-08-p08",
+        "master-class-08-p09",
+        "master-class-08-p10",
+        "master-class-08-p11",
+        "master-class-08-p12",
+        "master-class-08-p13",
+        "master-class-08-p14",
+        "master-class-08-p15"
+      ]
+    },
+    {
+      "id": "master-class-09",
+      "chapter": "masterclasses/master-class-09.md",
+      "transcript": "transcripts/master-class-09.md",
+      "source_sha256": "7238c40d942f23b230e9d7fb12f77dc7cb2f239f708a94f9111b5e9305dd1249",
+      "practice_ids": [
+        "master-class-09-p01",
+        "master-class-09-p02",
+        "master-class-09-p03",
+        "master-class-09-p04",
+        "master-class-09-p05",
+        "master-class-09-p06",
+        "master-class-09-p07",
+        "master-class-09-p08",
+        "master-class-09-p09",
+        "master-class-09-p10",
+        "master-class-09-p11",
+        "master-class-09-p12"
+      ]
+    },
+    {
+      "id": "master-class-10",
+      "chapter": "masterclasses/master-class-10.md",
+      "transcript": "transcripts/master-class-10.md",
+      "source_sha256": "c9b8ed0b0699e785ae5cdbe183df48f93afd69126eea0c6a6b5a6ebed1c8a395",
+      "practice_ids": [
+        "master-class-10-p01",
+        "master-class-10-p02",
+        "master-class-10-p03",
+        "master-class-10-p04",
+        "master-class-10-p05",
+        "master-class-10-p06",
+        "master-class-10-p07",
+        "master-class-10-p08",
+        "master-class-10-p09",
+        "master-class-10-p10",
+        "master-class-10-p11",
+        "master-class-10-p12",
+        "master-class-10-p13",
+        "master-class-10-p14",
+        "master-class-10-p15",
+        "master-class-10-p16",
+        "master-class-10-p17",
+        "master-class-10-p18",
+        "master-class-10-p19",
+        "master-class-10-p20",
+        "master-class-10-p21",
+        "master-class-10-p22",
+        "master-class-10-p23",
+        "master-class-10-p24",
+        "master-class-10-p25"
+      ]
+    },
+    {
+      "id": "master-class-11",
+      "chapter": "masterclasses/master-class-11.md",
+      "transcript": "transcripts/master-class-11.md",
+      "source_sha256": "07d3622c64cf745fe7f7f6d8f97f354b46609e9c9f32aa85f2bb79368e5d373a",
+      "practice_ids": [
+        "master-class-11-p01",
+        "master-class-11-p02",
+        "master-class-11-p03",
+        "master-class-11-p04",
+        "master-class-11-p05",
+        "master-class-11-p06",
+        "master-class-11-p07",
+        "master-class-11-p08",
+        "master-class-11-p09",
+        "master-class-11-p10",
+        "master-class-11-p11",
+        "master-class-11-p12",
+        "master-class-11-p13",
+        "master-class-11-p14",
+        "master-class-11-p15",
+        "master-class-11-p16",
+        "master-class-11-p17",
+        "master-class-11-p18",
+        "master-class-11-p19",
+        "master-class-11-p20",
+        "master-class-11-p21",
+        "master-class-11-p22",
+        "master-class-11-p23",
+        "master-class-11-p24",
+        "master-class-11-p25",
+        "master-class-11-p26"
+      ]
+    },
+    {
+      "id": "master-class-12",
+      "chapter": "masterclasses/master-class-12.md",
+      "transcript": "transcripts/master-class-12.md",
+      "source_sha256": "351ea3447c7b1f1208d463eb8d4ee1e3f8deaaf574b252c23dd55b5ff97d1de5",
+      "practice_ids": [
+        "master-class-12-p01",
+        "master-class-12-p02",
+        "master-class-12-p03",
+        "master-class-12-p04",
+        "master-class-12-p05",
+        "master-class-12-p06",
+        "master-class-12-p07",
+        "master-class-12-p08",
+        "master-class-12-p09",
+        "master-class-12-p10",
+        "master-class-12-p11",
+        "master-class-12-p12",
+        "master-class-12-p13",
+        "master-class-12-p14",
+        "master-class-12-p15",
+        "master-class-12-p16",
+        "master-class-12-p17",
+        "master-class-12-p18",
+        "master-class-12-p19",
+        "master-class-12-p20",
+        "master-class-12-p21",
+        "master-class-12-p22",
+        "master-class-12-p23",
+        "master-class-12-p24",
+        "master-class-12-p25",
+        "master-class-12-p26",
+        "master-class-12-p27",
+        "master-class-12-p28"
+      ]
+    },
+    {
+      "id": "master-class-13",
+      "chapter": "masterclasses/master-class-13.md",
+      "transcript": "transcripts/master-class-13.md",
+      "source_sha256": "5bb82d7cfeeaa9c654c3c70df406d45978bc4c5cbdc092815ca4ea7be6bfccb1",
+      "practice_ids": [
+        "master-class-13-p01",
+        "master-class-13-p02",
+        "master-class-13-p03",
+        "master-class-13-p04",
+        "master-class-13-p05",
+        "master-class-13-p06",
+        "master-class-13-p07",
+        "master-class-13-p08",
+        "master-class-13-p09",
+        "master-class-13-p10"
+      ]
+    },
+    {
+      "id": "master-class-14",
+      "chapter": "masterclasses/master-class-14.md",
+      "transcript": "transcripts/master-class-14.md",
+      "source_sha256": "261fbf852a7b0591d55df612d3f137193d06cb12784744edd814cb82b58d95b5",
+      "practice_ids": [
+        "master-class-14-p01",
+        "master-class-14-p02",
+        "master-class-14-p03",
+        "master-class-14-p04",
+        "master-class-14-p05",
+        "master-class-14-p06",
+        "master-class-14-p07",
+        "master-class-14-p08",
+        "master-class-14-p09",
+        "master-class-14-p10",
+        "master-class-14-p11",
+        "master-class-14-p12"
+      ]
+    },
+    {
+      "id": "master-class-15",
+      "chapter": "masterclasses/master-class-15.md",
+      "transcript": "transcripts/master-class-15.md",
+      "source_sha256": "871edce1a80858b31abaf8462969991aa1d1717b74ba9227a1b2558c11c63610",
+      "practice_ids": [
+        "master-class-15-p01"
+      ]
+    },
+    {
+      "id": "master-class-16",
+      "chapter": "masterclasses/master-class-16.md",
+      "transcript": "transcripts/master-class-16.md",
+      "source_sha256": "87f394bcb038b9474140226fd7ce7dad62542a4de0ea98332ae4808c2904a145",
+      "practice_ids": [
+        "master-class-16-p01",
+        "master-class-16-p02",
+        "master-class-16-p03",
+        "master-class-16-p04",
+        "master-class-16-p05",
+        "master-class-16-p06",
+        "master-class-16-p07",
+        "master-class-16-p08",
+        "master-class-16-p09",
+        "master-class-16-p10",
+        "master-class-16-p11",
+        "master-class-16-p12",
+        "master-class-16-p13"
+      ]
+    },
+    {
+      "id": "master-class-17",
+      "chapter": "masterclasses/master-class-17.md",
+      "transcript": "transcripts/master-class-17.md",
+      "source_sha256": "98a8880dcb5df26bba5f726e7e079f59e6535bc25e0ca24c28a178d75d02419e",
+      "practice_ids": [
+        "master-class-17-p01",
+        "master-class-17-p02",
+        "master-class-17-p03",
+        "master-class-17-p04",
+        "master-class-17-p05",
+        "master-class-17-p06",
+        "master-class-17-p07",
+        "master-class-17-p08",
+        "master-class-17-p09",
+        "master-class-17-p10",
+        "master-class-17-p11"
+      ]
+    },
+    {
+      "id": "master-class-18",
+      "chapter": "masterclasses/master-class-18.md",
+      "transcript": "transcripts/master-class-18.md",
+      "source_sha256": "74f95d66dea2e72b3a31910e5289d914726998e4e12daee6697b95f4318be095",
+      "practice_ids": [
+        "master-class-18-p01",
+        "master-class-18-p02",
+        "master-class-18-p03",
+        "master-class-18-p04",
+        "master-class-18-p05",
+        "master-class-18-p06",
+        "master-class-18-p07",
+        "master-class-18-p08"
+      ]
+    },
+    {
+      "id": "master-class-19",
+      "chapter": "masterclasses/master-class-19.md",
+      "transcript": "transcripts/master-class-19.md",
+      "source_sha256": "7509cdf38fda439365ea0570e9ea11d479c483a6fc4f956c808250772859de04",
+      "practice_ids": [
+        "master-class-19-p01",
+        "master-class-19-p02",
+        "master-class-19-p03",
+        "master-class-19-p04",
+        "master-class-19-p05",
+        "master-class-19-p06",
+        "master-class-19-p07",
+        "master-class-19-p08",
+        "master-class-19-p09",
+        "master-class-19-p10",
+        "master-class-19-p11"
+      ]
+    },
+    {
+      "id": "master-class-20",
+      "chapter": "masterclasses/master-class-20.md",
+      "transcript": "transcripts/master-class-20.md",
+      "source_sha256": "07344606fa7ecb80410ec137b8bb229bdb9978e1c06fe78aa65670c146cf5581",
+      "practice_ids": [
+        "master-class-20-p01",
+        "master-class-20-p02",
+        "master-class-20-p03",
+        "master-class-20-p04",
+        "master-class-20-p05",
+        "master-class-20-p06",
+        "master-class-20-p07",
+        "master-class-20-p08"
+      ]
+    },
+    {
+      "id": "master-class-21",
+      "chapter": "masterclasses/master-class-21.md",
+      "transcript": "transcripts/master-class-21.md",
+      "source_sha256": "0bc22a69bfcf13311460e425459d934e2469299c0956f76072e5a8d58cc28fcf",
+      "practice_ids": [
+        "master-class-21-p01",
+        "master-class-21-p02",
+        "master-class-21-p03",
+        "master-class-21-p04",
+        "master-class-21-p05",
+        "master-class-21-p06",
+        "master-class-21-p07"
+      ]
+    },
+    {
+      "id": "master-class-22",
+      "chapter": "masterclasses/master-class-22.md",
+      "transcript": "transcripts/master-class-22.md",
+      "source_sha256": "70f97a4af687c73db03c1079418f70572a9097be61dc4d981242191c623566e7",
+      "practice_ids": [
+        "master-class-22-p01",
+        "master-class-22-p02",
+        "master-class-22-p03",
+        "master-class-22-p04",
+        "master-class-22-p05",
+        "master-class-22-p06",
+        "master-class-22-p07"
+      ]
+    },
+    {
+      "id": "master-class-23",
+      "chapter": "masterclasses/master-class-23.md",
+      "transcript": "transcripts/master-class-23.md",
+      "source_sha256": "2545649fcd849a38e04c9b4f998b8ec259375124c35aa719cccc90cf295f07d9",
+      "practice_ids": [
+        "master-class-23-p01",
+        "master-class-23-p02",
+        "master-class-23-p03"
+      ]
+    },
+    {
+      "id": "master-class-24",
+      "chapter": "masterclasses/master-class-24.md",
+      "transcript": "transcripts/master-class-24.md",
+      "source_sha256": "fbdfe0aeb4b11382f774f82b345b44deb78864e9637c4f15f30edc910a231389",
+      "practice_ids": [
+        "master-class-24-p01",
+        "master-class-24-p02",
+        "master-class-24-p03",
+        "master-class-24-p04",
+        "master-class-24-p05",
+        "master-class-24-p06",
+        "master-class-24-p07",
+        "master-class-24-p08",
+        "master-class-24-p09",
+        "master-class-24-p10",
+        "master-class-24-p11"
+      ]
+    },
+    {
+      "id": "master-class-12-power-point",
+      "chapter": "supplements/master-class-12-power-point.md",
+      "transcript": "transcripts/master-class-12-power-point.md",
+      "source_sha256": "7986974647eff05a1c6d53c26362f41875448e873571db4971c847e932d65cb2",
+      "practice_ids": []
+    },
+    {
+      "id": "power-points",
+      "chapter": "supplements/power-points.md",
+      "transcript": "transcripts/power-points.md",
+      "source_sha256": "aa226476c9d956dc1c01186af960d76d5329353e988f387e714976f1044071dd",
+      "practice_ids": []
+    },
+    {
+      "id": "qa",
+      "chapter": "supplements/qa.md",
+      "transcript": "transcripts/qa.md",
+      "source_sha256": "5b1aa5b88bce50dc948358894ff773aa69c17f0b6d3612c81d77f5c83f1bb91d",
+      "practice_ids": [
+        "qa-p01"
+      ]
+    },
+    {
+      "id": "children-1",
+      "chapter": "supplements/children-1.md",
+      "transcript": "transcripts/children-1.md",
+      "source_sha256": "959ad7554e1dca672e78dbc41462302db2f8ebd94178e6d8e23c72fd6fcf6ee6",
+      "practice_ids": [
+        "children-1-p01"
+      ]
+    },
+    {
+      "id": "children-2",
+      "chapter": "supplements/children-2.md",
+      "transcript": "transcripts/children-2.md",
+      "source_sha256": "4d77e1f169a73b34e63ea3ecedbd8961395b23ccc068dc2c5198e4f4533ea8c1",
+      "practice_ids": [
+        "children-2-p01",
+        "children-2-p02",
+        "children-2-p03",
+        "children-2-p04",
+        "children-2-p05",
+        "children-2-p06",
+        "children-2-p07"
+      ]
+    }
+  ]
+}

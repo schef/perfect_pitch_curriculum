@@ -1,0 +1,4044 @@
+{
+  "schema_version": 1,
+  "lesson_id": "master-class-10",
+  "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+  "source_sha256": "c9b8ed0b0699e785ae5cdbe183df48f93afd69126eea0c6a6b5a6ebed1c8a395",
+  "review_status": "text_supported_audio_unverified",
+  "lesson_role": "Phase 1: more white-key interval identification; B-major chord guitar identification; sixth collection tone and team triples.",
+  "practices": [
+    {
+      "id": "master-class-10-p01",
+      "name": "White seconds — ascending melodic",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify the two pitches of a white-key interval",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "materials": {
+        "pitch_collection": "C-major white keys only",
+        "interval": "diatonic second",
+        "register": null
+      },
+      "presentation": "ascending melodic interval chosen without looking, as in preceding lessons.",
+      "response": "Name pitches in played order for melodic, bottom-up for harmonic; do not replace naming with singing.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 10,
+          "start": 84.79,
+          "end": 89.39,
+          "quote": "All the same drills we've been doing with our sixes and that we also did with our thirds."
+        },
+        {
+          "segment_id": 11,
+          "start": 89.87,
+          "end": 93.81,
+          "quote": "Now we're going to do these same drills with the following intervals."
+        },
+        {
+          "segment_id": 13,
+          "start": 95.59,
+          "end": 105.61,
+          "quote": "We're going to do our white seconds, our white fifths, our white fourths, and our white sevenths."
+        },
+        {
+          "segment_id": 15,
+          "start": 109.01,
+          "end": 111.07,
+          "quote": "We'll do one verification round for each."
+        },
+        {
+          "segment_id": 17,
+          "start": 113.45,
+          "end": 115.65,
+          "quote": "And again, we're not going to concern ourselves"
+        },
+        {
+          "segment_id": 18,
+          "start": 115.65,
+          "end": 118.97,
+          "quote": "with the differences between major and minor intervals"
+        },
+        {
+          "segment_id": 19,
+          "start": 118.97,
+          "end": 122.75,
+          "quote": "or perfect fifths versus diminished fifths."
+        },
+        {
+          "segment_id": 20,
+          "start": 122.75,
+          "end": 124.53,
+          "quote": "That's not part of this particular course."
+        },
+        {
+          "segment_id": 21,
+          "start": 124.83,
+          "end": 127.31,
+          "quote": "We're just going to play our seconds and fifths"
+        },
+        {
+          "segment_id": 22,
+          "start": 127.31,
+          "end": 129.91,
+          "quote": "and fourths and sevenths on the white keys only"
+        },
+        {
+          "segment_id": 23,
+          "start": 129.91,
+          "end": 132.57,
+          "quote": "and repeat the same drills we've been doing."
+        },
+        {
+          "segment_id": 31,
+          "start": 159.51,
+          "end": 161.79,
+          "quote": "Just do your fifths on the white tones,"
+        },
+        {
+          "segment_id": 32,
+          "start": 161.87,
+          "end": 163.71,
+          "quote": "and you already know how to do these exercises."
+        },
+        {
+          "segment_id": 33,
+          "start": 164.57,
+          "end": 166.89,
+          "quote": "So that's your assignment for solo keyboards."
+        }
+      ],
+      "prerequisites": [
+        "master-class-08 thirds and master-class-09 sixths: ascending, descending, then strict harmonic identification; loose harmonic assistance if needed."
+      ],
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval."
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ],
+      "info": {
+        "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 84.79,
+            "end": 93.81,
+            "description": "White seconds — ascending melodic — assignment context and practice guidance (source segments 10–11)."
+          },
+          {
+            "start": 95.59,
+            "end": 105.61,
+            "description": "White seconds — ascending melodic — assignment context and practice guidance (source segments 13)."
+          },
+          {
+            "start": 109.01,
+            "end": 111.07,
+            "description": "White seconds — ascending melodic — completion or progression guidance (source segments 15)."
+          },
+          {
+            "start": 113.45,
+            "end": 132.57,
+            "description": "White seconds — ascending melodic — instructions and/or worked examples (source segments 17–23)."
+          },
+          {
+            "start": 159.51,
+            "end": 166.89,
+            "description": "White seconds — ascending melodic — instructions and/or worked examples (source segments 31–33)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p02",
+      "name": "White seconds — descending melodic",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify the two pitches of a white-key interval",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "materials": {
+        "pitch_collection": "C-major white keys only",
+        "interval": "diatonic second",
+        "register": null
+      },
+      "presentation": "descending melodic interval chosen without looking, as in preceding lessons.",
+      "response": "Name pitches in played order for melodic, bottom-up for harmonic; do not replace naming with singing.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 10,
+          "start": 84.79,
+          "end": 89.39,
+          "quote": "All the same drills we've been doing with our sixes and that we also did with our thirds."
+        },
+        {
+          "segment_id": 11,
+          "start": 89.87,
+          "end": 93.81,
+          "quote": "Now we're going to do these same drills with the following intervals."
+        },
+        {
+          "segment_id": 13,
+          "start": 95.59,
+          "end": 105.61,
+          "quote": "We're going to do our white seconds, our white fifths, our white fourths, and our white sevenths."
+        },
+        {
+          "segment_id": 15,
+          "start": 109.01,
+          "end": 111.07,
+          "quote": "We'll do one verification round for each."
+        },
+        {
+          "segment_id": 17,
+          "start": 113.45,
+          "end": 115.65,
+          "quote": "And again, we're not going to concern ourselves"
+        },
+        {
+          "segment_id": 18,
+          "start": 115.65,
+          "end": 118.97,
+          "quote": "with the differences between major and minor intervals"
+        },
+        {
+          "segment_id": 19,
+          "start": 118.97,
+          "end": 122.75,
+          "quote": "or perfect fifths versus diminished fifths."
+        },
+        {
+          "segment_id": 20,
+          "start": 122.75,
+          "end": 124.53,
+          "quote": "That's not part of this particular course."
+        },
+        {
+          "segment_id": 21,
+          "start": 124.83,
+          "end": 127.31,
+          "quote": "We're just going to play our seconds and fifths"
+        },
+        {
+          "segment_id": 22,
+          "start": 127.31,
+          "end": 129.91,
+          "quote": "and fourths and sevenths on the white keys only"
+        },
+        {
+          "segment_id": 23,
+          "start": 129.91,
+          "end": 132.57,
+          "quote": "and repeat the same drills we've been doing."
+        },
+        {
+          "segment_id": 31,
+          "start": 159.51,
+          "end": 161.79,
+          "quote": "Just do your fifths on the white tones,"
+        },
+        {
+          "segment_id": 32,
+          "start": 161.87,
+          "end": 163.71,
+          "quote": "and you already know how to do these exercises."
+        },
+        {
+          "segment_id": 33,
+          "start": 164.57,
+          "end": 166.89,
+          "quote": "So that's your assignment for solo keyboards."
+        }
+      ],
+      "prerequisites": [
+        "master-class-08 thirds and master-class-09 sixths: ascending, descending, then strict harmonic identification; loose harmonic assistance if needed."
+      ],
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval."
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ],
+      "info": {
+        "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 84.79,
+            "end": 93.81,
+            "description": "White seconds — descending melodic — assignment context and practice guidance (source segments 10–11)."
+          },
+          {
+            "start": 95.59,
+            "end": 105.61,
+            "description": "White seconds — descending melodic — assignment context and practice guidance (source segments 13)."
+          },
+          {
+            "start": 109.01,
+            "end": 111.07,
+            "description": "White seconds — descending melodic — completion or progression guidance (source segments 15)."
+          },
+          {
+            "start": 113.45,
+            "end": 132.57,
+            "description": "White seconds — descending melodic — instructions and/or worked examples (source segments 17–23)."
+          },
+          {
+            "start": 159.51,
+            "end": 166.89,
+            "description": "White seconds — descending melodic — instructions and/or worked examples (source segments 31–33)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p03",
+      "name": "White seconds — strict harmonic",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify the two pitches of a white-key interval",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "materials": {
+        "pitch_collection": "C-major white keys only",
+        "interval": "diatonic second",
+        "register": null
+      },
+      "presentation": "strict harmonic interval chosen without looking, as in preceding lessons.",
+      "response": "Name pitches in played order for melodic, bottom-up for harmonic; do not replace naming with singing.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 10,
+          "start": 84.79,
+          "end": 89.39,
+          "quote": "All the same drills we've been doing with our sixes and that we also did with our thirds."
+        },
+        {
+          "segment_id": 11,
+          "start": 89.87,
+          "end": 93.81,
+          "quote": "Now we're going to do these same drills with the following intervals."
+        },
+        {
+          "segment_id": 13,
+          "start": 95.59,
+          "end": 105.61,
+          "quote": "We're going to do our white seconds, our white fifths, our white fourths, and our white sevenths."
+        },
+        {
+          "segment_id": 15,
+          "start": 109.01,
+          "end": 111.07,
+          "quote": "We'll do one verification round for each."
+        },
+        {
+          "segment_id": 17,
+          "start": 113.45,
+          "end": 115.65,
+          "quote": "And again, we're not going to concern ourselves"
+        },
+        {
+          "segment_id": 18,
+          "start": 115.65,
+          "end": 118.97,
+          "quote": "with the differences between major and minor intervals"
+        },
+        {
+          "segment_id": 19,
+          "start": 118.97,
+          "end": 122.75,
+          "quote": "or perfect fifths versus diminished fifths."
+        },
+        {
+          "segment_id": 20,
+          "start": 122.75,
+          "end": 124.53,
+          "quote": "That's not part of this particular course."
+        },
+        {
+          "segment_id": 21,
+          "start": 124.83,
+          "end": 127.31,
+          "quote": "We're just going to play our seconds and fifths"
+        },
+        {
+          "segment_id": 22,
+          "start": 127.31,
+          "end": 129.91,
+          "quote": "and fourths and sevenths on the white keys only"
+        },
+        {
+          "segment_id": 23,
+          "start": 129.91,
+          "end": 132.57,
+          "quote": "and repeat the same drills we've been doing."
+        },
+        {
+          "segment_id": 31,
+          "start": 159.51,
+          "end": 161.79,
+          "quote": "Just do your fifths on the white tones,"
+        },
+        {
+          "segment_id": 32,
+          "start": 161.87,
+          "end": 163.71,
+          "quote": "and you already know how to do these exercises."
+        },
+        {
+          "segment_id": 33,
+          "start": 164.57,
+          "end": 166.89,
+          "quote": "So that's your assignment for solo keyboards."
+        }
+      ],
+      "prerequisites": [
+        "master-class-08 thirds and master-class-09 sixths: ascending, descending, then strict harmonic identification; loose harmonic assistance if needed."
+      ],
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval."
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ],
+      "info": {
+        "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 84.79,
+            "end": 93.81,
+            "description": "White seconds — strict harmonic — assignment context and practice guidance (source segments 10–11)."
+          },
+          {
+            "start": 95.59,
+            "end": 105.61,
+            "description": "White seconds — strict harmonic — assignment context and practice guidance (source segments 13)."
+          },
+          {
+            "start": 109.01,
+            "end": 111.07,
+            "description": "White seconds — strict harmonic — completion or progression guidance (source segments 15)."
+          },
+          {
+            "start": 113.45,
+            "end": 132.57,
+            "description": "White seconds — strict harmonic — instructions and/or worked examples (source segments 17–23)."
+          },
+          {
+            "start": 159.51,
+            "end": 166.89,
+            "description": "White seconds — strict harmonic — instructions and/or worked examples (source segments 31–33)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p04",
+      "name": "White fifths — ascending melodic",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify the two pitches of a white-key interval",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "materials": {
+        "pitch_collection": "C-major white keys only",
+        "interval": "diatonic fifth",
+        "register": null
+      },
+      "presentation": "ascending melodic interval chosen without looking, as in preceding lessons.",
+      "response": "Name pitches in played order for melodic, bottom-up for harmonic; do not replace naming with singing.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 10,
+          "start": 84.79,
+          "end": 89.39,
+          "quote": "All the same drills we've been doing with our sixes and that we also did with our thirds."
+        },
+        {
+          "segment_id": 11,
+          "start": 89.87,
+          "end": 93.81,
+          "quote": "Now we're going to do these same drills with the following intervals."
+        },
+        {
+          "segment_id": 13,
+          "start": 95.59,
+          "end": 105.61,
+          "quote": "We're going to do our white seconds, our white fifths, our white fourths, and our white sevenths."
+        },
+        {
+          "segment_id": 15,
+          "start": 109.01,
+          "end": 111.07,
+          "quote": "We'll do one verification round for each."
+        },
+        {
+          "segment_id": 17,
+          "start": 113.45,
+          "end": 115.65,
+          "quote": "And again, we're not going to concern ourselves"
+        },
+        {
+          "segment_id": 18,
+          "start": 115.65,
+          "end": 118.97,
+          "quote": "with the differences between major and minor intervals"
+        },
+        {
+          "segment_id": 19,
+          "start": 118.97,
+          "end": 122.75,
+          "quote": "or perfect fifths versus diminished fifths."
+        },
+        {
+          "segment_id": 20,
+          "start": 122.75,
+          "end": 124.53,
+          "quote": "That's not part of this particular course."
+        },
+        {
+          "segment_id": 21,
+          "start": 124.83,
+          "end": 127.31,
+          "quote": "We're just going to play our seconds and fifths"
+        },
+        {
+          "segment_id": 22,
+          "start": 127.31,
+          "end": 129.91,
+          "quote": "and fourths and sevenths on the white keys only"
+        },
+        {
+          "segment_id": 23,
+          "start": 129.91,
+          "end": 132.57,
+          "quote": "and repeat the same drills we've been doing."
+        },
+        {
+          "segment_id": 31,
+          "start": 159.51,
+          "end": 161.79,
+          "quote": "Just do your fifths on the white tones,"
+        },
+        {
+          "segment_id": 32,
+          "start": 161.87,
+          "end": 163.71,
+          "quote": "and you already know how to do these exercises."
+        },
+        {
+          "segment_id": 33,
+          "start": 164.57,
+          "end": 166.89,
+          "quote": "So that's your assignment for solo keyboards."
+        },
+        {
+          "segment_id": 24,
+          "start": 133.59,
+          "end": 135.23,
+          "quote": "When you get to your fifths, though,"
+        },
+        {
+          "segment_id": 25,
+          "start": 135.23,
+          "end": 144.14,
+          "quote": "you're going to notice when you get to B and F,"
+        },
+        {
+          "segment_id": 26,
+          "start": 144.76,
+          "end": 148.0,
+          "quote": "it's going to sound a little funny compared to the other fifths."
+        },
+        {
+          "segment_id": 27,
+          "start": 148.0,
+          "end": 148.68,
+          "quote": "That's fine."
+        },
+        {
+          "segment_id": 28,
+          "start": 149.16,
+          "end": 152.2,
+          "quote": "This is a fifth, this B and F,"
+        },
+        {
+          "segment_id": 29,
+          "start": 152.36,
+          "end": 158.07,
+          "quote": "but it's a different kind of fifth than all the other fifths you'll be using."
+        },
+        {
+          "segment_id": 30,
+          "start": 158.25,
+          "end": 159.43,
+          "quote": "But don't worry about that."
+        }
+      ],
+      "prerequisites": [
+        "master-class-08 thirds and master-class-09 sixths: ascending, descending, then strict harmonic identification; loose harmonic assistance if needed."
+      ],
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval.",
+        "Keep B–F in the fifths assignment; do not filter it out as a diminished fifth."
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ],
+      "info": {
+        "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 84.79,
+            "end": 93.81,
+            "description": "White fifths — ascending melodic — assignment context and practice guidance (source segments 10–11)."
+          },
+          {
+            "start": 95.59,
+            "end": 105.61,
+            "description": "White fifths — ascending melodic — assignment context and practice guidance (source segments 13)."
+          },
+          {
+            "start": 109.01,
+            "end": 111.07,
+            "description": "White fifths — ascending melodic — completion or progression guidance (source segments 15)."
+          },
+          {
+            "start": 113.45,
+            "end": 166.89,
+            "description": "White fifths — ascending melodic — instructions and/or worked examples, correction or recall guidance (source segments 17–33)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p05",
+      "name": "White fifths — descending melodic",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify the two pitches of a white-key interval",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "materials": {
+        "pitch_collection": "C-major white keys only",
+        "interval": "diatonic fifth",
+        "register": null
+      },
+      "presentation": "descending melodic interval chosen without looking, as in preceding lessons.",
+      "response": "Name pitches in played order for melodic, bottom-up for harmonic; do not replace naming with singing.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 10,
+          "start": 84.79,
+          "end": 89.39,
+          "quote": "All the same drills we've been doing with our sixes and that we also did with our thirds."
+        },
+        {
+          "segment_id": 11,
+          "start": 89.87,
+          "end": 93.81,
+          "quote": "Now we're going to do these same drills with the following intervals."
+        },
+        {
+          "segment_id": 13,
+          "start": 95.59,
+          "end": 105.61,
+          "quote": "We're going to do our white seconds, our white fifths, our white fourths, and our white sevenths."
+        },
+        {
+          "segment_id": 15,
+          "start": 109.01,
+          "end": 111.07,
+          "quote": "We'll do one verification round for each."
+        },
+        {
+          "segment_id": 17,
+          "start": 113.45,
+          "end": 115.65,
+          "quote": "And again, we're not going to concern ourselves"
+        },
+        {
+          "segment_id": 18,
+          "start": 115.65,
+          "end": 118.97,
+          "quote": "with the differences between major and minor intervals"
+        },
+        {
+          "segment_id": 19,
+          "start": 118.97,
+          "end": 122.75,
+          "quote": "or perfect fifths versus diminished fifths."
+        },
+        {
+          "segment_id": 20,
+          "start": 122.75,
+          "end": 124.53,
+          "quote": "That's not part of this particular course."
+        },
+        {
+          "segment_id": 21,
+          "start": 124.83,
+          "end": 127.31,
+          "quote": "We're just going to play our seconds and fifths"
+        },
+        {
+          "segment_id": 22,
+          "start": 127.31,
+          "end": 129.91,
+          "quote": "and fourths and sevenths on the white keys only"
+        },
+        {
+          "segment_id": 23,
+          "start": 129.91,
+          "end": 132.57,
+          "quote": "and repeat the same drills we've been doing."
+        },
+        {
+          "segment_id": 31,
+          "start": 159.51,
+          "end": 161.79,
+          "quote": "Just do your fifths on the white tones,"
+        },
+        {
+          "segment_id": 32,
+          "start": 161.87,
+          "end": 163.71,
+          "quote": "and you already know how to do these exercises."
+        },
+        {
+          "segment_id": 33,
+          "start": 164.57,
+          "end": 166.89,
+          "quote": "So that's your assignment for solo keyboards."
+        },
+        {
+          "segment_id": 24,
+          "start": 133.59,
+          "end": 135.23,
+          "quote": "When you get to your fifths, though,"
+        },
+        {
+          "segment_id": 25,
+          "start": 135.23,
+          "end": 144.14,
+          "quote": "you're going to notice when you get to B and F,"
+        },
+        {
+          "segment_id": 26,
+          "start": 144.76,
+          "end": 148.0,
+          "quote": "it's going to sound a little funny compared to the other fifths."
+        },
+        {
+          "segment_id": 27,
+          "start": 148.0,
+          "end": 148.68,
+          "quote": "That's fine."
+        },
+        {
+          "segment_id": 28,
+          "start": 149.16,
+          "end": 152.2,
+          "quote": "This is a fifth, this B and F,"
+        },
+        {
+          "segment_id": 29,
+          "start": 152.36,
+          "end": 158.07,
+          "quote": "but it's a different kind of fifth than all the other fifths you'll be using."
+        },
+        {
+          "segment_id": 30,
+          "start": 158.25,
+          "end": 159.43,
+          "quote": "But don't worry about that."
+        }
+      ],
+      "prerequisites": [
+        "master-class-08 thirds and master-class-09 sixths: ascending, descending, then strict harmonic identification; loose harmonic assistance if needed."
+      ],
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval.",
+        "Keep B–F in the fifths assignment; do not filter it out as a diminished fifth."
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ],
+      "info": {
+        "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 84.79,
+            "end": 93.81,
+            "description": "White fifths — descending melodic — assignment context and practice guidance (source segments 10–11)."
+          },
+          {
+            "start": 95.59,
+            "end": 105.61,
+            "description": "White fifths — descending melodic — assignment context and practice guidance (source segments 13)."
+          },
+          {
+            "start": 109.01,
+            "end": 111.07,
+            "description": "White fifths — descending melodic — completion or progression guidance (source segments 15)."
+          },
+          {
+            "start": 113.45,
+            "end": 166.89,
+            "description": "White fifths — descending melodic — instructions and/or worked examples, correction or recall guidance (source segments 17–33)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p06",
+      "name": "White fifths — strict harmonic",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify the two pitches of a white-key interval",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "materials": {
+        "pitch_collection": "C-major white keys only",
+        "interval": "diatonic fifth",
+        "register": null
+      },
+      "presentation": "strict harmonic interval chosen without looking, as in preceding lessons.",
+      "response": "Name pitches in played order for melodic, bottom-up for harmonic; do not replace naming with singing.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 10,
+          "start": 84.79,
+          "end": 89.39,
+          "quote": "All the same drills we've been doing with our sixes and that we also did with our thirds."
+        },
+        {
+          "segment_id": 11,
+          "start": 89.87,
+          "end": 93.81,
+          "quote": "Now we're going to do these same drills with the following intervals."
+        },
+        {
+          "segment_id": 13,
+          "start": 95.59,
+          "end": 105.61,
+          "quote": "We're going to do our white seconds, our white fifths, our white fourths, and our white sevenths."
+        },
+        {
+          "segment_id": 15,
+          "start": 109.01,
+          "end": 111.07,
+          "quote": "We'll do one verification round for each."
+        },
+        {
+          "segment_id": 17,
+          "start": 113.45,
+          "end": 115.65,
+          "quote": "And again, we're not going to concern ourselves"
+        },
+        {
+          "segment_id": 18,
+          "start": 115.65,
+          "end": 118.97,
+          "quote": "with the differences between major and minor intervals"
+        },
+        {
+          "segment_id": 19,
+          "start": 118.97,
+          "end": 122.75,
+          "quote": "or perfect fifths versus diminished fifths."
+        },
+        {
+          "segment_id": 20,
+          "start": 122.75,
+          "end": 124.53,
+          "quote": "That's not part of this particular course."
+        },
+        {
+          "segment_id": 21,
+          "start": 124.83,
+          "end": 127.31,
+          "quote": "We're just going to play our seconds and fifths"
+        },
+        {
+          "segment_id": 22,
+          "start": 127.31,
+          "end": 129.91,
+          "quote": "and fourths and sevenths on the white keys only"
+        },
+        {
+          "segment_id": 23,
+          "start": 129.91,
+          "end": 132.57,
+          "quote": "and repeat the same drills we've been doing."
+        },
+        {
+          "segment_id": 31,
+          "start": 159.51,
+          "end": 161.79,
+          "quote": "Just do your fifths on the white tones,"
+        },
+        {
+          "segment_id": 32,
+          "start": 161.87,
+          "end": 163.71,
+          "quote": "and you already know how to do these exercises."
+        },
+        {
+          "segment_id": 33,
+          "start": 164.57,
+          "end": 166.89,
+          "quote": "So that's your assignment for solo keyboards."
+        },
+        {
+          "segment_id": 24,
+          "start": 133.59,
+          "end": 135.23,
+          "quote": "When you get to your fifths, though,"
+        },
+        {
+          "segment_id": 25,
+          "start": 135.23,
+          "end": 144.14,
+          "quote": "you're going to notice when you get to B and F,"
+        },
+        {
+          "segment_id": 26,
+          "start": 144.76,
+          "end": 148.0,
+          "quote": "it's going to sound a little funny compared to the other fifths."
+        },
+        {
+          "segment_id": 27,
+          "start": 148.0,
+          "end": 148.68,
+          "quote": "That's fine."
+        },
+        {
+          "segment_id": 28,
+          "start": 149.16,
+          "end": 152.2,
+          "quote": "This is a fifth, this B and F,"
+        },
+        {
+          "segment_id": 29,
+          "start": 152.36,
+          "end": 158.07,
+          "quote": "but it's a different kind of fifth than all the other fifths you'll be using."
+        },
+        {
+          "segment_id": 30,
+          "start": 158.25,
+          "end": 159.43,
+          "quote": "But don't worry about that."
+        }
+      ],
+      "prerequisites": [
+        "master-class-08 thirds and master-class-09 sixths: ascending, descending, then strict harmonic identification; loose harmonic assistance if needed."
+      ],
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval.",
+        "Keep B–F in the fifths assignment; do not filter it out as a diminished fifth."
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ],
+      "info": {
+        "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 84.79,
+            "end": 93.81,
+            "description": "White fifths — strict harmonic — assignment context and practice guidance (source segments 10–11)."
+          },
+          {
+            "start": 95.59,
+            "end": 105.61,
+            "description": "White fifths — strict harmonic — assignment context and practice guidance (source segments 13)."
+          },
+          {
+            "start": 109.01,
+            "end": 111.07,
+            "description": "White fifths — strict harmonic — completion or progression guidance (source segments 15)."
+          },
+          {
+            "start": 113.45,
+            "end": 166.89,
+            "description": "White fifths — strict harmonic — instructions and/or worked examples, correction or recall guidance (source segments 17–33)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p07",
+      "name": "White fourths — ascending melodic",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify the two pitches of a white-key interval",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "materials": {
+        "pitch_collection": "C-major white keys only",
+        "interval": "diatonic fourth",
+        "register": null
+      },
+      "presentation": "ascending melodic interval chosen without looking, as in preceding lessons.",
+      "response": "Name pitches in played order for melodic, bottom-up for harmonic; do not replace naming with singing.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 10,
+          "start": 84.79,
+          "end": 89.39,
+          "quote": "All the same drills we've been doing with our sixes and that we also did with our thirds."
+        },
+        {
+          "segment_id": 11,
+          "start": 89.87,
+          "end": 93.81,
+          "quote": "Now we're going to do these same drills with the following intervals."
+        },
+        {
+          "segment_id": 13,
+          "start": 95.59,
+          "end": 105.61,
+          "quote": "We're going to do our white seconds, our white fifths, our white fourths, and our white sevenths."
+        },
+        {
+          "segment_id": 15,
+          "start": 109.01,
+          "end": 111.07,
+          "quote": "We'll do one verification round for each."
+        },
+        {
+          "segment_id": 17,
+          "start": 113.45,
+          "end": 115.65,
+          "quote": "And again, we're not going to concern ourselves"
+        },
+        {
+          "segment_id": 18,
+          "start": 115.65,
+          "end": 118.97,
+          "quote": "with the differences between major and minor intervals"
+        },
+        {
+          "segment_id": 19,
+          "start": 118.97,
+          "end": 122.75,
+          "quote": "or perfect fifths versus diminished fifths."
+        },
+        {
+          "segment_id": 20,
+          "start": 122.75,
+          "end": 124.53,
+          "quote": "That's not part of this particular course."
+        },
+        {
+          "segment_id": 21,
+          "start": 124.83,
+          "end": 127.31,
+          "quote": "We're just going to play our seconds and fifths"
+        },
+        {
+          "segment_id": 22,
+          "start": 127.31,
+          "end": 129.91,
+          "quote": "and fourths and sevenths on the white keys only"
+        },
+        {
+          "segment_id": 23,
+          "start": 129.91,
+          "end": 132.57,
+          "quote": "and repeat the same drills we've been doing."
+        },
+        {
+          "segment_id": 31,
+          "start": 159.51,
+          "end": 161.79,
+          "quote": "Just do your fifths on the white tones,"
+        },
+        {
+          "segment_id": 32,
+          "start": 161.87,
+          "end": 163.71,
+          "quote": "and you already know how to do these exercises."
+        },
+        {
+          "segment_id": 33,
+          "start": 164.57,
+          "end": 166.89,
+          "quote": "So that's your assignment for solo keyboards."
+        }
+      ],
+      "prerequisites": [
+        "master-class-08 thirds and master-class-09 sixths: ascending, descending, then strict harmonic identification; loose harmonic assistance if needed."
+      ],
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval."
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ],
+      "info": {
+        "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 84.79,
+            "end": 93.81,
+            "description": "White fourths — ascending melodic — assignment context and practice guidance (source segments 10–11)."
+          },
+          {
+            "start": 95.59,
+            "end": 105.61,
+            "description": "White fourths — ascending melodic — assignment context and practice guidance (source segments 13)."
+          },
+          {
+            "start": 109.01,
+            "end": 111.07,
+            "description": "White fourths — ascending melodic — completion or progression guidance (source segments 15)."
+          },
+          {
+            "start": 113.45,
+            "end": 132.57,
+            "description": "White fourths — ascending melodic — instructions and/or worked examples (source segments 17–23)."
+          },
+          {
+            "start": 159.51,
+            "end": 166.89,
+            "description": "White fourths — ascending melodic — instructions and/or worked examples (source segments 31–33)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p08",
+      "name": "White fourths — descending melodic",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify the two pitches of a white-key interval",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "materials": {
+        "pitch_collection": "C-major white keys only",
+        "interval": "diatonic fourth",
+        "register": null
+      },
+      "presentation": "descending melodic interval chosen without looking, as in preceding lessons.",
+      "response": "Name pitches in played order for melodic, bottom-up for harmonic; do not replace naming with singing.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 10,
+          "start": 84.79,
+          "end": 89.39,
+          "quote": "All the same drills we've been doing with our sixes and that we also did with our thirds."
+        },
+        {
+          "segment_id": 11,
+          "start": 89.87,
+          "end": 93.81,
+          "quote": "Now we're going to do these same drills with the following intervals."
+        },
+        {
+          "segment_id": 13,
+          "start": 95.59,
+          "end": 105.61,
+          "quote": "We're going to do our white seconds, our white fifths, our white fourths, and our white sevenths."
+        },
+        {
+          "segment_id": 15,
+          "start": 109.01,
+          "end": 111.07,
+          "quote": "We'll do one verification round for each."
+        },
+        {
+          "segment_id": 17,
+          "start": 113.45,
+          "end": 115.65,
+          "quote": "And again, we're not going to concern ourselves"
+        },
+        {
+          "segment_id": 18,
+          "start": 115.65,
+          "end": 118.97,
+          "quote": "with the differences between major and minor intervals"
+        },
+        {
+          "segment_id": 19,
+          "start": 118.97,
+          "end": 122.75,
+          "quote": "or perfect fifths versus diminished fifths."
+        },
+        {
+          "segment_id": 20,
+          "start": 122.75,
+          "end": 124.53,
+          "quote": "That's not part of this particular course."
+        },
+        {
+          "segment_id": 21,
+          "start": 124.83,
+          "end": 127.31,
+          "quote": "We're just going to play our seconds and fifths"
+        },
+        {
+          "segment_id": 22,
+          "start": 127.31,
+          "end": 129.91,
+          "quote": "and fourths and sevenths on the white keys only"
+        },
+        {
+          "segment_id": 23,
+          "start": 129.91,
+          "end": 132.57,
+          "quote": "and repeat the same drills we've been doing."
+        },
+        {
+          "segment_id": 31,
+          "start": 159.51,
+          "end": 161.79,
+          "quote": "Just do your fifths on the white tones,"
+        },
+        {
+          "segment_id": 32,
+          "start": 161.87,
+          "end": 163.71,
+          "quote": "and you already know how to do these exercises."
+        },
+        {
+          "segment_id": 33,
+          "start": 164.57,
+          "end": 166.89,
+          "quote": "So that's your assignment for solo keyboards."
+        }
+      ],
+      "prerequisites": [
+        "master-class-08 thirds and master-class-09 sixths: ascending, descending, then strict harmonic identification; loose harmonic assistance if needed."
+      ],
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval."
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ],
+      "info": {
+        "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 84.79,
+            "end": 93.81,
+            "description": "White fourths — descending melodic — assignment context and practice guidance (source segments 10–11)."
+          },
+          {
+            "start": 95.59,
+            "end": 105.61,
+            "description": "White fourths — descending melodic — assignment context and practice guidance (source segments 13)."
+          },
+          {
+            "start": 109.01,
+            "end": 111.07,
+            "description": "White fourths — descending melodic — completion or progression guidance (source segments 15)."
+          },
+          {
+            "start": 113.45,
+            "end": 132.57,
+            "description": "White fourths — descending melodic — instructions and/or worked examples (source segments 17–23)."
+          },
+          {
+            "start": 159.51,
+            "end": 166.89,
+            "description": "White fourths — descending melodic — instructions and/or worked examples (source segments 31–33)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p09",
+      "name": "White fourths — strict harmonic",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify the two pitches of a white-key interval",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "materials": {
+        "pitch_collection": "C-major white keys only",
+        "interval": "diatonic fourth",
+        "register": null
+      },
+      "presentation": "strict harmonic interval chosen without looking, as in preceding lessons.",
+      "response": "Name pitches in played order for melodic, bottom-up for harmonic; do not replace naming with singing.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 10,
+          "start": 84.79,
+          "end": 89.39,
+          "quote": "All the same drills we've been doing with our sixes and that we also did with our thirds."
+        },
+        {
+          "segment_id": 11,
+          "start": 89.87,
+          "end": 93.81,
+          "quote": "Now we're going to do these same drills with the following intervals."
+        },
+        {
+          "segment_id": 13,
+          "start": 95.59,
+          "end": 105.61,
+          "quote": "We're going to do our white seconds, our white fifths, our white fourths, and our white sevenths."
+        },
+        {
+          "segment_id": 15,
+          "start": 109.01,
+          "end": 111.07,
+          "quote": "We'll do one verification round for each."
+        },
+        {
+          "segment_id": 17,
+          "start": 113.45,
+          "end": 115.65,
+          "quote": "And again, we're not going to concern ourselves"
+        },
+        {
+          "segment_id": 18,
+          "start": 115.65,
+          "end": 118.97,
+          "quote": "with the differences between major and minor intervals"
+        },
+        {
+          "segment_id": 19,
+          "start": 118.97,
+          "end": 122.75,
+          "quote": "or perfect fifths versus diminished fifths."
+        },
+        {
+          "segment_id": 20,
+          "start": 122.75,
+          "end": 124.53,
+          "quote": "That's not part of this particular course."
+        },
+        {
+          "segment_id": 21,
+          "start": 124.83,
+          "end": 127.31,
+          "quote": "We're just going to play our seconds and fifths"
+        },
+        {
+          "segment_id": 22,
+          "start": 127.31,
+          "end": 129.91,
+          "quote": "and fourths and sevenths on the white keys only"
+        },
+        {
+          "segment_id": 23,
+          "start": 129.91,
+          "end": 132.57,
+          "quote": "and repeat the same drills we've been doing."
+        },
+        {
+          "segment_id": 31,
+          "start": 159.51,
+          "end": 161.79,
+          "quote": "Just do your fifths on the white tones,"
+        },
+        {
+          "segment_id": 32,
+          "start": 161.87,
+          "end": 163.71,
+          "quote": "and you already know how to do these exercises."
+        },
+        {
+          "segment_id": 33,
+          "start": 164.57,
+          "end": 166.89,
+          "quote": "So that's your assignment for solo keyboards."
+        }
+      ],
+      "prerequisites": [
+        "master-class-08 thirds and master-class-09 sixths: ascending, descending, then strict harmonic identification; loose harmonic assistance if needed."
+      ],
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval."
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ],
+      "info": {
+        "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 84.79,
+            "end": 93.81,
+            "description": "White fourths — strict harmonic — assignment context and practice guidance (source segments 10–11)."
+          },
+          {
+            "start": 95.59,
+            "end": 105.61,
+            "description": "White fourths — strict harmonic — assignment context and practice guidance (source segments 13)."
+          },
+          {
+            "start": 109.01,
+            "end": 111.07,
+            "description": "White fourths — strict harmonic — completion or progression guidance (source segments 15)."
+          },
+          {
+            "start": 113.45,
+            "end": 132.57,
+            "description": "White fourths — strict harmonic — instructions and/or worked examples (source segments 17–23)."
+          },
+          {
+            "start": 159.51,
+            "end": 166.89,
+            "description": "White fourths — strict harmonic — instructions and/or worked examples (source segments 31–33)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p10",
+      "name": "White sevenths — ascending melodic",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify the two pitches of a white-key interval",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "materials": {
+        "pitch_collection": "C-major white keys only",
+        "interval": "diatonic seventh",
+        "register": null
+      },
+      "presentation": "ascending melodic interval chosen without looking, as in preceding lessons.",
+      "response": "Name pitches in played order for melodic, bottom-up for harmonic; do not replace naming with singing.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 10,
+          "start": 84.79,
+          "end": 89.39,
+          "quote": "All the same drills we've been doing with our sixes and that we also did with our thirds."
+        },
+        {
+          "segment_id": 11,
+          "start": 89.87,
+          "end": 93.81,
+          "quote": "Now we're going to do these same drills with the following intervals."
+        },
+        {
+          "segment_id": 13,
+          "start": 95.59,
+          "end": 105.61,
+          "quote": "We're going to do our white seconds, our white fifths, our white fourths, and our white sevenths."
+        },
+        {
+          "segment_id": 15,
+          "start": 109.01,
+          "end": 111.07,
+          "quote": "We'll do one verification round for each."
+        },
+        {
+          "segment_id": 17,
+          "start": 113.45,
+          "end": 115.65,
+          "quote": "And again, we're not going to concern ourselves"
+        },
+        {
+          "segment_id": 18,
+          "start": 115.65,
+          "end": 118.97,
+          "quote": "with the differences between major and minor intervals"
+        },
+        {
+          "segment_id": 19,
+          "start": 118.97,
+          "end": 122.75,
+          "quote": "or perfect fifths versus diminished fifths."
+        },
+        {
+          "segment_id": 20,
+          "start": 122.75,
+          "end": 124.53,
+          "quote": "That's not part of this particular course."
+        },
+        {
+          "segment_id": 21,
+          "start": 124.83,
+          "end": 127.31,
+          "quote": "We're just going to play our seconds and fifths"
+        },
+        {
+          "segment_id": 22,
+          "start": 127.31,
+          "end": 129.91,
+          "quote": "and fourths and sevenths on the white keys only"
+        },
+        {
+          "segment_id": 23,
+          "start": 129.91,
+          "end": 132.57,
+          "quote": "and repeat the same drills we've been doing."
+        },
+        {
+          "segment_id": 31,
+          "start": 159.51,
+          "end": 161.79,
+          "quote": "Just do your fifths on the white tones,"
+        },
+        {
+          "segment_id": 32,
+          "start": 161.87,
+          "end": 163.71,
+          "quote": "and you already know how to do these exercises."
+        },
+        {
+          "segment_id": 33,
+          "start": 164.57,
+          "end": 166.89,
+          "quote": "So that's your assignment for solo keyboards."
+        }
+      ],
+      "prerequisites": [
+        "master-class-08 thirds and master-class-09 sixths: ascending, descending, then strict harmonic identification; loose harmonic assistance if needed."
+      ],
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval."
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ],
+      "info": {
+        "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 84.79,
+            "end": 93.81,
+            "description": "White sevenths — ascending melodic — assignment context and practice guidance (source segments 10–11)."
+          },
+          {
+            "start": 95.59,
+            "end": 105.61,
+            "description": "White sevenths — ascending melodic — assignment context and practice guidance (source segments 13)."
+          },
+          {
+            "start": 109.01,
+            "end": 111.07,
+            "description": "White sevenths — ascending melodic — completion or progression guidance (source segments 15)."
+          },
+          {
+            "start": 113.45,
+            "end": 132.57,
+            "description": "White sevenths — ascending melodic — instructions and/or worked examples (source segments 17–23)."
+          },
+          {
+            "start": 159.51,
+            "end": 166.89,
+            "description": "White sevenths — ascending melodic — instructions and/or worked examples (source segments 31–33)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p11",
+      "name": "White sevenths — descending melodic",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify the two pitches of a white-key interval",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "materials": {
+        "pitch_collection": "C-major white keys only",
+        "interval": "diatonic seventh",
+        "register": null
+      },
+      "presentation": "descending melodic interval chosen without looking, as in preceding lessons.",
+      "response": "Name pitches in played order for melodic, bottom-up for harmonic; do not replace naming with singing.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 10,
+          "start": 84.79,
+          "end": 89.39,
+          "quote": "All the same drills we've been doing with our sixes and that we also did with our thirds."
+        },
+        {
+          "segment_id": 11,
+          "start": 89.87,
+          "end": 93.81,
+          "quote": "Now we're going to do these same drills with the following intervals."
+        },
+        {
+          "segment_id": 13,
+          "start": 95.59,
+          "end": 105.61,
+          "quote": "We're going to do our white seconds, our white fifths, our white fourths, and our white sevenths."
+        },
+        {
+          "segment_id": 15,
+          "start": 109.01,
+          "end": 111.07,
+          "quote": "We'll do one verification round for each."
+        },
+        {
+          "segment_id": 17,
+          "start": 113.45,
+          "end": 115.65,
+          "quote": "And again, we're not going to concern ourselves"
+        },
+        {
+          "segment_id": 18,
+          "start": 115.65,
+          "end": 118.97,
+          "quote": "with the differences between major and minor intervals"
+        },
+        {
+          "segment_id": 19,
+          "start": 118.97,
+          "end": 122.75,
+          "quote": "or perfect fifths versus diminished fifths."
+        },
+        {
+          "segment_id": 20,
+          "start": 122.75,
+          "end": 124.53,
+          "quote": "That's not part of this particular course."
+        },
+        {
+          "segment_id": 21,
+          "start": 124.83,
+          "end": 127.31,
+          "quote": "We're just going to play our seconds and fifths"
+        },
+        {
+          "segment_id": 22,
+          "start": 127.31,
+          "end": 129.91,
+          "quote": "and fourths and sevenths on the white keys only"
+        },
+        {
+          "segment_id": 23,
+          "start": 129.91,
+          "end": 132.57,
+          "quote": "and repeat the same drills we've been doing."
+        },
+        {
+          "segment_id": 31,
+          "start": 159.51,
+          "end": 161.79,
+          "quote": "Just do your fifths on the white tones,"
+        },
+        {
+          "segment_id": 32,
+          "start": 161.87,
+          "end": 163.71,
+          "quote": "and you already know how to do these exercises."
+        },
+        {
+          "segment_id": 33,
+          "start": 164.57,
+          "end": 166.89,
+          "quote": "So that's your assignment for solo keyboards."
+        }
+      ],
+      "prerequisites": [
+        "master-class-08 thirds and master-class-09 sixths: ascending, descending, then strict harmonic identification; loose harmonic assistance if needed."
+      ],
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval."
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ],
+      "info": {
+        "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 84.79,
+            "end": 93.81,
+            "description": "White sevenths — descending melodic — assignment context and practice guidance (source segments 10–11)."
+          },
+          {
+            "start": 95.59,
+            "end": 105.61,
+            "description": "White sevenths — descending melodic — assignment context and practice guidance (source segments 13)."
+          },
+          {
+            "start": 109.01,
+            "end": 111.07,
+            "description": "White sevenths — descending melodic — completion or progression guidance (source segments 15)."
+          },
+          {
+            "start": 113.45,
+            "end": 132.57,
+            "description": "White sevenths — descending melodic — instructions and/or worked examples (source segments 17–23)."
+          },
+          {
+            "start": 159.51,
+            "end": 166.89,
+            "description": "White sevenths — descending melodic — instructions and/or worked examples (source segments 31–33)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p12",
+      "name": "White sevenths — strict harmonic",
+      "relationship": "modified",
+      "audience": [
+        "solo keyboardists"
+      ],
+      "skill": "Identify the two pitches of a white-key interval",
+      "source_instructions": [
+        "Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "Use white tones only; identifying major/minor/perfect/diminished quality is not the task."
+      ],
+      "materials": {
+        "pitch_collection": "C-major white keys only",
+        "interval": "diatonic seventh",
+        "register": null
+      },
+      "presentation": "strict harmonic interval chosen without looking, as in preceding lessons.",
+      "response": "Name pitches in played order for melodic, bottom-up for harmonic; do not replace naming with singing.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 10,
+          "start": 84.79,
+          "end": 89.39,
+          "quote": "All the same drills we've been doing with our sixes and that we also did with our thirds."
+        },
+        {
+          "segment_id": 11,
+          "start": 89.87,
+          "end": 93.81,
+          "quote": "Now we're going to do these same drills with the following intervals."
+        },
+        {
+          "segment_id": 13,
+          "start": 95.59,
+          "end": 105.61,
+          "quote": "We're going to do our white seconds, our white fifths, our white fourths, and our white sevenths."
+        },
+        {
+          "segment_id": 15,
+          "start": 109.01,
+          "end": 111.07,
+          "quote": "We'll do one verification round for each."
+        },
+        {
+          "segment_id": 17,
+          "start": 113.45,
+          "end": 115.65,
+          "quote": "And again, we're not going to concern ourselves"
+        },
+        {
+          "segment_id": 18,
+          "start": 115.65,
+          "end": 118.97,
+          "quote": "with the differences between major and minor intervals"
+        },
+        {
+          "segment_id": 19,
+          "start": 118.97,
+          "end": 122.75,
+          "quote": "or perfect fifths versus diminished fifths."
+        },
+        {
+          "segment_id": 20,
+          "start": 122.75,
+          "end": 124.53,
+          "quote": "That's not part of this particular course."
+        },
+        {
+          "segment_id": 21,
+          "start": 124.83,
+          "end": 127.31,
+          "quote": "We're just going to play our seconds and fifths"
+        },
+        {
+          "segment_id": 22,
+          "start": 127.31,
+          "end": 129.91,
+          "quote": "and fourths and sevenths on the white keys only"
+        },
+        {
+          "segment_id": 23,
+          "start": 129.91,
+          "end": 132.57,
+          "quote": "and repeat the same drills we've been doing."
+        },
+        {
+          "segment_id": 31,
+          "start": 159.51,
+          "end": 161.79,
+          "quote": "Just do your fifths on the white tones,"
+        },
+        {
+          "segment_id": 32,
+          "start": 161.87,
+          "end": 163.71,
+          "quote": "and you already know how to do these exercises."
+        },
+        {
+          "segment_id": 33,
+          "start": 164.57,
+          "end": 166.89,
+          "quote": "So that's your assignment for solo keyboards."
+        }
+      ],
+      "prerequisites": [
+        "master-class-08 thirds and master-class-09 sixths: ascending, descending, then strict harmonic identification; loose harmonic assistance if needed."
+      ],
+      "implementation_decisions": [
+        "Expand same drills into three independently completed variants for each listed interval."
+      ],
+      "uncertainties": [
+        "Interval list order is given; an additional compulsory inter-interval sequence is not specified."
+      ],
+      "info": {
+        "purpose": "Identify the two pitches of a white-key interval. Repeat the same drills used for thirds and sixths, now for the listed interval.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 84.79,
+            "end": 93.81,
+            "description": "White sevenths — strict harmonic — assignment context and practice guidance (source segments 10–11)."
+          },
+          {
+            "start": 95.59,
+            "end": 105.61,
+            "description": "White sevenths — strict harmonic — assignment context and practice guidance (source segments 13)."
+          },
+          {
+            "start": 109.01,
+            "end": 111.07,
+            "description": "White sevenths — strict harmonic — completion or progression guidance (source segments 15)."
+          },
+          {
+            "start": 113.45,
+            "end": 132.57,
+            "description": "White sevenths — strict harmonic — instructions and/or worked examples (source segments 17–23)."
+          },
+          {
+            "start": 159.51,
+            "end": 166.89,
+            "description": "White sevenths — strict harmonic — instructions and/or worked examples (source segments 31–33)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p13",
+      "name": "B-major chord then any random tone",
+      "relationship": "modified",
+      "audience": [
+        "solo guitarists"
+      ],
+      "skill": "Chromatic pitch identification against a new major-chord cue",
+      "source_instructions": [
+        "Repeat the A-major drill with B major.",
+        "Return to the cue chord for each new target and correct errors as before.",
+        "Take the time needed; use all chromatic tones."
+      ],
+      "materials": {
+        "cue": "B-major chord",
+        "voicing": null,
+        "target_collection": "all chromatic tones",
+        "register": null
+      },
+      "presentation": "B-major chord then any tone.",
+      "response": "Name the target tone.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 2,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Inherited verification-round definition: master-class-06 segments 104, 108–113; current lesson supplies or continues round count.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 34,
+          "start": 167.57,
+          "end": 168.69,
+          "quote": "Now for solo guitar,"
+        },
+        {
+          "segment_id": 35,
+          "start": 168.69,
+          "end": 174.11,
+          "quote": "guitar, I'm going to lay the work on you too for now. You can repeat the very same drill"
+        },
+        {
+          "segment_id": 36,
+          "start": 174.11,
+          "end": 180.27,
+          "quote": "you did with A major and then any tone. Now we're going to do this with B major. Before"
+        },
+        {
+          "segment_id": 37,
+          "start": 180.27,
+          "end": 190.23,
+          "quote": "we had A, we'll do the same thing with B. Then we play any tone, G. We need to pass"
+        },
+        {
+          "segment_id": 38,
+          "start": 190.23,
+          "end": 195.13,
+          "quote": "two verification rounds. See, you need to do two verification rounds because you're"
+        },
+        {
+          "segment_id": 39,
+          "start": 195.13,
+          "end": 200.83,
+          "quote": "already using the so-called black notes. You're using black and white tones as"
+        },
+        {
+          "segment_id": 40,
+          "start": 200.83,
+          "end": 205.85,
+          "quote": "they would appear on the piano. So I want to make sure you're extra competent when"
+        },
+        {
+          "segment_id": 41,
+          "start": 205.85,
+          "end": 209.81,
+          "quote": "you pass these drills. The keyboard people, since they're just using the"
+        },
+        {
+          "segment_id": 42,
+          "start": 209.81,
+          "end": 215.09,
+          "quote": "white tones at this point, they only have to do one verification round. Whereas you"
+        },
+        {
+          "segment_id": 43,
+          "start": 215.09,
+          "end": 220.79,
+          "quote": "guitarists need to do two because you're using all the chromatic tones. Remember"
+        },
+        {
+          "segment_id": 45,
+          "start": 226.85,
+          "end": 228.39,
+          "quote": "So take your time with this drill."
+        },
+        {
+          "segment_id": 46,
+          "start": 228.85,
+          "end": 230.43,
+          "quote": "Don't rush this training."
+        },
+        {
+          "segment_id": 49,
+          "start": 236.79,
+          "end": 238.53,
+          "quote": "So take all the time you need."
+        },
+        {
+          "segment_id": 50,
+          "start": 238.95,
+          "end": 243.51,
+          "quote": "You can do it easily because you've already done this with the A major chord, so you can"
+        },
+        {
+          "segment_id": 51,
+          "start": 243.51,
+          "end": 245.11,
+          "quote": "certainly do it with the B major chord."
+        },
+        {
+          "segment_id": 52,
+          "start": 245.31,
+          "end": 247.75,
+          "quote": "It's just going to take you a little bit of listening, that's all."
+        }
+      ],
+      "prerequisites": [
+        "master-class-09 A-major chord drill, two verification rounds."
+      ],
+      "implementation_decisions": [],
+      "uncertainties": [
+        "No B-major voicing or target register is specified."
+      ],
+      "info": {
+        "purpose": "Chromatic pitch identification against a new major-chord cue. Repeat the A-major drill with B major.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 167.57,
+            "end": 220.79,
+            "description": "B-major chord then any random tone — instructions and/or worked examples, completion or progression guidance (source segments 34–43)."
+          },
+          {
+            "start": 226.85,
+            "end": 230.43,
+            "description": "B-major chord then any random tone — assignment context and practice guidance (source segments 45–46)."
+          },
+          {
+            "start": 236.79,
+            "end": 247.75,
+            "description": "B-major chord then any random tone — instructions and/or worked examples (source segments 49–52)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p14",
+      "name": "Ear-training meditation — non-guitar meditation participants",
+      "relationship": "modified",
+      "audience": [
+        "non-guitar meditation participants"
+      ],
+      "skill": "Aural recall and conscious singing",
+      "source_instructions": [
+        "Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+        "Attend to the tone rather than merely obtaining a correct answer; relative pitch is permitted."
+      ],
+      "materials": {
+        "tones": [
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "A"
+        ],
+        "instrument": "own instrument for checking",
+        "optional_randomization": "Cards in a hat or bowl (master-class-08 segments 123–126)"
+      },
+      "presentation": "Self-selected or randomly drawn named tone, imagined before sounding.",
+      "response": "Sing the imagined tone, then check.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 60,
+          "start": 294.33,
+          "end": 301.32,
+          "quote": "discrimination. Just keep on listening. Now for our ear training meditation, we'll"
+        },
+        {
+          "segment_id": 61,
+          "start": 301.32,
+          "end": 306.24,
+          "quote": "add the tone A to our collection. That's F sharp for the guitarist. And our team"
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 meditation; master-class-08 segments 115–131 establishes one round of 20 and the imagine–sing–check procedure."
+      ],
+      "implementation_decisions": [
+        "Expanded tone collection only from the explicitly added tone and earlier collection; no register or pitch tolerance assigned."
+      ],
+      "uncertainties": [
+        "Later lessons say continue/add a tone rather than restating the meditation round count."
+      ],
+      "info": {
+        "purpose": "Aural recall and conscious singing. Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 294.33,
+            "end": 306.24,
+            "description": "Ear-training meditation — non-guitar meditation participants — instructions and/or worked examples (source segments 60–61)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p15",
+      "name": "Ear-training meditation — guitar meditation participants",
+      "relationship": "modified",
+      "audience": [
+        "guitar meditation participants"
+      ],
+      "skill": "Aural recall and conscious singing",
+      "source_instructions": [
+        "Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+        "Attend to the tone rather than merely obtaining a correct answer; relative pitch is permitted."
+      ],
+      "materials": {
+        "tones": [
+          "A",
+          "B",
+          "C#",
+          "D",
+          "E",
+          "F#"
+        ],
+        "instrument": "own instrument for checking",
+        "optional_randomization": "Cards in a hat or bowl (master-class-08 segments 123–126)"
+      },
+      "presentation": "Self-selected or randomly drawn named tone, imagined before sounding.",
+      "response": "Sing the imagined tone, then check.",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 60,
+          "start": 294.33,
+          "end": 301.32,
+          "quote": "discrimination. Just keep on listening. Now for our ear training meditation, we'll"
+        },
+        {
+          "segment_id": 61,
+          "start": 301.32,
+          "end": 306.24,
+          "quote": "add the tone A to our collection. That's F sharp for the guitarist. And our team"
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 meditation; master-class-08 segments 115–131 establishes one round of 20 and the imagine–sing–check procedure."
+      ],
+      "implementation_decisions": [
+        "Expanded tone collection only from the explicitly added tone and earlier collection; no register or pitch tolerance assigned."
+      ],
+      "uncertainties": [
+        "Later lessons say continue/add a tone rather than restating the meditation round count."
+      ],
+      "info": {
+        "purpose": "Aural recall and conscious singing. Choose a tone, imagine its sound first, sing it, then check it on the instrument.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 294.33,
+            "end": 306.24,
+            "description": "Ear-training meditation — guitar meditation participants — instructions and/or worked examples (source segments 60–61)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p16",
+      "name": "Melodic singles — team players — C-based collection",
+      "relationship": "modified",
+      "audience": [
+        "team players — C-based collection"
+      ],
+      "skill": "Pitch identification within the current collection",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "materials": {
+        "tones": [
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "A"
+        ],
+        "tones_per_example": 1,
+        "spacing": null
+      },
+      "presentation": "Partner plays tones one after another.",
+      "response": "Name tones in the order played (continued team convention).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 61,
+          "start": 301.32,
+          "end": 306.24,
+          "quote": "add the tone A to our collection. That's F sharp for the guitarist. And our team"
+        },
+        {
+          "segment_id": 62,
+          "start": 306.24,
+          "end": 311.52,
+          "quote": "players will add these very same tones to their collections. And we'll also add"
+        },
+        {
+          "segment_id": 63,
+          "start": 311.52,
+          "end": 318.76,
+          "quote": "one more feature to our team practice. We'll do melodic and harmonic triples at"
+        },
+        {
+          "segment_id": 64,
+          "start": 318.76,
+          "end": 328.32,
+          "quote": "this time. G, C, D. You can play them in any order and then we'll play them"
+        },
+        {
+          "segment_id": 65,
+          "start": 328.32,
+          "end": 339.73,
+          "quote": "harmonically. G, A, E. If you're a single tone instrumentalist, you can skip the harmonic"
+        },
+        {
+          "segment_id": 66,
+          "start": 339.73,
+          "end": 347.15,
+          "quote": "examples and you can just focus on the melodic triples. So we play three tones. They can"
+        },
+        {
+          "segment_id": 67,
+          "start": 347.15,
+          "end": 356.29,
+          "quote": "be ascending, descending, or mixed up. Whatever. But we play them melodically. Then we work"
+        },
+        {
+          "segment_id": 68,
+          "start": 356.29,
+          "end": 365.95,
+          "quote": "with harmonic chords of three tones. They can be together or more separated. Take your time with"
+        },
+        {
+          "segment_id": 69,
+          "start": 365.95,
+          "end": 373.79,
+          "quote": "these chords. I call this aural chord analysis, when you have to get inside a chord to identify"
+        },
+        {
+          "segment_id": 70,
+          "start": 373.79,
+          "end": 380.97,
+          "quote": "each tone. This drill, this aural chord analysis, is incredible because first you have to unlock the"
+        },
+        {
+          "segment_id": 71,
+          "start": 380.97,
+          "end": 390.67,
+          "quote": "sound by ear. You have to hear each tone discreetly. And then once you can hear each tone, you"
+        },
+        {
+          "segment_id": 72,
+          "start": 390.67,
+          "end": 399.11,
+          "quote": "have to identify B, E, A. When your ear is prepared, as we've been doing with all these"
+        },
+        {
+          "segment_id": 74,
+          "start": 404.61,
+          "end": 410.23,
+          "quote": "pitch. But you can't just recommend this drill to a friend. The ear has to be prepared properly."
+        },
+        {
+          "segment_id": 75,
+          "start": 410.23,
+          "end": 416.75,
+          "quote": "and this you're doing already we've already done so you can continue with your singles and doubles"
+        },
+        {
+          "segment_id": 76,
+          "start": 416.75,
+          "end": 422.69,
+          "quote": "and now you can also play with your triples and when you've passed all your verification rounds"
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 segments 154–188: team singles/doubles, order, correction, and no clues during verification.",
+        "master-class-08 segments 18–32: tester counts and checks accuracy."
+      ],
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence."
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ],
+      "info": {
+        "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 301.32,
+            "end": 399.11,
+            "description": "Melodic singles — team players — C-based collection — instructions and/or worked examples (source segments 61–72)."
+          },
+          {
+            "start": 404.61,
+            "end": 422.69,
+            "description": "Melodic singles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p17",
+      "name": "Melodic doubles — team players — C-based collection",
+      "relationship": "modified",
+      "audience": [
+        "team players — C-based collection"
+      ],
+      "skill": "Pitch identification within the current collection",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "materials": {
+        "tones": [
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "A"
+        ],
+        "tones_per_example": 2,
+        "spacing": "Close or wide; harmonic triples may be together or separated."
+      },
+      "presentation": "Partner plays tones one after another.",
+      "response": "Name tones in the order played (continued team convention).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 61,
+          "start": 301.32,
+          "end": 306.24,
+          "quote": "add the tone A to our collection. That's F sharp for the guitarist. And our team"
+        },
+        {
+          "segment_id": 62,
+          "start": 306.24,
+          "end": 311.52,
+          "quote": "players will add these very same tones to their collections. And we'll also add"
+        },
+        {
+          "segment_id": 63,
+          "start": 311.52,
+          "end": 318.76,
+          "quote": "one more feature to our team practice. We'll do melodic and harmonic triples at"
+        },
+        {
+          "segment_id": 64,
+          "start": 318.76,
+          "end": 328.32,
+          "quote": "this time. G, C, D. You can play them in any order and then we'll play them"
+        },
+        {
+          "segment_id": 65,
+          "start": 328.32,
+          "end": 339.73,
+          "quote": "harmonically. G, A, E. If you're a single tone instrumentalist, you can skip the harmonic"
+        },
+        {
+          "segment_id": 66,
+          "start": 339.73,
+          "end": 347.15,
+          "quote": "examples and you can just focus on the melodic triples. So we play three tones. They can"
+        },
+        {
+          "segment_id": 67,
+          "start": 347.15,
+          "end": 356.29,
+          "quote": "be ascending, descending, or mixed up. Whatever. But we play them melodically. Then we work"
+        },
+        {
+          "segment_id": 68,
+          "start": 356.29,
+          "end": 365.95,
+          "quote": "with harmonic chords of three tones. They can be together or more separated. Take your time with"
+        },
+        {
+          "segment_id": 69,
+          "start": 365.95,
+          "end": 373.79,
+          "quote": "these chords. I call this aural chord analysis, when you have to get inside a chord to identify"
+        },
+        {
+          "segment_id": 70,
+          "start": 373.79,
+          "end": 380.97,
+          "quote": "each tone. This drill, this aural chord analysis, is incredible because first you have to unlock the"
+        },
+        {
+          "segment_id": 71,
+          "start": 380.97,
+          "end": 390.67,
+          "quote": "sound by ear. You have to hear each tone discreetly. And then once you can hear each tone, you"
+        },
+        {
+          "segment_id": 72,
+          "start": 390.67,
+          "end": 399.11,
+          "quote": "have to identify B, E, A. When your ear is prepared, as we've been doing with all these"
+        },
+        {
+          "segment_id": 74,
+          "start": 404.61,
+          "end": 410.23,
+          "quote": "pitch. But you can't just recommend this drill to a friend. The ear has to be prepared properly."
+        },
+        {
+          "segment_id": 75,
+          "start": 410.23,
+          "end": 416.75,
+          "quote": "and this you're doing already we've already done so you can continue with your singles and doubles"
+        },
+        {
+          "segment_id": 76,
+          "start": 416.75,
+          "end": 422.69,
+          "quote": "and now you can also play with your triples and when you've passed all your verification rounds"
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 segments 154–188: team singles/doubles, order, correction, and no clues during verification.",
+        "master-class-08 segments 18–32: tester counts and checks accuracy."
+      ],
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence."
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ],
+      "info": {
+        "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 301.32,
+            "end": 399.11,
+            "description": "Melodic doubles — team players — C-based collection — instructions and/or worked examples (source segments 61–72)."
+          },
+          {
+            "start": 404.61,
+            "end": 422.69,
+            "description": "Melodic doubles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p18",
+      "name": "Harmonic doubles — team players — C-based collection",
+      "relationship": "modified",
+      "audience": [
+        "team players — C-based collection"
+      ],
+      "skill": "Pitch identification within the current collection",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "materials": {
+        "tones": [
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "A"
+        ],
+        "tones_per_example": 2,
+        "spacing": "Close or wide; harmonic triples may be together or separated.",
+        "instrument_eligibility": "Requires simultaneous-tone capability; single-tone instrumentalists may omit harmonic examples (master-class-10 segments 65–66, continued accommodation)."
+      },
+      "presentation": "Partner plays tones together.",
+      "response": "Name tones from bottom to top (continued team convention: master-class-07 segment 161).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171. For right notes in wrong harmonic order, say right notes, wrong order and allow reordering (master-class-09 segments 3–8).",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 61,
+          "start": 301.32,
+          "end": 306.24,
+          "quote": "add the tone A to our collection. That's F sharp for the guitarist. And our team"
+        },
+        {
+          "segment_id": 62,
+          "start": 306.24,
+          "end": 311.52,
+          "quote": "players will add these very same tones to their collections. And we'll also add"
+        },
+        {
+          "segment_id": 63,
+          "start": 311.52,
+          "end": 318.76,
+          "quote": "one more feature to our team practice. We'll do melodic and harmonic triples at"
+        },
+        {
+          "segment_id": 64,
+          "start": 318.76,
+          "end": 328.32,
+          "quote": "this time. G, C, D. You can play them in any order and then we'll play them"
+        },
+        {
+          "segment_id": 65,
+          "start": 328.32,
+          "end": 339.73,
+          "quote": "harmonically. G, A, E. If you're a single tone instrumentalist, you can skip the harmonic"
+        },
+        {
+          "segment_id": 66,
+          "start": 339.73,
+          "end": 347.15,
+          "quote": "examples and you can just focus on the melodic triples. So we play three tones. They can"
+        },
+        {
+          "segment_id": 67,
+          "start": 347.15,
+          "end": 356.29,
+          "quote": "be ascending, descending, or mixed up. Whatever. But we play them melodically. Then we work"
+        },
+        {
+          "segment_id": 68,
+          "start": 356.29,
+          "end": 365.95,
+          "quote": "with harmonic chords of three tones. They can be together or more separated. Take your time with"
+        },
+        {
+          "segment_id": 69,
+          "start": 365.95,
+          "end": 373.79,
+          "quote": "these chords. I call this aural chord analysis, when you have to get inside a chord to identify"
+        },
+        {
+          "segment_id": 70,
+          "start": 373.79,
+          "end": 380.97,
+          "quote": "each tone. This drill, this aural chord analysis, is incredible because first you have to unlock the"
+        },
+        {
+          "segment_id": 71,
+          "start": 380.97,
+          "end": 390.67,
+          "quote": "sound by ear. You have to hear each tone discreetly. And then once you can hear each tone, you"
+        },
+        {
+          "segment_id": 72,
+          "start": 390.67,
+          "end": 399.11,
+          "quote": "have to identify B, E, A. When your ear is prepared, as we've been doing with all these"
+        },
+        {
+          "segment_id": 74,
+          "start": 404.61,
+          "end": 410.23,
+          "quote": "pitch. But you can't just recommend this drill to a friend. The ear has to be prepared properly."
+        },
+        {
+          "segment_id": 75,
+          "start": 410.23,
+          "end": 416.75,
+          "quote": "and this you're doing already we've already done so you can continue with your singles and doubles"
+        },
+        {
+          "segment_id": 76,
+          "start": 416.75,
+          "end": 422.69,
+          "quote": "and now you can also play with your triples and when you've passed all your verification rounds"
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 segments 154–188: team singles/doubles, order, correction, and no clues during verification.",
+        "master-class-08 segments 18–32: tester counts and checks accuracy."
+      ],
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence."
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified.",
+        "Harmonic examples require an instrument capable of simultaneous tones; single-tone instrumentalists may omit these (master-class-10 segments 65–66)."
+      ],
+      "info": {
+        "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 301.32,
+            "end": 399.11,
+            "description": "Harmonic doubles — team players — C-based collection — instructions and/or worked examples (source segments 61–72)."
+          },
+          {
+            "start": 404.61,
+            "end": 422.69,
+            "description": "Harmonic doubles — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p19",
+      "name": "Melodic triples — team players — C-based collection",
+      "relationship": "introduced",
+      "audience": [
+        "team players — C-based collection"
+      ],
+      "skill": "Pitch identification within the current collection",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "materials": {
+        "tones": [
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "A"
+        ],
+        "tones_per_example": 3,
+        "spacing": "Close or wide; harmonic triples may be together or separated."
+      },
+      "presentation": "Partner plays tones one after another; triples may ascend, descend, or mix order.",
+      "response": "Name tones in the order played (continued team convention).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 61,
+          "start": 301.32,
+          "end": 306.24,
+          "quote": "add the tone A to our collection. That's F sharp for the guitarist. And our team"
+        },
+        {
+          "segment_id": 62,
+          "start": 306.24,
+          "end": 311.52,
+          "quote": "players will add these very same tones to their collections. And we'll also add"
+        },
+        {
+          "segment_id": 63,
+          "start": 311.52,
+          "end": 318.76,
+          "quote": "one more feature to our team practice. We'll do melodic and harmonic triples at"
+        },
+        {
+          "segment_id": 64,
+          "start": 318.76,
+          "end": 328.32,
+          "quote": "this time. G, C, D. You can play them in any order and then we'll play them"
+        },
+        {
+          "segment_id": 65,
+          "start": 328.32,
+          "end": 339.73,
+          "quote": "harmonically. G, A, E. If you're a single tone instrumentalist, you can skip the harmonic"
+        },
+        {
+          "segment_id": 66,
+          "start": 339.73,
+          "end": 347.15,
+          "quote": "examples and you can just focus on the melodic triples. So we play three tones. They can"
+        },
+        {
+          "segment_id": 67,
+          "start": 347.15,
+          "end": 356.29,
+          "quote": "be ascending, descending, or mixed up. Whatever. But we play them melodically. Then we work"
+        },
+        {
+          "segment_id": 68,
+          "start": 356.29,
+          "end": 365.95,
+          "quote": "with harmonic chords of three tones. They can be together or more separated. Take your time with"
+        },
+        {
+          "segment_id": 69,
+          "start": 365.95,
+          "end": 373.79,
+          "quote": "these chords. I call this aural chord analysis, when you have to get inside a chord to identify"
+        },
+        {
+          "segment_id": 70,
+          "start": 373.79,
+          "end": 380.97,
+          "quote": "each tone. This drill, this aural chord analysis, is incredible because first you have to unlock the"
+        },
+        {
+          "segment_id": 71,
+          "start": 380.97,
+          "end": 390.67,
+          "quote": "sound by ear. You have to hear each tone discreetly. And then once you can hear each tone, you"
+        },
+        {
+          "segment_id": 72,
+          "start": 390.67,
+          "end": 399.11,
+          "quote": "have to identify B, E, A. When your ear is prepared, as we've been doing with all these"
+        },
+        {
+          "segment_id": 74,
+          "start": 404.61,
+          "end": 410.23,
+          "quote": "pitch. But you can't just recommend this drill to a friend. The ear has to be prepared properly."
+        },
+        {
+          "segment_id": 75,
+          "start": 410.23,
+          "end": 416.75,
+          "quote": "and this you're doing already we've already done so you can continue with your singles and doubles"
+        },
+        {
+          "segment_id": 76,
+          "start": 416.75,
+          "end": 422.69,
+          "quote": "and now you can also play with your triples and when you've passed all your verification rounds"
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 segments 154–188: team singles/doubles, order, correction, and no clues during verification.",
+        "master-class-08 segments 18–32: tester counts and checks accuracy.",
+        "Earlier singles and doubles prepare the ear for aural chord analysis (master-class-10 segments 69–76)."
+      ],
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence."
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ],
+      "info": {
+        "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 301.32,
+            "end": 399.11,
+            "description": "Melodic triples — team players — C-based collection — instructions and/or worked examples (source segments 61–72)."
+          },
+          {
+            "start": 404.61,
+            "end": 422.69,
+            "description": "Melodic triples — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p20",
+      "name": "Harmonic triples — team players — C-based collection",
+      "relationship": "introduced",
+      "audience": [
+        "team players — C-based collection"
+      ],
+      "skill": "Pitch identification within the current collection",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "materials": {
+        "tones": [
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "A"
+        ],
+        "tones_per_example": 3,
+        "spacing": "Close or wide; harmonic triples may be together or separated.",
+        "instrument_eligibility": "Requires simultaneous-tone capability; single-tone instrumentalists may omit harmonic examples (master-class-10 segments 65–66, continued accommodation)."
+      },
+      "presentation": "Partner plays tones together.",
+      "response": "Name tones from bottom to top (continued team convention: master-class-07 segment 161).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171. For right notes in wrong harmonic order, say right notes, wrong order and allow reordering (master-class-09 segments 3–8).",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 61,
+          "start": 301.32,
+          "end": 306.24,
+          "quote": "add the tone A to our collection. That's F sharp for the guitarist. And our team"
+        },
+        {
+          "segment_id": 62,
+          "start": 306.24,
+          "end": 311.52,
+          "quote": "players will add these very same tones to their collections. And we'll also add"
+        },
+        {
+          "segment_id": 63,
+          "start": 311.52,
+          "end": 318.76,
+          "quote": "one more feature to our team practice. We'll do melodic and harmonic triples at"
+        },
+        {
+          "segment_id": 64,
+          "start": 318.76,
+          "end": 328.32,
+          "quote": "this time. G, C, D. You can play them in any order and then we'll play them"
+        },
+        {
+          "segment_id": 65,
+          "start": 328.32,
+          "end": 339.73,
+          "quote": "harmonically. G, A, E. If you're a single tone instrumentalist, you can skip the harmonic"
+        },
+        {
+          "segment_id": 66,
+          "start": 339.73,
+          "end": 347.15,
+          "quote": "examples and you can just focus on the melodic triples. So we play three tones. They can"
+        },
+        {
+          "segment_id": 67,
+          "start": 347.15,
+          "end": 356.29,
+          "quote": "be ascending, descending, or mixed up. Whatever. But we play them melodically. Then we work"
+        },
+        {
+          "segment_id": 68,
+          "start": 356.29,
+          "end": 365.95,
+          "quote": "with harmonic chords of three tones. They can be together or more separated. Take your time with"
+        },
+        {
+          "segment_id": 69,
+          "start": 365.95,
+          "end": 373.79,
+          "quote": "these chords. I call this aural chord analysis, when you have to get inside a chord to identify"
+        },
+        {
+          "segment_id": 70,
+          "start": 373.79,
+          "end": 380.97,
+          "quote": "each tone. This drill, this aural chord analysis, is incredible because first you have to unlock the"
+        },
+        {
+          "segment_id": 71,
+          "start": 380.97,
+          "end": 390.67,
+          "quote": "sound by ear. You have to hear each tone discreetly. And then once you can hear each tone, you"
+        },
+        {
+          "segment_id": 72,
+          "start": 390.67,
+          "end": 399.11,
+          "quote": "have to identify B, E, A. When your ear is prepared, as we've been doing with all these"
+        },
+        {
+          "segment_id": 74,
+          "start": 404.61,
+          "end": 410.23,
+          "quote": "pitch. But you can't just recommend this drill to a friend. The ear has to be prepared properly."
+        },
+        {
+          "segment_id": 75,
+          "start": 410.23,
+          "end": 416.75,
+          "quote": "and this you're doing already we've already done so you can continue with your singles and doubles"
+        },
+        {
+          "segment_id": 76,
+          "start": 416.75,
+          "end": 422.69,
+          "quote": "and now you can also play with your triples and when you've passed all your verification rounds"
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 segments 154–188: team singles/doubles, order, correction, and no clues during verification.",
+        "master-class-08 segments 18–32: tester counts and checks accuracy.",
+        "Earlier singles and doubles prepare the ear for aural chord analysis (master-class-10 segments 69–76)."
+      ],
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence."
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified.",
+        "Harmonic examples require an instrument capable of simultaneous tones; single-tone instrumentalists may omit these (master-class-10 segments 65–66)."
+      ],
+      "info": {
+        "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 301.32,
+            "end": 399.11,
+            "description": "Harmonic triples — team players — C-based collection — instructions and/or worked examples (source segments 61–72)."
+          },
+          {
+            "start": 404.61,
+            "end": 422.69,
+            "description": "Harmonic triples — team players — C-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p21",
+      "name": "Melodic singles — team guitarists — A-based collection",
+      "relationship": "modified",
+      "audience": [
+        "team guitarists — A-based collection"
+      ],
+      "skill": "Pitch identification within the current collection",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "materials": {
+        "tones": [
+          "A",
+          "B",
+          "C#",
+          "D",
+          "E",
+          "F#"
+        ],
+        "tones_per_example": 1,
+        "spacing": null
+      },
+      "presentation": "Partner plays tones one after another.",
+      "response": "Name tones in the order played (continued team convention).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 61,
+          "start": 301.32,
+          "end": 306.24,
+          "quote": "add the tone A to our collection. That's F sharp for the guitarist. And our team"
+        },
+        {
+          "segment_id": 62,
+          "start": 306.24,
+          "end": 311.52,
+          "quote": "players will add these very same tones to their collections. And we'll also add"
+        },
+        {
+          "segment_id": 63,
+          "start": 311.52,
+          "end": 318.76,
+          "quote": "one more feature to our team practice. We'll do melodic and harmonic triples at"
+        },
+        {
+          "segment_id": 64,
+          "start": 318.76,
+          "end": 328.32,
+          "quote": "this time. G, C, D. You can play them in any order and then we'll play them"
+        },
+        {
+          "segment_id": 65,
+          "start": 328.32,
+          "end": 339.73,
+          "quote": "harmonically. G, A, E. If you're a single tone instrumentalist, you can skip the harmonic"
+        },
+        {
+          "segment_id": 66,
+          "start": 339.73,
+          "end": 347.15,
+          "quote": "examples and you can just focus on the melodic triples. So we play three tones. They can"
+        },
+        {
+          "segment_id": 67,
+          "start": 347.15,
+          "end": 356.29,
+          "quote": "be ascending, descending, or mixed up. Whatever. But we play them melodically. Then we work"
+        },
+        {
+          "segment_id": 68,
+          "start": 356.29,
+          "end": 365.95,
+          "quote": "with harmonic chords of three tones. They can be together or more separated. Take your time with"
+        },
+        {
+          "segment_id": 69,
+          "start": 365.95,
+          "end": 373.79,
+          "quote": "these chords. I call this aural chord analysis, when you have to get inside a chord to identify"
+        },
+        {
+          "segment_id": 70,
+          "start": 373.79,
+          "end": 380.97,
+          "quote": "each tone. This drill, this aural chord analysis, is incredible because first you have to unlock the"
+        },
+        {
+          "segment_id": 71,
+          "start": 380.97,
+          "end": 390.67,
+          "quote": "sound by ear. You have to hear each tone discreetly. And then once you can hear each tone, you"
+        },
+        {
+          "segment_id": 72,
+          "start": 390.67,
+          "end": 399.11,
+          "quote": "have to identify B, E, A. When your ear is prepared, as we've been doing with all these"
+        },
+        {
+          "segment_id": 74,
+          "start": 404.61,
+          "end": 410.23,
+          "quote": "pitch. But you can't just recommend this drill to a friend. The ear has to be prepared properly."
+        },
+        {
+          "segment_id": 75,
+          "start": 410.23,
+          "end": 416.75,
+          "quote": "and this you're doing already we've already done so you can continue with your singles and doubles"
+        },
+        {
+          "segment_id": 76,
+          "start": 416.75,
+          "end": 422.69,
+          "quote": "and now you can also play with your triples and when you've passed all your verification rounds"
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 segments 154–188: team singles/doubles, order, correction, and no clues during verification.",
+        "master-class-08 segments 18–32: tester counts and checks accuracy."
+      ],
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence."
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ],
+      "info": {
+        "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 301.32,
+            "end": 399.11,
+            "description": "Melodic singles — team guitarists — A-based collection — instructions and/or worked examples (source segments 61–72)."
+          },
+          {
+            "start": 404.61,
+            "end": 422.69,
+            "description": "Melodic singles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p22",
+      "name": "Melodic doubles — team guitarists — A-based collection",
+      "relationship": "modified",
+      "audience": [
+        "team guitarists — A-based collection"
+      ],
+      "skill": "Pitch identification within the current collection",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "materials": {
+        "tones": [
+          "A",
+          "B",
+          "C#",
+          "D",
+          "E",
+          "F#"
+        ],
+        "tones_per_example": 2,
+        "spacing": "Close or wide; harmonic triples may be together or separated."
+      },
+      "presentation": "Partner plays tones one after another.",
+      "response": "Name tones in the order played (continued team convention).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 61,
+          "start": 301.32,
+          "end": 306.24,
+          "quote": "add the tone A to our collection. That's F sharp for the guitarist. And our team"
+        },
+        {
+          "segment_id": 62,
+          "start": 306.24,
+          "end": 311.52,
+          "quote": "players will add these very same tones to their collections. And we'll also add"
+        },
+        {
+          "segment_id": 63,
+          "start": 311.52,
+          "end": 318.76,
+          "quote": "one more feature to our team practice. We'll do melodic and harmonic triples at"
+        },
+        {
+          "segment_id": 64,
+          "start": 318.76,
+          "end": 328.32,
+          "quote": "this time. G, C, D. You can play them in any order and then we'll play them"
+        },
+        {
+          "segment_id": 65,
+          "start": 328.32,
+          "end": 339.73,
+          "quote": "harmonically. G, A, E. If you're a single tone instrumentalist, you can skip the harmonic"
+        },
+        {
+          "segment_id": 66,
+          "start": 339.73,
+          "end": 347.15,
+          "quote": "examples and you can just focus on the melodic triples. So we play three tones. They can"
+        },
+        {
+          "segment_id": 67,
+          "start": 347.15,
+          "end": 356.29,
+          "quote": "be ascending, descending, or mixed up. Whatever. But we play them melodically. Then we work"
+        },
+        {
+          "segment_id": 68,
+          "start": 356.29,
+          "end": 365.95,
+          "quote": "with harmonic chords of three tones. They can be together or more separated. Take your time with"
+        },
+        {
+          "segment_id": 69,
+          "start": 365.95,
+          "end": 373.79,
+          "quote": "these chords. I call this aural chord analysis, when you have to get inside a chord to identify"
+        },
+        {
+          "segment_id": 70,
+          "start": 373.79,
+          "end": 380.97,
+          "quote": "each tone. This drill, this aural chord analysis, is incredible because first you have to unlock the"
+        },
+        {
+          "segment_id": 71,
+          "start": 380.97,
+          "end": 390.67,
+          "quote": "sound by ear. You have to hear each tone discreetly. And then once you can hear each tone, you"
+        },
+        {
+          "segment_id": 72,
+          "start": 390.67,
+          "end": 399.11,
+          "quote": "have to identify B, E, A. When your ear is prepared, as we've been doing with all these"
+        },
+        {
+          "segment_id": 74,
+          "start": 404.61,
+          "end": 410.23,
+          "quote": "pitch. But you can't just recommend this drill to a friend. The ear has to be prepared properly."
+        },
+        {
+          "segment_id": 75,
+          "start": 410.23,
+          "end": 416.75,
+          "quote": "and this you're doing already we've already done so you can continue with your singles and doubles"
+        },
+        {
+          "segment_id": 76,
+          "start": 416.75,
+          "end": 422.69,
+          "quote": "and now you can also play with your triples and when you've passed all your verification rounds"
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 segments 154–188: team singles/doubles, order, correction, and no clues during verification.",
+        "master-class-08 segments 18–32: tester counts and checks accuracy."
+      ],
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence."
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ],
+      "info": {
+        "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 301.32,
+            "end": 399.11,
+            "description": "Melodic doubles — team guitarists — A-based collection — instructions and/or worked examples (source segments 61–72)."
+          },
+          {
+            "start": 404.61,
+            "end": 422.69,
+            "description": "Melodic doubles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p23",
+      "name": "Harmonic doubles — team guitarists — A-based collection",
+      "relationship": "modified",
+      "audience": [
+        "team guitarists — A-based collection"
+      ],
+      "skill": "Pitch identification within the current collection",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "materials": {
+        "tones": [
+          "A",
+          "B",
+          "C#",
+          "D",
+          "E",
+          "F#"
+        ],
+        "tones_per_example": 2,
+        "spacing": "Close or wide; harmonic triples may be together or separated.",
+        "instrument_eligibility": "Requires simultaneous-tone capability; single-tone instrumentalists may omit harmonic examples (master-class-10 segments 65–66, continued accommodation)."
+      },
+      "presentation": "Partner plays tones together.",
+      "response": "Name tones from bottom to top (continued team convention: master-class-07 segment 161).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171. For right notes in wrong harmonic order, say right notes, wrong order and allow reordering (master-class-09 segments 3–8).",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 61,
+          "start": 301.32,
+          "end": 306.24,
+          "quote": "add the tone A to our collection. That's F sharp for the guitarist. And our team"
+        },
+        {
+          "segment_id": 62,
+          "start": 306.24,
+          "end": 311.52,
+          "quote": "players will add these very same tones to their collections. And we'll also add"
+        },
+        {
+          "segment_id": 63,
+          "start": 311.52,
+          "end": 318.76,
+          "quote": "one more feature to our team practice. We'll do melodic and harmonic triples at"
+        },
+        {
+          "segment_id": 64,
+          "start": 318.76,
+          "end": 328.32,
+          "quote": "this time. G, C, D. You can play them in any order and then we'll play them"
+        },
+        {
+          "segment_id": 65,
+          "start": 328.32,
+          "end": 339.73,
+          "quote": "harmonically. G, A, E. If you're a single tone instrumentalist, you can skip the harmonic"
+        },
+        {
+          "segment_id": 66,
+          "start": 339.73,
+          "end": 347.15,
+          "quote": "examples and you can just focus on the melodic triples. So we play three tones. They can"
+        },
+        {
+          "segment_id": 67,
+          "start": 347.15,
+          "end": 356.29,
+          "quote": "be ascending, descending, or mixed up. Whatever. But we play them melodically. Then we work"
+        },
+        {
+          "segment_id": 68,
+          "start": 356.29,
+          "end": 365.95,
+          "quote": "with harmonic chords of three tones. They can be together or more separated. Take your time with"
+        },
+        {
+          "segment_id": 69,
+          "start": 365.95,
+          "end": 373.79,
+          "quote": "these chords. I call this aural chord analysis, when you have to get inside a chord to identify"
+        },
+        {
+          "segment_id": 70,
+          "start": 373.79,
+          "end": 380.97,
+          "quote": "each tone. This drill, this aural chord analysis, is incredible because first you have to unlock the"
+        },
+        {
+          "segment_id": 71,
+          "start": 380.97,
+          "end": 390.67,
+          "quote": "sound by ear. You have to hear each tone discreetly. And then once you can hear each tone, you"
+        },
+        {
+          "segment_id": 72,
+          "start": 390.67,
+          "end": 399.11,
+          "quote": "have to identify B, E, A. When your ear is prepared, as we've been doing with all these"
+        },
+        {
+          "segment_id": 74,
+          "start": 404.61,
+          "end": 410.23,
+          "quote": "pitch. But you can't just recommend this drill to a friend. The ear has to be prepared properly."
+        },
+        {
+          "segment_id": 75,
+          "start": 410.23,
+          "end": 416.75,
+          "quote": "and this you're doing already we've already done so you can continue with your singles and doubles"
+        },
+        {
+          "segment_id": 76,
+          "start": 416.75,
+          "end": 422.69,
+          "quote": "and now you can also play with your triples and when you've passed all your verification rounds"
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 segments 154–188: team singles/doubles, order, correction, and no clues during verification.",
+        "master-class-08 segments 18–32: tester counts and checks accuracy."
+      ],
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence."
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified.",
+        "Harmonic examples require an instrument capable of simultaneous tones; single-tone instrumentalists may omit these (master-class-10 segments 65–66)."
+      ],
+      "info": {
+        "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 301.32,
+            "end": 399.11,
+            "description": "Harmonic doubles — team guitarists — A-based collection — instructions and/or worked examples (source segments 61–72)."
+          },
+          {
+            "start": 404.61,
+            "end": 422.69,
+            "description": "Harmonic doubles — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p24",
+      "name": "Melodic triples — team guitarists — A-based collection",
+      "relationship": "introduced",
+      "audience": [
+        "team guitarists — A-based collection"
+      ],
+      "skill": "Pitch identification within the current collection",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "materials": {
+        "tones": [
+          "A",
+          "B",
+          "C#",
+          "D",
+          "E",
+          "F#"
+        ],
+        "tones_per_example": 3,
+        "spacing": "Close or wide; harmonic triples may be together or separated."
+      },
+      "presentation": "Partner plays tones one after another; triples may ascend, descend, or mix order.",
+      "response": "Name tones in the order played (continued team convention).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171.",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 61,
+          "start": 301.32,
+          "end": 306.24,
+          "quote": "add the tone A to our collection. That's F sharp for the guitarist. And our team"
+        },
+        {
+          "segment_id": 62,
+          "start": 306.24,
+          "end": 311.52,
+          "quote": "players will add these very same tones to their collections. And we'll also add"
+        },
+        {
+          "segment_id": 63,
+          "start": 311.52,
+          "end": 318.76,
+          "quote": "one more feature to our team practice. We'll do melodic and harmonic triples at"
+        },
+        {
+          "segment_id": 64,
+          "start": 318.76,
+          "end": 328.32,
+          "quote": "this time. G, C, D. You can play them in any order and then we'll play them"
+        },
+        {
+          "segment_id": 65,
+          "start": 328.32,
+          "end": 339.73,
+          "quote": "harmonically. G, A, E. If you're a single tone instrumentalist, you can skip the harmonic"
+        },
+        {
+          "segment_id": 66,
+          "start": 339.73,
+          "end": 347.15,
+          "quote": "examples and you can just focus on the melodic triples. So we play three tones. They can"
+        },
+        {
+          "segment_id": 67,
+          "start": 347.15,
+          "end": 356.29,
+          "quote": "be ascending, descending, or mixed up. Whatever. But we play them melodically. Then we work"
+        },
+        {
+          "segment_id": 68,
+          "start": 356.29,
+          "end": 365.95,
+          "quote": "with harmonic chords of three tones. They can be together or more separated. Take your time with"
+        },
+        {
+          "segment_id": 69,
+          "start": 365.95,
+          "end": 373.79,
+          "quote": "these chords. I call this aural chord analysis, when you have to get inside a chord to identify"
+        },
+        {
+          "segment_id": 70,
+          "start": 373.79,
+          "end": 380.97,
+          "quote": "each tone. This drill, this aural chord analysis, is incredible because first you have to unlock the"
+        },
+        {
+          "segment_id": 71,
+          "start": 380.97,
+          "end": 390.67,
+          "quote": "sound by ear. You have to hear each tone discreetly. And then once you can hear each tone, you"
+        },
+        {
+          "segment_id": 72,
+          "start": 390.67,
+          "end": 399.11,
+          "quote": "have to identify B, E, A. When your ear is prepared, as we've been doing with all these"
+        },
+        {
+          "segment_id": 74,
+          "start": 404.61,
+          "end": 410.23,
+          "quote": "pitch. But you can't just recommend this drill to a friend. The ear has to be prepared properly."
+        },
+        {
+          "segment_id": 75,
+          "start": 410.23,
+          "end": 416.75,
+          "quote": "and this you're doing already we've already done so you can continue with your singles and doubles"
+        },
+        {
+          "segment_id": 76,
+          "start": 416.75,
+          "end": 422.69,
+          "quote": "and now you can also play with your triples and when you've passed all your verification rounds"
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 segments 154–188: team singles/doubles, order, correction, and no clues during verification.",
+        "master-class-08 segments 18–32: tester counts and checks accuracy.",
+        "Earlier singles and doubles prepare the ear for aural chord analysis (master-class-10 segments 69–76)."
+      ],
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence."
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified."
+      ],
+      "info": {
+        "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 301.32,
+            "end": 399.11,
+            "description": "Melodic triples — team guitarists — A-based collection — instructions and/or worked examples (source segments 61–72)."
+          },
+          {
+            "start": 404.61,
+            "end": 422.69,
+            "description": "Melodic triples — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    },
+    {
+      "id": "master-class-10-p25",
+      "name": "Harmonic triples — team guitarists — A-based collection",
+      "relationship": "introduced",
+      "audience": [
+        "team guitarists — A-based collection"
+      ],
+      "skill": "Pitch identification within the current collection",
+      "source_instructions": [
+        "Continue partner pitch naming using the expanded collection.",
+        "Tester checks accuracy and counts; listener focuses on listening.",
+        "Use the established correction procedure, not a bare wrong/next trial."
+      ],
+      "materials": {
+        "tones": [
+          "A",
+          "B",
+          "C#",
+          "D",
+          "E",
+          "F#"
+        ],
+        "tones_per_example": 3,
+        "spacing": "Close or wide; harmonic triples may be together or separated.",
+        "instrument_eligibility": "Requires simultaneous-tone capability; single-tone instrumentalists may omit harmonic examples (master-class-10 segments 65–66, continued accommodation)."
+      },
+      "presentation": "Partner plays tones together.",
+      "response": "Name tones from bottom to top (continued team convention: master-class-07 segment 161).",
+      "correction": "Pause and compare the actual tone(s) with the mistaken answer; listen to both before continuing. Inherited correction procedure: master-class-07 segments 114–115, 163–171. For right notes in wrong harmonic order, say right notes, wrong order and allow reordering (master-class-09 segments 3–8).",
+      "completion": {
+        "kind": "verification_rounds",
+        "details": {
+          "rounds": 1,
+          "consecutive_correct_per_round": 20,
+          "restart_after_error": true,
+          "basis": "Continued requirement from preceding assignment, not restated here; verification-round definition: master-class-06 segments 104, 108–113.",
+          "time_limit": null
+        }
+      },
+      "evidence": [
+        {
+          "segment_id": 61,
+          "start": 301.32,
+          "end": 306.24,
+          "quote": "add the tone A to our collection. That's F sharp for the guitarist. And our team"
+        },
+        {
+          "segment_id": 62,
+          "start": 306.24,
+          "end": 311.52,
+          "quote": "players will add these very same tones to their collections. And we'll also add"
+        },
+        {
+          "segment_id": 63,
+          "start": 311.52,
+          "end": 318.76,
+          "quote": "one more feature to our team practice. We'll do melodic and harmonic triples at"
+        },
+        {
+          "segment_id": 64,
+          "start": 318.76,
+          "end": 328.32,
+          "quote": "this time. G, C, D. You can play them in any order and then we'll play them"
+        },
+        {
+          "segment_id": 65,
+          "start": 328.32,
+          "end": 339.73,
+          "quote": "harmonically. G, A, E. If you're a single tone instrumentalist, you can skip the harmonic"
+        },
+        {
+          "segment_id": 66,
+          "start": 339.73,
+          "end": 347.15,
+          "quote": "examples and you can just focus on the melodic triples. So we play three tones. They can"
+        },
+        {
+          "segment_id": 67,
+          "start": 347.15,
+          "end": 356.29,
+          "quote": "be ascending, descending, or mixed up. Whatever. But we play them melodically. Then we work"
+        },
+        {
+          "segment_id": 68,
+          "start": 356.29,
+          "end": 365.95,
+          "quote": "with harmonic chords of three tones. They can be together or more separated. Take your time with"
+        },
+        {
+          "segment_id": 69,
+          "start": 365.95,
+          "end": 373.79,
+          "quote": "these chords. I call this aural chord analysis, when you have to get inside a chord to identify"
+        },
+        {
+          "segment_id": 70,
+          "start": 373.79,
+          "end": 380.97,
+          "quote": "each tone. This drill, this aural chord analysis, is incredible because first you have to unlock the"
+        },
+        {
+          "segment_id": 71,
+          "start": 380.97,
+          "end": 390.67,
+          "quote": "sound by ear. You have to hear each tone discreetly. And then once you can hear each tone, you"
+        },
+        {
+          "segment_id": 72,
+          "start": 390.67,
+          "end": 399.11,
+          "quote": "have to identify B, E, A. When your ear is prepared, as we've been doing with all these"
+        },
+        {
+          "segment_id": 74,
+          "start": 404.61,
+          "end": 410.23,
+          "quote": "pitch. But you can't just recommend this drill to a friend. The ear has to be prepared properly."
+        },
+        {
+          "segment_id": 75,
+          "start": 410.23,
+          "end": 416.75,
+          "quote": "and this you're doing already we've already done so you can continue with your singles and doubles"
+        },
+        {
+          "segment_id": 76,
+          "start": 416.75,
+          "end": 422.69,
+          "quote": "and now you can also play with your triples and when you've passed all your verification rounds"
+        }
+      ],
+      "prerequisites": [
+        "master-class-07 segments 154–188: team singles/doubles, order, correction, and no clues during verification.",
+        "master-class-08 segments 18–32: tester counts and checks accuracy.",
+        "Earlier singles and doubles prepare the ear for aural chord analysis (master-class-10 segments 69–76)."
+      ],
+      "implementation_decisions": [
+        "Separate melodic and harmonic assignments and C-based/A-based instrument collections.",
+        "Examples in the talk are not an exhaustive stimulus sequence."
+      ],
+      "uncertainties": [
+        "Exact octave limits, randomization distribution, and repeat-note policy are unspecified.",
+        "Harmonic examples require an instrument capable of simultaneous tones; single-tone instrumentalists may omit these (master-class-10 segments 65–66)."
+      ],
+      "info": {
+        "purpose": "Pitch identification within the current collection. Continue partner pitch naming using the expanded collection.",
+        "source_lesson_id": "master-class-10",
+        "source_audio": "David Lucas Burge - Master Class 10 - The Perfect Pitch Ear Training SuperCourse [LaZDtxJQxb4].mp3",
+        "source_windows": [
+          {
+            "start": 301.32,
+            "end": 399.11,
+            "description": "Harmonic triples — team guitarists — A-based collection — instructions and/or worked examples (source segments 61–72)."
+          },
+          {
+            "start": 404.61,
+            "end": 422.69,
+            "description": "Harmonic triples — team guitarists — A-based collection — instructions and/or worked examples, completion or progression guidance (source segments 74–76)."
+          }
+        ],
+        "review_status": "text_supported_audio_unverified"
+      }
+    }
+  ],
+  "carry_forward": [
+    {
+      "description": "Single-tone instrumentalists may omit harmonic examples and focus on melodic triples. Triple order may ascend, descend, or mix; chord notes may be close or separated.",
+      "evidence": [
+        {
+          "segment_id": 64,
+          "start": 318.76,
+          "end": 328.32,
+          "quote": "this time. G, C, D. You can play them in any order and then we'll play them"
+        },
+        {
+          "segment_id": 65,
+          "start": 328.32,
+          "end": 339.73,
+          "quote": "harmonically. G, A, E. If you're a single tone instrumentalist, you can skip the harmonic"
+        },
+        {
+          "segment_id": 66,
+          "start": 339.73,
+          "end": 347.15,
+          "quote": "examples and you can just focus on the melodic triples. So we play three tones. They can"
+        },
+        {
+          "segment_id": 67,
+          "start": 347.15,
+          "end": 356.29,
+          "quote": "be ascending, descending, or mixed up. Whatever. But we play them melodically. Then we work"
+        },
+        {
+          "segment_id": 68,
+          "start": 356.29,
+          "end": 365.95,
+          "quote": "with harmonic chords of three tones. They can be together or more separated. Take your time with"
+        }
+      ],
+      "uncertainty": null
+    },
+    {
+      "description": "Aural chord analysis means unlocking and hearing each chord tone distinctly, then naming it; prior ear preparation is required. The biographical perfect-pitch discussion is not an extra assignment.",
+      "evidence": [
+        {
+          "segment_id": 69,
+          "start": 365.95,
+          "end": 373.79,
+          "quote": "these chords. I call this aural chord analysis, when you have to get inside a chord to identify"
+        },
+        {
+          "segment_id": 70,
+          "start": 373.79,
+          "end": 380.97,
+          "quote": "each tone. This drill, this aural chord analysis, is incredible because first you have to unlock the"
+        },
+        {
+          "segment_id": 71,
+          "start": 380.97,
+          "end": 390.67,
+          "quote": "sound by ear. You have to hear each tone discreetly. And then once you can hear each tone, you"
+        },
+        {
+          "segment_id": 72,
+          "start": 390.67,
+          "end": 399.11,
+          "quote": "have to identify B, E, A. When your ear is prepared, as we've been doing with all these"
+        },
+        {
+          "segment_id": 73,
+          "start": 399.11,
+          "end": 404.61,
+          "quote": "drills, then this aural cord analysis is a very powerful technique to stabilize perfect"
+        },
+        {
+          "segment_id": 74,
+          "start": 404.61,
+          "end": 410.23,
+          "quote": "pitch. But you can't just recommend this drill to a friend. The ear has to be prepared properly."
+        },
+        {
+          "segment_id": 75,
+          "start": 410.23,
+          "end": 416.75,
+          "quote": "and this you're doing already we've already done so you can continue with your singles and doubles"
+        }
+      ],
+      "uncertainty": null
+    }
+  ],
+  "open_questions": [
+    "One verification round for each keyboard drill is stated by reference to the established ascending/descending/harmonic procedure; no new demonstration of every variant is given.",
+    "Team triple counts are continued verification rounds, not restated numerically in this lesson."
+  ],
+  "trainer_mapping": []
+}
