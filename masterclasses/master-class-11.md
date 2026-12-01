@@ -1005,7 +1005,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: C; D; E; F; G; A; B
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 
 
 **Procedure — source instructions**
@@ -1074,7 +1074,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: C; D; E; F; G; A; B
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 - instrument eligibility: Requires simultaneous-tone capability; single-tone instrumentalists may omit harmonic examples (master-class-10 segments 65–66, continued accommodation).
 
 
@@ -1146,7 +1146,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: C; D; E; F; G; A; B
 - tones per example: 3
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 
 
 **Procedure — source instructions**
@@ -1216,7 +1216,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: C; D; E; F; G; A; B
 - tones per example: 3
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 - instrument eligibility: Requires simultaneous-tone capability; single-tone instrumentalists may omit harmonic examples (master-class-10 segments 65–66, continued accommodation).
 
 
@@ -1356,7 +1356,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: A; B; C#; D; E; F#; G#
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 
 
 **Procedure — source instructions**
@@ -1425,7 +1425,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: A; B; C#; D; E; F#; G#
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 - instrument eligibility: Requires simultaneous-tone capability; single-tone instrumentalists may omit harmonic examples (master-class-10 segments 65–66, continued accommodation).
 
 
@@ -1497,7 +1497,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: A; B; C#; D; E; F#; G#
 - tones per example: 3
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 
 
 **Procedure — source instructions**
@@ -1567,7 +1567,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: A; B; C#; D; E; F#; G#
 - tones per example: 3
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 - instrument eligibility: Requires simultaneous-tone capability; single-tone instrumentalists may omit harmonic examples (master-class-10 segments 65–66, continued accommodation).
 
 

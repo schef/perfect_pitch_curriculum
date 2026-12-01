@@ -440,7 +440,8 @@
       "materials": {
         "instrument": "guitar with capo",
         "E_string_sounds": "F",
-        "all_string_pitches": null
+        "all_string_pitches": ["F", "B-flat", "E-flat", "A-flat", "C", "F"],
+        "pitch_list_source": "Later clarification in master-class-09 at 00:07:27–00:08:01; these names are spoken, not calculated from an assumed tuning."
       },
       "presentation": "Random open capoed strings, single then simultaneous pair; optional helper tests familiarity.",
       "response": "Name the sounding pitch(es).",
@@ -536,7 +537,7 @@
         "Do not infer an exact fret position or fill in the entire shifted tuning from guitar theory; lesson 9 explicitly supplies those names."
       ],
       "uncertainties": [
-        "Lesson 8 asks the learner to determine string pitches; it does not enumerate the whole tuning."
+        "Lesson 8 asks the learner to determine string pitches. The full list above is supplied in the following lesson, master-class-09, not in this local passage. No octave numbers are supplied."
       ],
       "info": {
         "purpose": "Recognize strings at shifted pitches. Capo so that the E string sounds the target pitch; determine the new pitch of every string.",
@@ -573,7 +574,8 @@
       "materials": {
         "instrument": "guitar with capo",
         "E_string_sounds": "A",
-        "all_string_pitches": null
+        "all_string_pitches": ["A", "D", "G", "C", "E", "A"],
+        "pitch_list_source": "Later clarification in master-class-09 at 00:09:07–00:09:19; these names are spoken, not calculated from an assumed tuning."
       },
       "presentation": "Random open capoed strings, single then simultaneous pair; optional helper tests familiarity.",
       "response": "Name the sounding pitch(es).",
@@ -622,7 +624,7 @@
         "Do not infer an exact fret position or fill in the entire shifted tuning from guitar theory; lesson 9 explicitly supplies those names."
       ],
       "uncertainties": [
-        "Lesson 8 asks the learner to determine string pitches; it does not enumerate the whole tuning."
+        "Lesson 8 asks the learner to determine string pitches. The full list above is supplied in the following lesson, master-class-09, not in this local passage. No octave numbers are supplied."
       ],
       "info": {
         "purpose": "Recognize strings at shifted pitches. Capo so that the E string sounds the target pitch; determine the new pitch of every string.",
@@ -1250,7 +1252,7 @@
           "F"
         ],
         "tones_per_example": 2,
-        "spacing": "Close or wide; harmonic triples may be together or separated."
+        "spacing": "Close or wide, continuing the team instruction in master-class-07 at 00:16:47–00:16:55."
       },
       "presentation": "Partner plays tones one after another.",
       "response": "Name tones in the order played (continued team convention).",
@@ -1364,7 +1366,7 @@
           "F"
         ],
         "tones_per_example": 2,
-        "spacing": "Close or wide; harmonic triples may be together or separated."
+        "spacing": "Close or wide, continuing the team instruction in master-class-07 at 00:16:47–00:16:55."
       },
       "presentation": "Partner plays tones together.",
       "response": "Name tones from bottom to top (continued team convention: master-class-07 segment 161).",
@@ -1592,7 +1594,7 @@
           "D"
         ],
         "tones_per_example": 2,
-        "spacing": "Close or wide; harmonic triples may be together or separated."
+        "spacing": "Close or wide, continuing the team instruction in master-class-07 at 00:16:47–00:16:55."
       },
       "presentation": "Partner plays tones one after another.",
       "response": "Name tones in the order played (continued team convention).",
@@ -1706,7 +1708,7 @@
           "D"
         ],
         "tones_per_example": 2,
-        "spacing": "Close or wide; harmonic triples may be together or separated."
+        "spacing": "Close or wide, continuing the team instruction in master-class-07 at 00:16:47–00:16:55."
       },
       "presentation": "Partner plays tones together.",
       "response": "Name tones from bottom to top (continued team convention: master-class-07 segment 161).",

@@ -47,7 +47,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 | [master-class-13-p06](#master-class-13-p06) | First-tone recall before reference playback | Meditation / recall | kind: Not specified in the source specification.; details: Recurring opening recall, not a passed round. |
 | [master-class-13-p07](#master-class-13-p07) | Top-note meditation drill | Meditation / recall | kind: Not specified in the source specification.; details: Adaptation; no explicit full endpoint, set count, or verification criterion. |
 | [master-class-13-p08](#master-class-13-p08) | Chord and interval meditation adaptations | Meditation / recall | kind: Not specified in the source specification.; details: Flexible adaptations, not a checklist with fixed chord counts. |
-| [master-class-13-p09](#master-class-13-p09) | Random inner recall with progressively fewer checks | Meditation / recall | kind: subjective_familiarity; details: Confidence develops over time; no threshold licenses removal of all checks. |
+| [master-class-13-p09](#master-class-13-p09) | Random inner recall with progressively fewer checks | Meditation / recall | kind: subjective_familiarity; details: Reduce checking as confidence grows; when sure, the speaker permits omitting the check, but when in doubt play the tone. No numerical mastery threshold is supplied (00:34:25–00:34:59). |
 | [master-class-13-p10](#master-class-13-p10) | Normal music practice after meditation | Instrument exploration | kind: Not specified in the source specification.; details: At least a few minutes is qualitative; no numeric timer is assigned. |
 
 <a id="master-class-13-p01"></a>
@@ -802,7 +802,7 @@ None specified.
 
 1. As proficiency develops, move among notes at random; D, G#, B, C# are examples.
 2. Imagine the named tones and know what they are.
-3. Begin checking less only when sure the tone is correct; if doubtful, sound it to check drift.
+3. As confidence develops, check less. When sure the imagined tone is correct, the speaker says not to check; if doubtful, play it to reassure yourself or detect drift.
 
 **Presentation:** Self-selected random named tones, mentally heard without a required preceding reference.
 
@@ -813,7 +813,7 @@ None specified.
 **Verification / requirement to pass**
 
 - Completion category: `subjective_familiarity`
-- Confidence develops over time; no threshold licenses removal of all checks.
+- Reduce checking as confidence grows; when sure, the speaker permits omitting the check, but when in doubt play the tone. No numerical mastery threshold is supplied (00:34:25–00:34:59).
 
 **Teacher recording (school adaptation):** record this assignment ID, selected note collection/instrument, date, help given, result, round/streak where applicable, and assessor. Use [the printable forms](../forms/ASSESSMENT_RECORD.md). Participation is not a passed verification round.
 

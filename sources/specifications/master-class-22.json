@@ -16,7 +16,7 @@
       ],
       "skill": "mixed harmonic triple identification",
       "source_instructions": [
-        "Play 2 white tones and 1 black tones together.",
+        "Play two white tones and one black tone together.",
         "Use any keyboard location; reach out blindly rather than choosing only familiar consonances."
       ],
       "materials": {
@@ -129,7 +129,7 @@
       ],
       "skill": "mixed harmonic triple identification",
       "source_instructions": [
-        "Play 1 white tones and 2 black tones together.",
+        "Play one white tone and two black tones together.",
         "Use any keyboard location; reach out blindly rather than choosing only familiar consonances."
       ],
       "materials": {
@@ -310,8 +310,8 @@
       "response": null,
       "correction": null,
       "completion": {
-        "kind": null,
-        "details": null
+        "kind": "self_assessed",
+        "details": "No separate quota is given for adding this tone. The closing team guidance, after the diminished-seventh review, says to work until you feel you have mastered the drills before class 23 (00:04:23–00:04:34)."
       },
       "evidence": [
         {
@@ -331,6 +331,24 @@
           "start": 224.46,
           "end": 231.7,
           "quote": "practice single tones, double tones, and triple tones. Also, we'll do our new"
+        },
+        {
+          "segment_id": 42,
+          "start": 263.64,
+          "end": 269.96,
+          "quote": "but we're going to practice them all again separately so work on all these"
+        },
+        {
+          "segment_id": 43,
+          "start": 269.96,
+          "end": 274.04,
+          "quote": "drills team players until you feel you've mastered them and then I'll see"
+        },
+        {
+          "segment_id": 44,
+          "start": 274.04,
+          "end": 281.16,
+          "quote": "everyone again on our final lesson of phase 2 in master class 23"
         }
       ],
       "prerequisites": [
@@ -366,8 +384,8 @@
       "response": null,
       "correction": null,
       "completion": {
-        "kind": null,
-        "details": null
+        "kind": "self_assessed",
+        "details": "No separate quota is given for adding this tone. The closing team guidance, after the diminished-seventh review, says to work until you feel you have mastered the drills before class 23 (00:04:23–00:04:34)."
       },
       "evidence": [
         {
@@ -387,6 +405,24 @@
           "start": 224.46,
           "end": 231.7,
           "quote": "practice single tones, double tones, and triple tones. Also, we'll do our new"
+        },
+        {
+          "segment_id": 42,
+          "start": 263.64,
+          "end": 269.96,
+          "quote": "but we're going to practice them all again separately so work on all these"
+        },
+        {
+          "segment_id": 43,
+          "start": 269.96,
+          "end": 274.04,
+          "quote": "drills team players until you feel you've mastered them and then I'll see"
+        },
+        {
+          "segment_id": 44,
+          "start": 274.04,
+          "end": 281.16,
+          "quote": "everyone again on our final lesson of phase 2 in master class 23"
         }
       ],
       "prerequisites": [

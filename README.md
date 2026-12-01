@@ -6,6 +6,10 @@ A source-grounded Markdown teaching book for school music programs: **24 progres
 
 ## Read the book
 
+For a practice-focused view, start with the [Practice catalog](PRACTICE_CATALOG.md): all 250 assignments organized by what to practice, how to practice, and the documented condition for moving on. It excludes application settings and retains transcript evidence and unresolved requirements. This is a transcript-derived draft, not a new audio review.
+
+See the [transcript comparison record](TRANSCRIPT_REVIEW.md) for review coverage, corrections and unresolved passages, and [shared source rules](TRANSCRIPT_RULES.md) for the earlier instructions carried forward into later practices.
+
 1. [Contents — all masterclasses and supplements](CONTENTS.md)
 2. [Teacher guide — classroom setup, pathways and lesson routine](TEACHER_GUIDE.md)
 3. [Seven practice types](PRACTICE_TYPES.md)
@@ -55,7 +59,10 @@ Python 3, with no third-party packages:
 
 ```sh
 python3 scripts/build_book.py
+python3 scripts/build_practice_catalog.py
 python3 scripts/validate_book.py
+python3 scripts/check_transcript_evidence.py
+python3 scripts/test_practice_catalog.py
 ```
 
 Edit preserved specifications or editorial classifications when a source review justifies a correction, then rebuild the generated chapters, contents, indexes and `BOOK.md`. Edit teacher guidance and forms directly. Keep original IDs and audio checksums; record listening-review decisions in a dated review record. Rebuilding does not require the old repository or trainer.

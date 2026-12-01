@@ -616,7 +616,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: C; D; E; F; G
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide (continued team guidance from master-class-07 at 00:16:47–00:16:55).
 
 
 **Procedure — source instructions**
@@ -683,7 +683,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: C; D; E; F; G
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide (continued team guidance from master-class-07 at 00:16:47–00:16:55).
 
 
 **Procedure — source instructions**
@@ -817,7 +817,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: A; B; C#; D; E
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide (continued team guidance from master-class-07 at 00:16:47–00:16:55).
 
 
 **Procedure — source instructions**
@@ -884,7 +884,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: A; B; C#; D; E
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide (continued team guidance from master-class-07 at 00:16:47–00:16:55).
 
 
 **Procedure — source instructions**

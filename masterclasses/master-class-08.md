@@ -299,7 +299,8 @@ None specified.
 
 - instrument: guitar with capo
 - E string sounds: F
-- all string pitches: Not specified in the source specification.
+- all string pitches: F; B-flat; E-flat; A-flat; C; F
+- pitch list source: Later clarification in master-class-09 at 00:07:27–00:08:01; these names are spoken, not calculated from an assumed tuning.
 
 
 **Procedure — source instructions**
@@ -328,7 +329,7 @@ None specified.
 
 **Uncertainties to resolve**
 
-- Lesson 8 asks the learner to determine string pitches; it does not enumerate the whole tuning.
+- Lesson 8 asks the learner to determine string pitches. The full list above is supplied in the following lesson, master-class-09, not in this local passage. No octave numbers are supplied.
 
 
 **Timestamped evidence**
@@ -374,7 +375,8 @@ None specified.
 
 - instrument: guitar with capo
 - E string sounds: A
-- all string pitches: Not specified in the source specification.
+- all string pitches: A; D; G; C; E; A
+- pitch list source: Later clarification in master-class-09 at 00:09:07–00:09:19; these names are spoken, not calculated from an assumed tuning.
 
 
 **Procedure — source instructions**
@@ -403,7 +405,7 @@ None specified.
 
 **Uncertainties to resolve**
 
-- Lesson 8 asks the learner to determine string pitches; it does not enumerate the whole tuning.
+- Lesson 8 asks the learner to determine string pitches. The full list above is supplied in the following lesson, master-class-09, not in this local passage. No octave numbers are supplied.
 
 
 **Timestamped evidence**
@@ -790,7 +792,7 @@ None specified.
 
 - tones: C; D; E; F
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide, continuing the team instruction in master-class-07 at 00:16:47–00:16:55.
 
 
 **Procedure — source instructions**
@@ -861,7 +863,7 @@ None specified.
 
 - tones: C; D; E; F
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide, continuing the team instruction in master-class-07 at 00:16:47–00:16:55.
 
 
 **Procedure — source instructions**
@@ -1003,7 +1005,7 @@ None specified.
 
 - tones: A; B; C#; D
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide, continuing the team instruction in master-class-07 at 00:16:47–00:16:55.
 
 
 **Procedure — source instructions**
@@ -1074,7 +1076,7 @@ None specified.
 
 - tones: A; B; C#; D
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide, continuing the team instruction in master-class-07 at 00:16:47–00:16:55.
 
 
 **Procedure — source instructions**

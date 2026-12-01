@@ -2979,7 +2979,8 @@ None specified.
 
 - instrument: guitar with capo
 - E string sounds: F
-- all string pitches: Not specified in the source specification.
+- all string pitches: F; B-flat; E-flat; A-flat; C; F
+- pitch list source: Later clarification in master-class-09 at 00:07:27–00:08:01; these names are spoken, not calculated from an assumed tuning.
 
 
 **Procedure — source instructions**
@@ -3008,7 +3009,7 @@ None specified.
 
 **Uncertainties to resolve**
 
-- Lesson 8 asks the learner to determine string pitches; it does not enumerate the whole tuning.
+- Lesson 8 asks the learner to determine string pitches. The full list above is supplied in the following lesson, master-class-09, not in this local passage. No octave numbers are supplied.
 
 
 **Timestamped evidence**
@@ -3054,7 +3055,8 @@ None specified.
 
 - instrument: guitar with capo
 - E string sounds: A
-- all string pitches: Not specified in the source specification.
+- all string pitches: A; D; G; C; E; A
+- pitch list source: Later clarification in master-class-09 at 00:09:07–00:09:19; these names are spoken, not calculated from an assumed tuning.
 
 
 **Procedure — source instructions**
@@ -3083,7 +3085,7 @@ None specified.
 
 **Uncertainties to resolve**
 
-- Lesson 8 asks the learner to determine string pitches; it does not enumerate the whole tuning.
+- Lesson 8 asks the learner to determine string pitches. The full list above is supplied in the following lesson, master-class-09, not in this local passage. No octave numbers are supplied.
 
 
 **Timestamped evidence**
@@ -3470,7 +3472,7 @@ None specified.
 
 - tones: C; D; E; F
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide, continuing the team instruction in master-class-07 at 00:16:47–00:16:55.
 
 
 **Procedure — source instructions**
@@ -3541,7 +3543,7 @@ None specified.
 
 - tones: C; D; E; F
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide, continuing the team instruction in master-class-07 at 00:16:47–00:16:55.
 
 
 **Procedure — source instructions**
@@ -3683,7 +3685,7 @@ None specified.
 
 - tones: A; B; C#; D
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide, continuing the team instruction in master-class-07 at 00:16:47–00:16:55.
 
 
 **Procedure — source instructions**
@@ -3754,7 +3756,7 @@ None specified.
 
 - tones: A; B; C#; D
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide, continuing the team instruction in master-class-07 at 00:16:47–00:16:55.
 
 
 **Procedure — source instructions**
@@ -4444,7 +4446,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: C; D; E; F; G
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide (continued team guidance from master-class-07 at 00:16:47–00:16:55).
 
 
 **Procedure — source instructions**
@@ -4511,7 +4513,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: C; D; E; F; G
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide (continued team guidance from master-class-07 at 00:16:47–00:16:55).
 
 
 **Procedure — source instructions**
@@ -4645,7 +4647,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: A; B; C#; D; E
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide (continued team guidance from master-class-07 at 00:16:47–00:16:55).
 
 
 **Procedure — source instructions**
@@ -4712,7 +4714,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: A; B; C#; D; E
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide (continued team guidance from master-class-07 at 00:16:47–00:16:55).
 
 
 **Procedure — source instructions**
@@ -6088,7 +6090,7 @@ None specified.
 
 - tones: C; D; E; F; G; A
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 
 
 **Procedure — source instructions**
@@ -6166,7 +6168,7 @@ None specified.
 
 - tones: C; D; E; F; G; A
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 - instrument eligibility: Requires simultaneous-tone capability; single-tone instrumentalists may omit harmonic examples (master-class-10 segments 65–66, continued accommodation).
 
 
@@ -6247,7 +6249,7 @@ None specified.
 
 - tones: C; D; E; F; G; A
 - tones per example: 3
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 
 
 **Procedure — source instructions**
@@ -6326,7 +6328,7 @@ None specified.
 
 - tones: C; D; E; F; G; A
 - tones per example: 3
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 - instrument eligibility: Requires simultaneous-tone capability; single-tone instrumentalists may omit harmonic examples (master-class-10 segments 65–66, continued accommodation).
 
 
@@ -6484,7 +6486,7 @@ None specified.
 
 - tones: A; B; C#; D; E; F#
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 
 
 **Procedure — source instructions**
@@ -6562,7 +6564,7 @@ None specified.
 
 - tones: A; B; C#; D; E; F#
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 - instrument eligibility: Requires simultaneous-tone capability; single-tone instrumentalists may omit harmonic examples (master-class-10 segments 65–66, continued accommodation).
 
 
@@ -6643,7 +6645,7 @@ None specified.
 
 - tones: A; B; C#; D; E; F#
 - tones per example: 3
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 
 
 **Procedure — source instructions**
@@ -6722,7 +6724,7 @@ None specified.
 
 - tones: A; B; C#; D; E; F#
 - tones per example: 3
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 - instrument eligibility: Requires simultaneous-tone capability; single-tone instrumentalists may omit harmonic examples (master-class-10 segments 65–66, continued accommodation).
 
 
@@ -7810,7 +7812,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: C; D; E; F; G; A; B
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 
 
 **Procedure — source instructions**
@@ -7879,7 +7881,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: C; D; E; F; G; A; B
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 - instrument eligibility: Requires simultaneous-tone capability; single-tone instrumentalists may omit harmonic examples (master-class-10 segments 65–66, continued accommodation).
 
 
@@ -7951,7 +7953,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: C; D; E; F; G; A; B
 - tones per example: 3
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 
 
 **Procedure — source instructions**
@@ -8021,7 +8023,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: C; D; E; F; G; A; B
 - tones per example: 3
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 - instrument eligibility: Requires simultaneous-tone capability; single-tone instrumentalists may omit harmonic examples (master-class-10 segments 65–66, continued accommodation).
 
 
@@ -8161,7 +8163,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: A; B; C#; D; E; F#; G#
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 
 
 **Procedure — source instructions**
@@ -8230,7 +8232,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: A; B; C#; D; E; F#; G#
 - tones per example: 2
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 - instrument eligibility: Requires simultaneous-tone capability; single-tone instrumentalists may omit harmonic examples (master-class-10 segments 65–66, continued accommodation).
 
 
@@ -8302,7 +8304,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: A; B; C#; D; E; F#; G#
 - tones per example: 3
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 
 
 **Procedure — source instructions**
@@ -8372,7 +8374,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 
 - tones: A; B; C#; D; E; F#; G#
 - tones per example: 3
-- spacing: Close or wide; harmonic triples may be together or separated.
+- spacing: Close or wide.
 - instrument eligibility: Requires simultaneous-tone capability; single-tone instrumentalists may omit harmonic examples (master-class-10 segments 65–66, continued accommodation).
 
 
@@ -11270,7 +11272,7 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 | [master-class-13-p06](masterclasses/master-class-13.md#master-class-13-p06) | First-tone recall before reference playback | Meditation / recall | kind: Not specified in the source specification.; details: Recurring opening recall, not a passed round. |
 | [master-class-13-p07](masterclasses/master-class-13.md#master-class-13-p07) | Top-note meditation drill | Meditation / recall | kind: Not specified in the source specification.; details: Adaptation; no explicit full endpoint, set count, or verification criterion. |
 | [master-class-13-p08](masterclasses/master-class-13.md#master-class-13-p08) | Chord and interval meditation adaptations | Meditation / recall | kind: Not specified in the source specification.; details: Flexible adaptations, not a checklist with fixed chord counts. |
-| [master-class-13-p09](masterclasses/master-class-13.md#master-class-13-p09) | Random inner recall with progressively fewer checks | Meditation / recall | kind: subjective_familiarity; details: Confidence develops over time; no threshold licenses removal of all checks. |
+| [master-class-13-p09](masterclasses/master-class-13.md#master-class-13-p09) | Random inner recall with progressively fewer checks | Meditation / recall | kind: subjective_familiarity; details: Reduce checking as confidence grows; when sure, the speaker permits omitting the check, but when in doubt play the tone. No numerical mastery threshold is supplied (00:34:25–00:34:59). |
 | [master-class-13-p10](masterclasses/master-class-13.md#master-class-13-p10) | Normal music practice after meditation | Instrument exploration | kind: Not specified in the source specification.; details: At least a few minutes is qualitative; no numeric timer is assigned. |
 
 <a id="master-class-13-p01"></a>
@@ -12025,7 +12027,7 @@ None specified.
 
 1. As proficiency develops, move among notes at random; D, G#, B, C# are examples.
 2. Imagine the named tones and know what they are.
-3. Begin checking less only when sure the tone is correct; if doubtful, sound it to check drift.
+3. As confidence develops, check less. When sure the imagined tone is correct, the speaker says not to check; if doubtful, play it to reassure yourself or detect drift.
 
 **Presentation:** Self-selected random named tones, mentally heard without a required preceding reference.
 
@@ -12036,7 +12038,7 @@ None specified.
 **Verification / requirement to pass**
 
 - Completion category: `subjective_familiarity`
-- Confidence develops over time; no threshold licenses removal of all checks.
+- Reduce checking as confidence grows; when sure, the speaker permits omitting the check, but when in doubt play the tone. No numerical mastery threshold is supplied (00:34:25–00:34:59).
 
 **Teacher recording (school adaptation):** record this assignment ID, selected note collection/instrument, date, help given, result, round/streak where applicable, and assessor. Use [the printable forms](forms/ASSESSMENT_RECORD.md). Participation is not a passed verification round.
 
@@ -17452,8 +17454,8 @@ Audio is not bundled. Transcript pitch names, performed examples and ambiguous i
 | [master-class-22-p01](masterclasses/master-class-22.md#master-class-22-p01) | Two white tones with one black tone | Pitch naming | kind: Not specified in the source specification.; details: Not specified in the source specification. |
 | [master-class-22-p02](masterclasses/master-class-22.md#master-class-22-p02) | Two black tones with one white tone | Pitch naming | kind: Not specified in the source specification.; details: Not specified in the source specification. |
 | [master-class-22-p03](masterclasses/master-class-22.md#master-class-22-p03) | A-, D-, G-string reference cycle | Pitch naming | kind: Not specified in the source specification.; details: Not specified in the source specification. |
-| [master-class-22-p04](masterclasses/master-class-22.md#master-class-22-p04) | Add final team tone B-flat | Pitch naming | kind: Not specified in the source specification.; details: Not specified in the source specification. |
-| [master-class-22-p05](masterclasses/master-class-22.md#master-class-22-p05) | Add final team tone A-sharp | Pitch naming | kind: Not specified in the source specification.; details: Not specified in the source specification. |
+| [master-class-22-p04](masterclasses/master-class-22.md#master-class-22-p04) | Add final team tone B-flat | Pitch naming | kind: self_assessed; details: No separate quota is given for adding this tone. The closing team guidance, after the diminished-seventh review, says to work until you feel you have mastered the drills before class 23 (00:04:23–00:04:34). |
+| [master-class-22-p05](masterclasses/master-class-22.md#master-class-22-p05) | Add final team tone A-sharp | Pitch naming | kind: self_assessed; details: No separate quota is given for adding this tone. The closing team guidance, after the diminished-seventh review, says to work until you feel you have mastered the drills before class 23 (00:04:23–00:04:34). |
 | [master-class-22-p06](masterclasses/master-class-22.md#master-class-22-p06) | New diminished-seventh set and separate review | Pitch naming | kind: self_assessed; details: Work until you feel you have mastered the drills, then proceed to class 23. |
 | [master-class-22-p07](masterclasses/master-class-22.md#master-class-22-p07) | New diminished-seventh set and separate review | Pitch naming | kind: self_assessed; details: Work until you feel you have mastered the drills, then proceed to class 23. |
 
@@ -17483,7 +17485,7 @@ None specified.
 
 **Procedure — source instructions**
 
-1. Play 2 white tones and 1 black tones together.
+1. Play two white tones and one black tone together.
 2. Use any keyboard location; reach out blindly rather than choosing only familiar consonances.
 
 **Presentation:** All three tones harmonically; hand arrangement is not fixed.
@@ -17556,7 +17558,7 @@ None specified.
 
 **Procedure — source instructions**
 
-1. Play 1 white tones and 2 black tones together.
+1. Play one white tone and two black tones together.
 2. Use any keyboard location; reach out blindly rather than choosing only familiar consonances.
 
 **Presentation:** All three tones harmonically; hand arrangement is not fixed.
@@ -17699,8 +17701,8 @@ None specified.
 
 **Verification / requirement to pass**
 
-- Completion category: `None`
-- Not specified in the source specification.
+- Completion category: `self_assessed`
+- No separate quota is given for adding this tone. The closing team guidance, after the diminished-seventh review, says to work until you feel you have mastered the drills before class 23 (00:04:23–00:04:34).
 
 **Teacher recording (school adaptation):** record this assignment ID, selected note collection/instrument, date, help given, result, round/streak where applicable, and assessor. Use [the printable forms](forms/ASSESSMENT_RECORD.md). Participation is not a passed verification round.
 
@@ -17719,6 +17721,9 @@ None specified.
 - [00:03:24–00:03:34](transcripts/master-class-22.md) (segment 32): “tone, then back to A string and it repeats. And now teams, we're going to add our final”
 - [00:03:34–00:03:44](transcripts/master-class-22.md) (segment 33): “tone. B-flat for most teams and the guitarists are adding the A-sharp. We'll”
 - [00:03:44–00:03:51](transcripts/master-class-22.md) (segment 34): “practice single tones, double tones, and triple tones. Also, we'll do our new”
+- [00:04:23–00:04:29](transcripts/master-class-22.md) (segment 42): “but we're going to practice them all again separately so work on all these”
+- [00:04:29–00:04:34](transcripts/master-class-22.md) (segment 43): “drills team players until you feel you've mastered them and then I'll see”
+- [00:04:34–00:04:41](transcripts/master-class-22.md) (segment 44): “everyone again on our final lesson of phase 2 in master class 23”
 
 **Additional source windows**
 
@@ -17760,8 +17765,8 @@ None specified.
 
 **Verification / requirement to pass**
 
-- Completion category: `None`
-- Not specified in the source specification.
+- Completion category: `self_assessed`
+- No separate quota is given for adding this tone. The closing team guidance, after the diminished-seventh review, says to work until you feel you have mastered the drills before class 23 (00:04:23–00:04:34).
 
 **Teacher recording (school adaptation):** record this assignment ID, selected note collection/instrument, date, help given, result, round/streak where applicable, and assessor. Use [the printable forms](forms/ASSESSMENT_RECORD.md). Participation is not a passed verification round.
 
@@ -17780,6 +17785,9 @@ None specified.
 - [00:03:24–00:03:34](transcripts/master-class-22.md) (segment 32): “tone, then back to A string and it repeats. And now teams, we're going to add our final”
 - [00:03:34–00:03:44](transcripts/master-class-22.md) (segment 33): “tone. B-flat for most teams and the guitarists are adding the A-sharp. We'll”
 - [00:03:44–00:03:51](transcripts/master-class-22.md) (segment 34): “practice single tones, double tones, and triple tones. Also, we'll do our new”
+- [00:04:23–00:04:29](transcripts/master-class-22.md) (segment 42): “but we're going to practice them all again separately so work on all these”
+- [00:04:29–00:04:34](transcripts/master-class-22.md) (segment 43): “drills team players until you feel you've mastered them and then I'll see”
+- [00:04:34–00:04:41](transcripts/master-class-22.md) (segment 44): “everyone again on our final lesson of phase 2 in master class 23”
 
 **Additional source windows**
 
